@@ -56,14 +56,14 @@
                 <p><b>Creation time</b>: January 12, 2019, 00:23 UTC
                 </p>
             </li><li class="listitem">
-                <p><b>Edited time:</b>  August 27, 2026, 23:57 UTC</p>
+                <p><b>Edited time:</b>  November 29, 2026, 18:17 UTC</p>
             </li><li class="listitem">
                 <p><b>ARN</b>:
                     <code class="code">arn:aws:iam::aws:policy/service-role/AWSBackupServiceRolePolicyForRestores</code></p>
             </li></ul></div>
      
         <h2 id="AWSBackupServiceRolePolicyForRestores-version">Policy version</h2>
-        <p><b>Policy version:</b> v36 (default)</p>
+        <p><b>Policy version:</b> v37 (default)</p>
         <p>The policy's default version is the version that defines the permissions for the policy. When a user or role with the policy makes a
             request to access an AWS resource, AWS checks the default version of the policy to determine whether to allow the request. </p>
      
@@ -666,6 +666,45 @@
         "backup:ListRecoveryPointsByBackupVault",
         "backup:DescribeRestoreJob"
       ],
+      "Resource" : "*"
+    },
+    <span>{</span>
+      "Sid" : "EC2AttachDetachVolumePermissions",
+      "Effect" : "Allow",
+      "Action" : [
+        "ec2:AttachVolume",
+        "ec2:DetachVolume"
+      ],
+      "Resource" : [
+        "arn:aws:ec2:*:*:instance/*",
+        "arn:aws:ec2:*:*:volume/*"
+      ],
+      "Condition" : <span>{</span>
+        "Null" : <span>{</span>
+          "aws:ResourceTag/aws:backup:source-resource" : "false"
+        }
+      }
+    },
+    <span>{</span>
+      "Sid" : "EC2ModifyInstanceAttributePermissions",
+      "Effect" : "Allow",
+      "Action" : [
+        "ec2:ModifyInstanceAttribute"
+      ],
+      "Resource" : [
+        "arn:aws:ec2:*:*:instance/*",
+        "arn:aws:ec2:*:*:volume/*"
+      ],
+      "Condition" : <span>{</span>
+        "Null" : <span>{</span>
+          "aws:ResourceTag/aws:backup:source-resource" : "false"
+        }
+      }
+    },
+    <span>{</span>
+      "Sid" : "BackupExternalRestoreJobPermissions",
+      "Effect" : "Allow",
+      "Action" : "backup-external:StartRestoreJob",
       "Resource" : "*"
     }
   ]

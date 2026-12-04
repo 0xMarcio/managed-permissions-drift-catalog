@@ -56,14 +56,14 @@
                 <p><b>Creation time</b>: November 18, 2019, 22:23 UTC
                 </p>
             </li><li class="listitem">
-                <p><b>Edited time:</b>  November 05, 2026, 18:57 UTC</p>
+                <p><b>Edited time:</b>  November 29, 2026, 18:17 UTC</p>
             </li><li class="listitem">
                 <p><b>ARN</b>:
                     <code class="code">arn:aws:iam::aws:policy/AWSBackupOperatorAccess</code></p>
             </li></ul></div>
      
         <h2 id="AWSBackupOperatorAccess-version">Policy version</h2>
-        <p><b>Policy version:</b> v29 (default)</p>
+        <p><b>Policy version:</b> v30 (default)</p>
         <p>The policy's default version is the version that defines the permissions for the policy. When a user or role with the policy makes a
             request to access an AWS resource, AWS checks the default version of the policy to determine whether to allow the request. </p>
      
@@ -468,6 +468,33 @@
           "iam:PassedToService" : "malware-protection.guardduty.amazonaws.com"
         }
       }
+    },
+    <span>{</span>
+      "Sid" : "AwsBackupExternalReadAccess",
+      "Effect" : "Allow",
+      "Action" : [
+        "backup-external:GetActivationCredentials",
+        "backup-external:GetAgentDownload",
+        "backup-external:GetAgentUpgradeSettings",
+        "backup-external:GetAppliance",
+        "backup-external:GetApplianceSizingRecommendation",
+        "backup-external:GetNode",
+        "backup-external:GetResourceProvider",
+        "backup-external:GetResourceTarget",
+        "backup-external:ListAppliances",
+        "backup-external:ListDisks",
+        "backup-external:ListNodes",
+        "backup-external:ListResourceProviders",
+        "backup-external:ListResourceTargets",
+        "backup-external:ListTags"
+      ],
+      "Resource" : "*"
+    },
+    <span>{</span>
+      "Sid" : "AwsBackupExternalResourceSync",
+      "Effect" : "Allow",
+      "Action" : "backup-external:StartResourceProviderSync",
+      "Resource" : "*"
     }
   ]
 }</code></pre>

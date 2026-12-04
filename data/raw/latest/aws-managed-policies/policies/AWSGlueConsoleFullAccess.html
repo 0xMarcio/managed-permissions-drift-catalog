@@ -56,14 +56,14 @@
                 <p><b>Creation time</b>: August 14, 2017, 13:37 UTC
                 </p>
             </li><li class="listitem">
-                <p><b>Edited time:</b>  September 10, 2026, 20:27 UTC</p>
+                <p><b>Edited time:</b>  November 29, 2026, 22:47 UTC</p>
             </li><li class="listitem">
                 <p><b>ARN</b>:
                     <code class="code">arn:aws:iam::aws:policy/AWSGlueConsoleFullAccess</code></p>
             </li></ul></div>
      
         <h2 id="AWSGlueConsoleFullAccess-version">Policy version</h2>
-        <p><b>Policy version:</b> v15 (default)</p>
+        <p><b>Policy version:</b> v16 (default)</p>
         <p>The policy's default version is the version that defines the permissions for the policy. When a user or role with the policy makes a
             request to access an AWS resource, AWS checks the default version of the policy to determine whether to allow the request. </p>
      
@@ -177,6 +177,43 @@
           "cloudformation:CreateAction" : [
             "CreateStack"
           ]
+        }
+      }
+    },
+    <span>{</span>
+      "Sid" : "CatalogDiscoveryStatusForConsole",
+      "Effect" : "Allow",
+      "Action" : [
+        "aws-catalog:GetCatalogDiscovery"
+      ],
+      "Resource" : "*"
+    },
+    <span>{</span>
+      "Sid" : "ResourceExplorerIndexForCatalogDiscovery",
+      "Effect" : "Allow",
+      "Action" : [
+        "resource-explorer-2:CreateIndex"
+      ],
+      "Resource" : "arn:aws:resource-explorer-2:*:*:index/*"
+    },
+    <span>{</span>
+      "Sid" : "ResourceExplorerStreamingAccessForCatalogDiscovery",
+      "Effect" : "Allow",
+      "Action" : [
+        "resource-explorer-2:CreateStreamingAccessForService"
+      ],
+      "Resource" : "*"
+    },
+    <span>{</span>
+      "Sid" : "ResourceExplorerServiceLinkedRole",
+      "Effect" : "Allow",
+      "Action" : [
+        "iam:CreateServiceLinkedRole"
+      ],
+      "Resource" : "arn:aws:iam::*:role/aws-service-role/resource-explorer-2.amazonaws.com/AWSServiceRoleForResourceExplorer",
+      "Condition" : <span>{</span>
+        "StringEquals" : <span>{</span>
+          "iam:AWSServiceName" : "resource-explorer-2.amazonaws.com"
         }
       }
     },

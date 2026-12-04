@@ -57,14 +57,14 @@
                 <p><b>Creation time</b>: February 16, 2026, 14:27 UTC
                 </p>
             </li><li class="listitem">
-                <p><b>Edited time:</b>  November 09, 2026, 20:07 UTC</p>
+                <p><b>Edited time:</b>  November 30, 2026, 20:17 UTC</p>
             </li><li class="listitem">
                 <p><b>ARN</b>:
                     <code class="code">arn:aws:iam::aws:policy/aws-service-role/AWSServiceRoleForAIDevOpsPolicy</code></p>
             </li></ul></div>
      
         <h2 id="AWSServiceRoleForAIDevOpsPolicy-version">Policy version</h2>
-        <p><b>Policy version:</b> v3 (default)</p>
+        <p><b>Policy version:</b> v4 (default)</p>
         <p>The policy's default version is the version that defines the permissions for the policy. When a user or role with the policy makes a
             request to access an AWS resource, AWS checks the default version of the policy to determine whether to allow the request. </p>
      
@@ -165,6 +165,36 @@
       "Condition" : <span>{</span>
         "StringLike" : <span>{</span>
           "iam:AWSServiceName" : "vpc-lattice.amazonaws.com"
+        }
+      }
+    },
+    <span>{</span>
+      "Sid" : "ManageAIDevOpsManagedNetworkScopes",
+      "Effect" : "Allow",
+      "Action" : [
+        "networkmanager:AssociateNetworkScopePrincipal",
+        "networkmanager:DeleteNetworkScope",
+        "networkmanager:DisassociateNetworkScopePrincipal"
+      ],
+      "Resource" : "arn:aws:networkmanager:*:*:network-scope/*",
+      "Condition" : <span>{</span>
+        "StringEquals" : <span>{</span>
+          "networkmanager:ManagedBy" : "aidevops.amazonaws.com",
+          "aws:ResourceAccount" : "$<span>{</span>aws:PrincipalAccount}"
+        }
+      }
+    },
+    <span>{</span>
+      "Sid" : "ReadAIDevOpsManagedNetworkScopes",
+      "Effect" : "Allow",
+      "Action" : [
+        "networkmanager:GetNetworkScope",
+        "networkmanager:ListNetworkScopePrincipals"
+      ],
+      "Resource" : "arn:aws:networkmanager:*:*:network-scope/*",
+      "Condition" : <span>{</span>
+        "StringEquals" : <span>{</span>
+          "aws:ResourceAccount" : "$<span>{</span>aws:PrincipalAccount}"
         }
       }
     }

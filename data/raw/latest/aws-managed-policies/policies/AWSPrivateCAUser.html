@@ -56,14 +56,14 @@
                 <p><b>Creation time</b>: February 14, 2023, 18:16 UTC
                 </p>
             </li><li class="listitem">
-                <p><b>Edited time:</b>  February 12, 2026, 18:01 UTC</p>
+                <p><b>Edited time:</b>  December 01, 2026, 14:27 UTC</p>
             </li><li class="listitem">
                 <p><b>ARN</b>:
                     <code class="code">arn:aws:iam::aws:policy/AWSPrivateCAUser</code></p>
             </li></ul></div>
      
         <h2 id="AWSPrivateCAUser-version">Policy version</h2>
-        <p><b>Policy version:</b> v4 (default)</p>
+        <p><b>Policy version:</b> v5 (default)</p>
         <p>The policy's default version is the version that defines the permissions for the policy. When a user or role with the policy makes a
             request to access an AWS resource, AWS checks the default version of the policy to determine whether to allow the request. </p>
      
@@ -104,7 +104,9 @@
       "Action" : [
         "acm-pca:RevokeCertificate",
         "acm-pca:GetCertificate",
-        "acm-pca:ListPermissions"
+        "acm-pca:ListPermissions",
+        "acm-pca:ListCertificateAuthorityReplicas",
+        "acm-pca:ListCertificateAuthorityAssociations"
       ],
       "Resource" : "arn:aws:acm-pca:*:*:certificate-authority/*"
     },

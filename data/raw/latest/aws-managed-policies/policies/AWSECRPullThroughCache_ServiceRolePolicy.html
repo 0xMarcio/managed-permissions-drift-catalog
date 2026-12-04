@@ -57,14 +57,14 @@
                 <p><b>Creation time</b>: November 26, 2021, 21:51 UTC
                 </p>
             </li><li class="listitem">
-                <p><b>Edited time:</b>  May 12, 2026, 18:12 UTC</p>
+                <p><b>Edited time:</b>  November 29, 2026, 20:07 UTC</p>
             </li><li class="listitem">
                 <p><b>ARN</b>:
                     <code class="code">arn:aws:iam::aws:policy/aws-service-role/AWSECRPullThroughCache_ServiceRolePolicy</code></p>
             </li></ul></div>
      
         <h2 id="AWSECRPullThroughCache_ServiceRolePolicy-version">Policy version</h2>
-        <p><b>Policy version:</b> v4 (default)</p>
+        <p><b>Policy version:</b> v5 (default)</p>
         <p>The policy's default version is the version that defines the permissions for the policy. When a user or role with the policy makes a
             request to access an AWS resource, AWS checks the default version of the policy to determine whether to allow the request. </p>
      
@@ -106,6 +106,26 @@
           "aws:ResourceAccount" : "$<span>{</span>aws:PrincipalAccount}"
         }
       }
+    },
+    <span>{</span>
+      "Sid" : "ECRPublicPremiumAuth",
+      "Effect" : "Allow",
+      "Action" : [
+        "ecr-public:GetAuthorizationToken",
+        "sts:GetServiceBearerToken"
+      ],
+      "Resource" : "*",
+      "Condition" : <span>{</span>
+        "StringEquals" : <span>{</span>
+          "aws:ResourceAccount" : "$<span>{</span>aws:PrincipalAccount}"
+        }
+      }
+    },
+    <span>{</span>
+      "Sid" : "ECRPublicPremiumPull",
+      "Effect" : "Allow",
+      "Action" : "ecr-public:GetPremiumImage",
+      "Resource" : "arn:aws:ecr-public:::entitled-repository/*"
     }
   ]
 }</code></pre>
