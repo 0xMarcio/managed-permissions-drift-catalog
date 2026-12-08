@@ -1,12 +1,12 @@
 # AWS
 
-- Refreshed at: `2026-12-07T13:37:31Z`
+- Refreshed at: `2026-12-08T14:33:06Z`
 
 ## Dataset overview
 
 | Dataset | Inventory | Objects (+/~/-) | Atoms (+/-) | Files |
 | --- | ---: | ---: | ---: | --- |
-| AWS managed policies | `1,664` | `+0 / ~0 / -0` | `+0 / -0` | [snapshot](../../data/latest/aws-managed-policies.json) · [diff](../../data/diffs/2026-12-07/aws-managed-policies.json) · [reverse index](../../data/reverse-index/aws-managed-policies.json) |
+| AWS managed policies | `1,664` | `+0 / ~0 / -0` | `+0 / -0` | [snapshot](../../data/latest/aws-managed-policies.json) · [diff](../../data/diffs/2026-12-08/aws-managed-policies.json) · [reverse index](../../data/reverse-index/aws-managed-policies.json) |
 
 ## Dataset details
 
@@ -14,4 +14,4 @@
 
 - Inventory: `1,664` objects.
 - Today: No drift detected.
-- Files: [snapshot](../../data/latest/aws-managed-policies.json) · [diff](../../data/diffs/2026-12-07/aws-managed-policies.json) · [reverse index](../../data/reverse-index/aws-managed-policies.json)
+- Files: [snapshot](../../data/latest/aws-managed-policies.json) · [diff](../../data/diffs/2026-12-08/aws-managed-policies.json) · [reverse index](../../data/reverse-index/aws-managed-policies.json)
