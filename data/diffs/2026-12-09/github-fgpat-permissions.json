@@ -1,0 +1,87 @@
+{
+  "added_objects": [],
+  "atom_changes": {
+    "added": [],
+    "by_facet": {
+      "added": {
+        "grant:endpoints": [
+          "DELETE /orgs/{org}/secret-scanning/custom-patterns/dry-runs/{dry_run_id} -> write",
+          "DELETE /repos/{owner}/{repo}/secret-scanning/custom-patterns/dry-runs/{dry_run_id} -> write",
+          "GET /orgs/{org}/secret-scanning/custom-patterns/dry-runs/{dry_run_id} -> read",
+          "GET /repos/{owner}/{repo}/rulesets/rule-suites -> read + additional permissions",
+          "GET /repos/{owner}/{repo}/rulesets/rule-suites/{rule_suite_id} -> read + additional permissions",
+          "GET /repos/{owner}/{repo}/secret-scanning/custom-patterns/dry-runs/{dry_run_id} -> write",
+          "POST /orgs/{org}/secret-scanning/custom-patterns/dry-runs -> write",
+          "POST /repos/{owner}/{repo}/secret-scanning/custom-patterns/dry-runs -> write"
+        ]
+      },
+      "removed": {
+        "grant:endpoints": [
+          "GET /repos/{owner}/{repo}/rulesets/rule-suites -> read",
+          "GET /repos/{owner}/{repo}/rulesets/rule-suites/{rule_suite_id} -> read"
+        ]
+      }
+    },
+    "removed": []
+  },
+  "changed_objects": [
+    {
+      "display_name": "Administration",
+      "facet_changes": {
+        "grants": {
+          "endpoints": {
+            "added": [
+              "DELETE /orgs/{org}/secret-scanning/custom-patterns/dry-runs/{dry_run_id} -> write",
+              "GET /orgs/{org}/secret-scanning/custom-patterns/dry-runs/{dry_run_id} -> read",
+              "POST /orgs/{org}/secret-scanning/custom-patterns/dry-runs -> write"
+            ],
+            "removed": []
+          }
+        },
+        "restrictions": {}
+      },
+      "metadata_changes": [],
+      "source_url": "https://docs.github.com/en/rest/authentication/permissions-required-for-fine-grained-personal-access-tokens#organization-permissions-for-administration",
+      "stable_id": "github-fgpat:organization:administration"
+    },
+    {
+      "display_name": "Administration",
+      "facet_changes": {
+        "grants": {
+          "endpoints": {
+            "added": [
+              "DELETE /repos/{owner}/{repo}/secret-scanning/custom-patterns/dry-runs/{dry_run_id} -> write",
+              "GET /repos/{owner}/{repo}/rulesets/rule-suites -> read + additional permissions",
+              "GET /repos/{owner}/{repo}/rulesets/rule-suites/{rule_suite_id} -> read + additional permissions",
+              "GET /repos/{owner}/{repo}/secret-scanning/custom-patterns/dry-runs/{dry_run_id} -> write",
+              "POST /repos/{owner}/{repo}/secret-scanning/custom-patterns/dry-runs -> write"
+            ],
+            "removed": [
+              "GET /repos/{owner}/{repo}/rulesets/rule-suites -> read",
+              "GET /repos/{owner}/{repo}/rulesets/rule-suites/{rule_suite_id} -> read"
+            ]
+          }
+        },
+        "restrictions": {}
+      },
+      "metadata_changes": [],
+      "source_url": "https://docs.github.com/en/rest/authentication/permissions-required-for-fine-grained-personal-access-tokens#repository-permissions-for-administration",
+      "stable_id": "github-fgpat:repository:administration"
+    }
+  ],
+  "compared_at_utc": "2026-12-09T16:52:58Z",
+  "counts": {
+    "added_atoms": 0,
+    "added_objects": 0,
+    "changed_objects": 2,
+    "current_objects": 78,
+    "previous_objects": 78,
+    "removed_atoms": 0,
+    "removed_objects": 0
+  },
+  "current_snapshot_date": "2026-12-09",
+  "dataset": "github-fgpat-permissions",
+  "platform": "github",
+  "previous_snapshot_date": "2026-11-18",
+  "removed_objects": []
+}

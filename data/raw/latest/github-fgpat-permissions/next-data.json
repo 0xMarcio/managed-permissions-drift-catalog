@@ -1,6 +1,6 @@
 {
   "appGip": true,
-  "buildId": "WHUyiu9v6fXWgbCmtyJir",
+  "buildId": "lJqHPi652Q0tzlAhSGx4d",
   "defaultLocale": "en",
   "gssp": true,
   "isExperimentalCompile": false,
@@ -1717,7 +1717,7 @@
             },
             {
               "access": "read",
-              "additional-permissions": false,
+              "additional-permissions": true,
               "category": "repos",
               "requestPath": "/repos/{owner}/{repo}/rulesets/rule-suites",
               "slug": "list-repository-rule-suites",
@@ -1726,7 +1726,7 @@
             },
             {
               "access": "read",
-              "additional-permissions": false,
+              "additional-permissions": true,
               "category": "repos",
               "requestPath": "/repos/{owner}/{repo}/rulesets/rule-suites/{rule_suite_id}",
               "slug": "get-a-repository-rule-suite",
@@ -1793,6 +1793,33 @@
               "category": "secret-scanning",
               "requestPath": "/repos/{owner}/{repo}/secret-scanning/custom-patterns",
               "slug": "bulk-delete-repository-custom-patterns",
+              "subcategory": "custom-patterns",
+              "verb": "delete"
+            },
+            {
+              "access": "write",
+              "additional-permissions": false,
+              "category": "secret-scanning",
+              "requestPath": "/repos/{owner}/{repo}/secret-scanning/custom-patterns/dry-runs",
+              "slug": "bulk-dry-run-repository-custom-patterns",
+              "subcategory": "custom-patterns",
+              "verb": "post"
+            },
+            {
+              "access": "write",
+              "additional-permissions": false,
+              "category": "secret-scanning",
+              "requestPath": "/repos/{owner}/{repo}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}",
+              "slug": "get-bulk-dry-run-status-for-repository-custom-patterns",
+              "subcategory": "custom-patterns",
+              "verb": "get"
+            },
+            {
+              "access": "write",
+              "additional-permissions": false,
+              "category": "secret-scanning",
+              "requestPath": "/repos/{owner}/{repo}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}",
+              "slug": "cancel-bulk-dry-run-for-repository-custom-patterns",
               "subcategory": "custom-patterns",
               "verb": "delete"
             },
@@ -6638,6 +6665,33 @@
               "category": "secret-scanning",
               "requestPath": "/orgs/{org}/secret-scanning/custom-patterns",
               "slug": "bulk-delete-organization-custom-patterns",
+              "subcategory": "custom-patterns",
+              "verb": "delete"
+            },
+            {
+              "access": "write",
+              "additional-permissions": false,
+              "category": "secret-scanning",
+              "requestPath": "/orgs/{org}/secret-scanning/custom-patterns/dry-runs",
+              "slug": "bulk-dry-run-organization-custom-patterns",
+              "subcategory": "custom-patterns",
+              "verb": "post"
+            },
+            {
+              "access": "read",
+              "additional-permissions": false,
+              "category": "secret-scanning",
+              "requestPath": "/orgs/{org}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}",
+              "slug": "get-bulk-dry-run-status-for-organization-custom-patterns",
+              "subcategory": "custom-patterns",
+              "verb": "get"
+            },
+            {
+              "access": "write",
+              "additional-permissions": false,
+              "category": "secret-scanning",
+              "requestPath": "/orgs/{org}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}",
+              "slug": "cancel-bulk-dry-run-for-organization-custom-patterns",
               "subcategory": "custom-patterns",
               "verb": "delete"
             },

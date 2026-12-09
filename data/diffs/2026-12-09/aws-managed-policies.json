@@ -1,0 +1,304 @@
+{
+  "added_objects": [
+    {
+      "atoms_added": [
+        "aws:allow_action:glue:GetCatalog",
+        "aws:allow_action:glue:PostLineageEvent",
+        "aws:allow_action:logs:CreateLogGroup",
+        "aws:allow_action:logs:CreateLogStream",
+        "aws:allow_action:logs:PutLogEvents"
+      ],
+      "display_name": "AWSGlueCatalogSyncServiceRole",
+      "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSGlueCatalogSyncServiceRole.html",
+      "stable_id": "arn:aws:iam::aws:policy/service-role/AWSGlueCatalogSyncServiceRole"
+    },
+    {
+      "atoms_added": [
+        "aws:allow_action:invoicing:ListInvoiceSummaries",
+        "aws:allow_action:payments:GetPaymentStatus",
+        "aws:allow_action:support:AddAttachmentsToSet",
+        "aws:allow_action:support:AddCommunicationToCase",
+        "aws:allow_action:support:CreateCase",
+        "aws:allow_action:support:DescribeCases",
+        "aws:allow_action:support:DescribeCreateCaseOptions",
+        "aws:allow_action:support:DescribeServices",
+        "aws:allow_action:support:DescribeSeverityLevels",
+        "aws:allow_action:support:UploadAttachment"
+      ],
+      "display_name": "AWSPaymentsManagerServiceRolePolicy",
+      "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSPaymentsManagerServiceRolePolicy.html",
+      "stable_id": "arn:aws:iam::aws:policy/service-role/AWSPaymentsManagerServiceRolePolicy"
+    }
+  ],
+  "atom_changes": {
+    "added": [
+      "aws:allow_action:ec2:AssignPrivateIpAddresses",
+      "aws:allow_action:ec2:CreateVpcEndpoint",
+      "aws:allow_action:ec2:DeleteVpcEndpoints",
+      "aws:allow_action:ec2:DescribeVpcEndpoints",
+      "aws:allow_action:ec2:ModifyVpcEndpoint",
+      "aws:allow_action:ec2:UnassignPrivateIpAddresses",
+      "aws:allow_action:fsx:DescribeFileSystems",
+      "aws:allow_action:glue:GetCatalog",
+      "aws:allow_action:glue:PostLineageEvent",
+      "aws:allow_action:identitystore:DescribeIdentityStore",
+      "aws:allow_action:invoicing:ListInvoiceSummaries",
+      "aws:allow_action:logs:CreateLogGroup",
+      "aws:allow_action:logs:CreateLogStream",
+      "aws:allow_action:logs:PutLogEvents",
+      "aws:allow_action:partnercentral:GetBenefitQualification",
+      "aws:allow_action:payments:GetPaymentStatus",
+      "aws:allow_action:support:AddAttachmentsToSet",
+      "aws:allow_action:support:AddCommunicationToCase",
+      "aws:allow_action:support:CreateCase",
+      "aws:allow_action:support:DescribeCases",
+      "aws:allow_action:support:DescribeCreateCaseOptions",
+      "aws:allow_action:support:DescribeServices",
+      "aws:allow_action:support:DescribeSeverityLevels",
+      "aws:allow_action:support:UploadAttachment"
+    ],
+    "by_facet": {
+      "added": {
+        "grant:allow_actions": [
+          "ec2:AssignPrivateIpAddresses",
+          "ec2:CreateVpcEndpoint",
+          "ec2:DeleteVpcEndpoints",
+          "ec2:DescribeVpcEndpoints",
+          "ec2:ModifyVpcEndpoint",
+          "ec2:UnassignPrivateIpAddresses",
+          "fsx:DescribeFileSystems",
+          "glue:GetCatalog",
+          "glue:PostLineageEvent",
+          "identitystore:DescribeIdentityStore",
+          "invoicing:ListInvoiceSummaries",
+          "logs:CreateLogGroup",
+          "logs:CreateLogStream",
+          "logs:PutLogEvents",
+          "partnercentral:GetBenefitQualification",
+          "payments:GetPaymentStatus",
+          "support:AddAttachmentsToSet",
+          "support:AddCommunicationToCase",
+          "support:CreateCase",
+          "support:DescribeCases",
+          "support:DescribeCreateCaseOptions",
+          "support:DescribeServices",
+          "support:DescribeSeverityLevels",
+          "support:UploadAttachment"
+        ]
+      },
+      "removed": {}
+    },
+    "removed": []
+  },
+  "changed_objects": [
+    {
+      "display_name": "AWSApplicationMigrationFullAccess",
+      "facet_changes": {
+        "grants": {
+          "allow_actions": {
+            "added": [
+              "fsx:DescribeFileSystems"
+            ],
+            "removed": []
+          }
+        },
+        "restrictions": {}
+      },
+      "metadata_changes": [
+        {
+          "after": "v16 (default)",
+          "before": "v15 (default)",
+          "field": "source_version"
+        },
+        {
+          "after": "December 08, 2026, 11:57 UTC",
+          "before": "November 09, 2026, 08:37 UTC",
+          "field": "source_revision"
+        },
+        {
+          "after": "December 08, 2026, 11:57 UTC",
+          "before": "November 09, 2026, 08:37 UTC",
+          "field": "metadata.edited_time"
+        },
+        {
+          "after": 33,
+          "before": 30,
+          "field": "metadata.statement_count"
+        }
+      ],
+      "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSApplicationMigrationFullAccess.html",
+      "stable_id": "arn:aws:iam::aws:policy/AWSApplicationMigrationFullAccess"
+    },
+    {
+      "display_name": "AWSManagedAccountUserEntitlementAccess",
+      "facet_changes": {
+        "grants": {
+          "allow_actions": {
+            "added": [
+              "identitystore:DescribeIdentityStore"
+            ],
+            "removed": []
+          }
+        },
+        "restrictions": {}
+      },
+      "metadata_changes": [
+        {
+          "after": "v2 (default)",
+          "before": "v1 (default)",
+          "field": "source_version"
+        },
+        {
+          "after": "December 08, 2026, 15:07 UTC",
+          "before": "July 17, 2026, 21:42 UTC",
+          "field": "source_revision"
+        },
+        {
+          "after": "December 08, 2026, 15:07 UTC",
+          "before": "July 17, 2026, 21:42 UTC",
+          "field": "metadata.edited_time"
+        }
+      ],
+      "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSManagedAccountUserEntitlementAccess.html",
+      "stable_id": "arn:aws:iam::aws:policy/AWSManagedAccountUserEntitlementAccess"
+    },
+    {
+      "display_name": "AWSQuickSetupJITNADeploymentRolePolicy",
+      "facet_changes": {
+        "grants": {},
+        "restrictions": {}
+      },
+      "metadata_changes": [
+        {
+          "after": "v5 (default)",
+          "before": "v4 (default)",
+          "field": "source_version"
+        },
+        {
+          "after": "December 08, 2026, 15:27 UTC",
+          "before": "September 07, 2026, 12:27 UTC",
+          "field": "source_revision"
+        },
+        {
+          "after": "December 08, 2026, 15:27 UTC",
+          "before": "September 07, 2026, 12:27 UTC",
+          "field": "metadata.edited_time"
+        }
+      ],
+      "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSQuickSetupJITNADeploymentRolePolicy.html",
+      "stable_id": "arn:aws:iam::aws:policy/AWSQuickSetupJITNADeploymentRolePolicy"
+    },
+    {
+      "display_name": "PartnerCentralIncentiveBenefitManagement",
+      "facet_changes": {
+        "grants": {
+          "allow_actions": {
+            "added": [
+              "partnercentral:GetBenefitQualification"
+            ],
+            "removed": []
+          }
+        },
+        "restrictions": {}
+      },
+      "metadata_changes": [
+        {
+          "after": "v7 (default)",
+          "before": "v6 (default)",
+          "field": "source_version"
+        },
+        {
+          "after": "December 07, 2026, 18:17 UTC",
+          "before": "November 20, 2026, 04:37 UTC",
+          "field": "source_revision"
+        },
+        {
+          "after": "December 07, 2026, 18:17 UTC",
+          "before": "November 20, 2026, 04:37 UTC",
+          "field": "metadata.edited_time"
+        }
+      ],
+      "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/PartnerCentralIncentiveBenefitManagement.html",
+      "stable_id": "arn:aws:iam::aws:policy/PartnerCentralIncentiveBenefitManagement"
+    },
+    {
+      "display_name": "AmazonRDSPreviewServiceRolePolicy",
+      "facet_changes": {
+        "grants": {
+          "allow_actions": {
+            "added": [
+              "ec2:AssignPrivateIpAddresses",
+              "ec2:CreateVpcEndpoint",
+              "ec2:DeleteVpcEndpoints",
+              "ec2:DescribeVpcEndpoints",
+              "ec2:ModifyVpcEndpoint",
+              "ec2:UnassignPrivateIpAddresses"
+            ],
+            "removed": []
+          }
+        },
+        "restrictions": {}
+      },
+      "metadata_changes": [
+        {
+          "after": "v10 (default)",
+          "before": "v9 (default)",
+          "field": "source_version"
+        },
+        {
+          "after": "December 07, 2026, 21:17 UTC",
+          "before": "August 07, 2024, 01:02 UTC",
+          "field": "source_revision"
+        },
+        {
+          "after": "December 07, 2026, 21:17 UTC",
+          "before": "August 07, 2024, 01:02 UTC",
+          "field": "metadata.edited_time"
+        }
+      ],
+      "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AmazonRDSPreviewServiceRolePolicy.html",
+      "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AmazonRDSPreviewServiceRolePolicy"
+    },
+    {
+      "display_name": "AmazonRDSEnhancedMonitoringRole",
+      "facet_changes": {
+        "grants": {},
+        "restrictions": {}
+      },
+      "metadata_changes": [
+        {
+          "after": "v2 (default)",
+          "before": "v1 (default)",
+          "field": "source_version"
+        },
+        {
+          "after": "December 07, 2026, 19:17 UTC",
+          "before": "November 11, 2015, 19:58 UTC",
+          "field": "source_revision"
+        },
+        {
+          "after": "December 07, 2026, 19:17 UTC",
+          "before": "November 11, 2015, 19:58 UTC",
+          "field": "metadata.edited_time"
+        }
+      ],
+      "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AmazonRDSEnhancedMonitoringRole.html",
+      "stable_id": "arn:aws:iam::aws:policy/service-role/AmazonRDSEnhancedMonitoringRole"
+    }
+  ],
+  "compared_at_utc": "2026-12-09T16:52:58Z",
+  "counts": {
+    "added_atoms": 24,
+    "added_objects": 2,
+    "changed_objects": 6,
+    "current_objects": 1666,
+    "previous_objects": 1664,
+    "removed_atoms": 0,
+    "removed_objects": 0
+  },
+  "current_snapshot_date": "2026-12-09",
+  "dataset": "aws-managed-policies",
+  "platform": "aws",
+  "previous_snapshot_date": "2026-12-06",
+  "removed_objects": []
+}
