@@ -56,14 +56,14 @@
                 <p><b>Creation time</b>: January 14, 2016, 18:37 UTC
                 </p>
             </li><li class="listitem">
-                <p><b>Edited time:</b>  February 12, 2026, 18:00 UTC</p>
+                <p><b>Edited time:</b>  December 08, 2026, 21:17 UTC</p>
             </li><li class="listitem">
                 <p><b>ARN</b>:
                     <code class="code">arn:aws:iam::aws:policy/CloudWatchEventsFullAccess</code></p>
             </li></ul></div>
      
         <h2 id="CloudWatchEventsFullAccess-version">Policy version</h2>
-        <p><b>Policy version:</b> v5 (default)</p>
+        <p><b>Policy version:</b> v6 (default)</p>
         <p>The policy's default version is the version that defines the permissions for the policy. When a user or role with the policy makes a
             request to access an AWS resource, AWS checks the default version of the policy to determine whether to allow the request. </p>
      
@@ -117,10 +117,33 @@
       "Resource" : "arn:aws:secretsmanager:*:*:secret:events!*"
     },
     <span>{</span>
+      "Sid" : "SecretsManagerAccessForWebhookEvents",
+      "Effect" : "Allow",
+      "Action" : [
+        "secretsmanager:CreateSecret",
+        "secretsmanager:UpdateSecret",
+        "secretsmanager:DeleteSecret",
+        "secretsmanager:GetSecretValue",
+        "secretsmanager:PutSecretValue"
+      ],
+      "Resource" : "arn:aws:secretsmanager:*:*:secret:events-webhook!*"
+    },
+    <span>{</span>
       "Sid" : "IAMPassRoleForCloudWatchEvents",
       "Effect" : "Allow",
       "Action" : "iam:PassRole",
       "Resource" : "arn:aws:iam::*:role/AWS_Events_Invoke_Targets"
+    },
+    <span>{</span>
+      "Sid" : "IAMPassRoleAccessForEventBridge",
+      "Effect" : "Allow",
+      "Action" : "iam:PassRole",
+      "Resource" : "arn:aws:iam::*:role/*",
+      "Condition" : <span>{</span>
+        "StringLike" : <span>{</span>
+          "iam:PassedToService" : "events.amazonaws.com"
+        }
+      }
     },
     <span>{</span>
       "Sid" : "IAMPassRoleAccessForScheduler",
@@ -128,7 +151,7 @@
       "Action" : "iam:PassRole",
       "Resource" : "arn:aws:iam::*:role/*",
       "Condition" : <span>{</span>
-        "StringEquals" : <span>{</span>
+        "StringLike" : <span>{</span>
           "iam:PassedToService" : "scheduler.amazonaws.com"
         }
       }
@@ -139,7 +162,7 @@
       "Action" : "iam:PassRole",
       "Resource" : "arn:aws:iam::*:role/*",
       "Condition" : <span>{</span>
-        "StringEquals" : <span>{</span>
+        "StringLike" : <span>{</span>
           "iam:PassedToService" : "pipes.amazonaws.com"
         }
       }

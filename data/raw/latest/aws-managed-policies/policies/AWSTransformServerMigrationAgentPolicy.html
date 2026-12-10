@@ -56,14 +56,14 @@
                 <p><b>Creation time</b>: August 06, 2026, 15:27 UTC
                 </p>
             </li><li class="listitem">
-                <p><b>Edited time:</b>  November 12, 2026, 06:37 UTC</p>
+                <p><b>Edited time:</b>  December 09, 2026, 07:57 UTC</p>
             </li><li class="listitem">
                 <p><b>ARN</b>:
                     <code class="code">arn:aws:iam::aws:policy/AWSTransformServerMigrationAgentPolicy</code></p>
             </li></ul></div>
      
         <h2 id="AWSTransformServerMigrationAgentPolicy-version">Policy version</h2>
-        <p><b>Policy version:</b> v4 (default)</p>
+        <p><b>Policy version:</b> v5 (default)</p>
         <p>The policy's default version is the version that defines the permissions for the policy. When a user or role with the policy makes a
             request to access an AWS resource, AWS checks the default version of the policy to determine whether to allow the request. </p>
      
@@ -542,10 +542,7 @@
       "Sid" : "FsxViaMgnCreateVolume",
       "Effect" : "Allow",
       "Action" : "fsx:CreateVolume",
-      "Resource" : [
-        "arn:aws:fsx:*:*:volume/*/*",
-        "arn:aws:fsx:*:*:storage-virtual-machine/*/*"
-      ],
+      "Resource" : "arn:aws:fsx:*:*:volume/*/*",
       "Condition" : <span>{</span>
         "ForAnyValue:StringEquals" : <span>{</span>
           "aws:CalledVia" : [
@@ -554,6 +551,46 @@
         },
         "Null" : <span>{</span>
           "aws:RequestTag/AWSApplicationMigrationServiceManaged" : "false"
+        },
+        "StringEquals" : <span>{</span>
+          "aws:RequestedRegion" : "$<span>{</span>aws:PrincipalTag/TargetRegion}",
+          "aws:ResourceAccount" : "$<span>{</span>aws:PrincipalAccount}"
+        }
+      }
+    },
+    <span>{</span>
+      "Sid" : "FsxViaMgnCreateVolumeSvm",
+      "Effect" : "Allow",
+      "Action" : "fsx:CreateVolume",
+      "Resource" : "arn:aws:fsx:*:*:storage-virtual-machine/*/*",
+      "Condition" : <span>{</span>
+        "ForAnyValue:StringEquals" : <span>{</span>
+          "aws:CalledVia" : [
+            "mgn.amazonaws.com"
+          ]
+        },
+        "StringEquals" : <span>{</span>
+          "aws:RequestedRegion" : "$<span>{</span>aws:PrincipalTag/TargetRegion}",
+          "aws:ResourceAccount" : "$<span>{</span>aws:PrincipalAccount}"
+        }
+      }
+    },
+    <span>{</span>
+      "Sid" : "FsxViaMgnCreateVolumeCloneSource",
+      "Effect" : "Allow",
+      "Action" : "fsx:CreateVolume",
+      "Resource" : [
+        "arn:aws:fsx:*:*:volume/*/*",
+        "arn:aws:fsx:*:*:snapshot/*/*"
+      ],
+      "Condition" : <span>{</span>
+        "ForAnyValue:StringEquals" : <span>{</span>
+          "aws:CalledVia" : [
+            "mgn.amazonaws.com"
+          ]
+        },
+        "Null" : <span>{</span>
+          "aws:ResourceTag/AWSApplicationMigrationServiceManaged" : "false"
         },
         "StringEquals" : <span>{</span>
           "aws:RequestedRegion" : "$<span>{</span>aws:PrincipalTag/TargetRegion}",
@@ -1181,6 +1218,39 @@
         "StringEquals" : <span>{</span>
           "aws:RequestedRegion" : "$<span>{</span>aws:PrincipalTag/TargetRegion}",
           "aws:ResourceAccount" : "$<span>{</span>aws:PrincipalAccount}"
+        }
+      }
+    },
+    <span>{</span>
+      "Sid" : "SsmViaAwsServiceImageParameterReadOnly",
+      "Effect" : "Allow",
+      "Action" : [
+        "ssm:GetParameters"
+      ],
+      "Resource" : "arn:aws:ssm:*:*:parameter/*",
+      "Condition" : <span>{</span>
+        "Bool" : <span>{</span>
+          "aws:ViaAWSService" : "true"
+        },
+        "StringEquals" : <span>{</span>
+          "aws:RequestedRegion" : "$<span>{</span>aws:PrincipalTag/TargetRegion}",
+          "aws:ResourceAccount" : "$<span>{</span>aws:PrincipalAccount}"
+        }
+      }
+    },
+    <span>{</span>
+      "Sid" : "SsmViaAwsServicePublicImageParameterReadOnly",
+      "Effect" : "Allow",
+      "Action" : [
+        "ssm:GetParameters"
+      ],
+      "Resource" : "arn:aws:ssm:*::parameter/aws/service/*",
+      "Condition" : <span>{</span>
+        "Bool" : <span>{</span>
+          "aws:ViaAWSService" : "true"
+        },
+        "StringEquals" : <span>{</span>
+          "aws:RequestedRegion" : "$<span>{</span>aws:PrincipalTag/TargetRegion}"
         }
       }
     },

@@ -1,19 +1,19 @@
 # AWS
 
-- Refreshed at: `2026-12-09T16:52:58Z`
+- Refreshed at: `2026-12-10T18:22:45Z`
 
 ## Dataset overview
 
 | Dataset | Inventory | Objects (+/~/-) | Atoms (+/-) | Files |
 | --- | ---: | ---: | ---: | --- |
-| AWS managed policies | `1,666` | `+2 / ~6 / -0` | `+24 / -0` | [snapshot](../../data/latest/aws-managed-policies.json) · [diff](../../data/diffs/2026-12-09/aws-managed-policies.json) · [reverse index](../../data/reverse-index/aws-managed-policies.json) |
+| AWS managed policies | `1,668` | `+2 / ~14 / -0` | `+314 / -1` | [snapshot](../../data/latest/aws-managed-policies.json) · [diff](../../data/diffs/2026-12-10/aws-managed-policies.json) · [reverse index](../../data/reverse-index/aws-managed-policies.json) |
 
 ## Dataset details
 
 ### AWS managed policies
 
-- Inventory: `1,666` objects.
-- Today: +2 objects, ~6 changed, +24 atoms.
-- Biggest additions: `AWSPaymentsManagerServiceRolePolicy` (+10 atoms), `AWSGlueCatalogSyncServiceRole` (+5 atoms).
-- Biggest changes: `AmazonRDSPreviewServiceRolePolicy` (+6), `AWSApplicationMigrationFullAccess` (+1), `AWSManagedAccountUserEntitlementAccess` (+1).
-- Files: [snapshot](../../data/latest/aws-managed-policies.json) · [diff](../../data/diffs/2026-12-09/aws-managed-policies.json) · [reverse index](../../data/reverse-index/aws-managed-policies.json)
+- Inventory: `1,668` objects.
+- Today: +2 objects, ~14 changed, +314 atoms, -1 atoms.
+- Biggest additions: `AWSEC2OrganizationsServiceRolePolicy` (+8 atoms), `AWSElasticLoadBalancingProxyBasicRole` (+3 atoms).
+- Biggest changes: `ReadOnlyAccess` (+99, -1), `ViewOnlyAccess` (+77), `SecurityAudit` (+70).
+- Files: [snapshot](../../data/latest/aws-managed-policies.json) · [diff](../../data/diffs/2026-12-10/aws-managed-policies.json) · [reverse index](../../data/reverse-index/aws-managed-policies.json)

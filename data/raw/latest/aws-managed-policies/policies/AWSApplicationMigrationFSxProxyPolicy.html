@@ -56,14 +56,14 @@
                 <p><b>Creation time</b>: May 31, 2026, 13:12 UTC
                 </p>
             </li><li class="listitem">
-                <p><b>Edited time:</b>  October 25, 2026, 09:47 UTC</p>
+                <p><b>Edited time:</b>  December 09, 2026, 08:37 UTC</p>
             </li><li class="listitem">
                 <p><b>ARN</b>:
                     <code class="code">arn:aws:iam::aws:policy/service-role/AWSApplicationMigrationFSxProxyPolicy</code></p>
             </li></ul></div>
      
         <h2 id="AWSApplicationMigrationFSxProxyPolicy-version">Policy version</h2>
-        <p><b>Policy version:</b> v3 (default)</p>
+        <p><b>Policy version:</b> v4 (default)</p>
         <p>The policy's default version is the version that defines the permissions for the policy. When a user or role with the policy makes a
             request to access an AWS resource, AWS checks the default version of the policy to determine whether to allow the request. </p>
      
@@ -88,7 +88,8 @@
       "Action" : [
         "fsx:DescribeVolumes",
         "fsx:DescribeStorageVirtualMachines",
-        "fsx:DescribeSnapshots"
+        "fsx:DescribeSnapshots",
+        "fsx:DescribeFileSystems"
       ],
       "Resource" : "*"
     },
