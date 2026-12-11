@@ -1,6 +1,6 @@
 {
   "appGip": true,
-  "buildId": "8fK42cvRQJUONHIG7Wjtt",
+  "buildId": "SqSj8OgHsl9JcC38A8pEB",
   "defaultLocale": "en",
   "gssp": true,
   "isExperimentalCompile": false,
@@ -5528,24 +5528,6 @@
             {
               "access": "read",
               "additional-permissions": false,
-              "category": "repos",
-              "requestPath": "/repos/{owner}/{repo}/rulesets",
-              "slug": "get-all-repository-rulesets",
-              "subcategory": "rules",
-              "verb": "get"
-            },
-            {
-              "access": "read",
-              "additional-permissions": false,
-              "category": "repos",
-              "requestPath": "/repos/{owner}/{repo}/rulesets/{ruleset_id}",
-              "slug": "get-a-repository-ruleset",
-              "subcategory": "rules",
-              "verb": "get"
-            },
-            {
-              "access": "read",
-              "additional-permissions": false,
               "category": "activity",
               "requestPath": "/repos/{owner}/{repo}/stargazers/count",
               "slug": "get-stargazer-count",
@@ -6580,7 +6562,7 @@
             },
             {
               "access": "write",
-              "additional-permissions": false,
+              "additional-permissions": true,
               "category": "orgs",
               "requestPath": "/orgs/{org}/rulesets/rule-suites",
               "slug": "list-organization-rule-suites",
@@ -6589,7 +6571,7 @@
             },
             {
               "access": "write",
-              "additional-permissions": false,
+              "additional-permissions": true,
               "category": "orgs",
               "requestPath": "/orgs/{org}/rulesets/rule-suites/{rule_suite_id}",
               "slug": "get-an-organization-rule-suite",
