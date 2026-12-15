@@ -1,0 +1,99 @@
+{
+  "added_objects": [],
+  "atom_changes": {
+    "added": [],
+    "by_facet": {
+      "added": {
+        "grant:endpoints": [
+          "DELETE /repos/{owner}/{repo}/pulls/{pull_number}/artifacts/{identifier} -> write",
+          "GET /repos/{owner}/{repo}/pulls/{pull_number}/artifacts -> read",
+          "GET /repos/{owner}/{repo}/pulls/{pull_number}/artifacts/{identifier} -> read",
+          "PATCH /repos/{owner}/{repo}/pulls/{pull_number}/artifacts/{identifier} -> write",
+          "POST /repos/{owner}/{repo}/code-scanning/agentic-autofixes -> write + additional permissions",
+          "POST /repos/{owner}/{repo}/code-scanning/agentic-autofixes -> write + additional permissions",
+          "PUT /repos/{owner}/{repo}/pulls/{pull_number}/artifacts/{identifier} -> write"
+        ]
+      },
+      "removed": {}
+    },
+    "removed": []
+  },
+  "changed_objects": [
+    {
+      "display_name": "Code scanning alerts",
+      "facet_changes": {
+        "grants": {
+          "endpoints": {
+            "added": [
+              "POST /repos/{owner}/{repo}/code-scanning/agentic-autofixes -> write + additional permissions"
+            ],
+            "removed": []
+          }
+        },
+        "restrictions": {}
+      },
+      "metadata_changes": [
+        {
+          "after": true,
+          "before": false,
+          "field": "metadata.additional_permissions_required"
+        }
+      ],
+      "source_url": "https://docs.github.com/en/rest/authentication/permissions-required-for-fine-grained-personal-access-tokens#repository-permissions-for-code-scanning-alerts",
+      "stable_id": "github-fgpat:repository:code-scanning-alerts"
+    },
+    {
+      "display_name": "Contents",
+      "facet_changes": {
+        "grants": {
+          "endpoints": {
+            "added": [
+              "POST /repos/{owner}/{repo}/code-scanning/agentic-autofixes -> write + additional permissions"
+            ],
+            "removed": []
+          }
+        },
+        "restrictions": {}
+      },
+      "metadata_changes": [],
+      "source_url": "https://docs.github.com/en/rest/authentication/permissions-required-for-fine-grained-personal-access-tokens#repository-permissions-for-contents",
+      "stable_id": "github-fgpat:repository:contents"
+    },
+    {
+      "display_name": "Pull requests",
+      "facet_changes": {
+        "grants": {
+          "endpoints": {
+            "added": [
+              "DELETE /repos/{owner}/{repo}/pulls/{pull_number}/artifacts/{identifier} -> write",
+              "GET /repos/{owner}/{repo}/pulls/{pull_number}/artifacts -> read",
+              "GET /repos/{owner}/{repo}/pulls/{pull_number}/artifacts/{identifier} -> read",
+              "PATCH /repos/{owner}/{repo}/pulls/{pull_number}/artifacts/{identifier} -> write",
+              "PUT /repos/{owner}/{repo}/pulls/{pull_number}/artifacts/{identifier} -> write"
+            ],
+            "removed": []
+          }
+        },
+        "restrictions": {}
+      },
+      "metadata_changes": [],
+      "source_url": "https://docs.github.com/en/rest/authentication/permissions-required-for-fine-grained-personal-access-tokens#repository-permissions-for-pull-requests",
+      "stable_id": "github-fgpat:repository:pull-requests"
+    }
+  ],
+  "compared_at_utc": "2026-12-15T23:16:03Z",
+  "counts": {
+    "added_atoms": 0,
+    "added_objects": 0,
+    "changed_objects": 3,
+    "current_objects": 78,
+    "previous_objects": 78,
+    "removed_atoms": 0,
+    "removed_objects": 0
+  },
+  "current_snapshot_date": "2026-12-15",
+  "dataset": "github-fgpat-permissions",
+  "platform": "github",
+  "previous_snapshot_date": "2026-12-14",
+  "removed_objects": []
+}

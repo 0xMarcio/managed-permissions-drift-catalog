@@ -56,14 +56,14 @@
                 <p><b>Creation time</b>: September 20, 2018, 20:42 UTC
                 </p>
             </li><li class="listitem">
-                <p><b>Edited time:</b>  October 09, 2026, 19:27 UTC</p>
+                <p><b>Edited time:</b>  December 10, 2026, 19:17 UTC</p>
             </li><li class="listitem">
                 <p><b>ARN</b>:
                     <code class="code">arn:aws:iam::aws:policy/ElasticLoadBalancingFullAccess</code></p>
             </li></ul></div>
      
         <h2 id="ElasticLoadBalancingFullAccess-version">Policy version</h2>
-        <p><b>Policy version:</b> v10 (default)</p>
+        <p><b>Policy version:</b> v11 (default)</p>
         <p>The policy's default version is the version that defines the permissions for the policy. When a user or role with the policy makes a
             request to access an AWS resource, AWS checks the default version of the policy to determine whether to allow the request. </p>
      
@@ -122,6 +122,11 @@
         "arc-zonal-shift:ListZonalShifts"
       ],
       "Resource" : "*"
+    },
+    <span>{</span>
+      "Effect" : "Allow",
+      "Action" : "secretsmanager:CreateSecret",
+      "Resource" : "arn:aws:secretsmanager:*:*:secret:elasticloadbalancing-nlb!*"
     }
   ]
 }</code></pre>
