@@ -4,37 +4,37 @@ Daily drift catalog for AWS managed policies, Azure built-in roles, GCP predefin
 
 ## Latest drift
 
-- Refreshed: December 16, 2026 · [daily report](docs/daily/2026-12-16.md)
+- Refreshed: December 17, 2026 · [daily report](docs/daily/2026-12-17.md)
 
 ## Platform overview
 
 | Platform | Last 7 days | Last 30 days | Main recent driver |
 | --- | --- | --- | --- |
-| AWS | `+571` net · `+2` objects · `~28` objects · `+576` atoms · `-1` atom · 2 active days | `+5,566` net · `+43` objects · `~137` objects · `+5,648` atoms · `-50` atoms · 15 active days | AWS managed policies (7d, last changed [December 15, 2026](data/diffs/2026-12-15/aws-managed-policies.json)) |
+| AWS | `+304` net · `+1` object · `~21` objects · `+336` atoms · 2 active days | `+5,608` net · `+44` objects · `~144` objects · `+5,722` atoms · `-50` atoms · 16 active days | AWS managed policies (7d, last changed [December 17, 2026](data/diffs/2026-12-17/aws-managed-policies.json)) |
 | Azure | No movement | `+34` net · `+1` object · `+34` atoms · 1 active day | Azure built-in roles (30d, last changed [November 19, 2026](data/diffs/2026-11-19/azure-built-in-roles.json)) |
-| GCP | `~4` objects · 1 active day | `+977` net · `+11` objects · `~123` objects · `+1,035` atoms · `-58` atoms · 4 active days | GCP predefined roles (7d, last changed [December 10, 2026](data/diffs/2026-12-10/gcp-predefined-roles.json)) |
-| GitHub | `~6` objects · 3 active days | `~9` objects · 5 active days | GitHub fine-grained PAT permissions (7d, last changed [December 15, 2026](data/diffs/2026-12-15/github-fgpat-permissions.json)) |
+| GCP | `+1,009` net · `+7` objects · `~189` objects · `+1,324` atoms · `-315` atoms · 1 active day | `+1,986` net · `+18` objects · `~312` objects · `+2,359` atoms · `-373` atoms · 5 active days | GCP predefined roles (7d, last changed [December 17, 2026](data/diffs/2026-12-17/gcp-predefined-roles.json)) |
+| GitHub | `~7` objects · 4 active days | `~10` objects · 6 active days | GitHub fine-grained PAT permissions (7d, last changed [December 17, 2026](data/diffs/2026-12-17/github-fgpat-permissions.json)) |
 
 ## Dataset overview
 
 | Dataset | Inventory | Last changed | Last 7 days | Last 30 days | Files |
 | --- | ---: | --- | --- | --- | --- |
-| AWS managed policies | `1,668` | [December 15, 2026](data/diffs/2026-12-15/aws-managed-policies.json) | `+571` net · `+2` objects · `~28` objects · `+576` atoms · `-1` atom · 2 active days | `+5,566` net · `+43` objects · `~137` objects · `+5,648` atoms · `-50` atoms · 15 active days | [snapshot](data/latest/aws-managed-policies.json) · [diff](data/diffs/2026-12-16/aws-managed-policies.json) · [reverse index](data/reverse-index/aws-managed-policies.json) |
-| Azure built-in roles | `507` | [November 19, 2026](data/diffs/2026-11-19/azure-built-in-roles.json) | No movement | `+34` net · `+1` object · `+34` atoms · 1 active day | [snapshot](data/latest/azure-built-in-roles.json) · [diff](data/diffs/2026-12-16/azure-built-in-roles.json) · [reverse index](data/reverse-index/azure-built-in-roles.json) |
-| GCP predefined roles | `2,422` | [December 10, 2026](data/diffs/2026-12-10/gcp-predefined-roles.json) | `~4` objects · 1 active day | `+977` net · `+11` objects · `~123` objects · `+1,035` atoms · `-58` atoms · 4 active days | [snapshot](data/latest/gcp-predefined-roles.json) · [diff](data/diffs/2026-12-16/gcp-predefined-roles.json) · [reverse index](data/reverse-index/gcp-predefined-roles.json) |
-| GitHub Actions default workflow settings | `6` | No movement | No movement | No movement | [snapshot](data/latest/github-actions-default-workflow-settings.json) · [diff](data/diffs/2026-12-16/github-actions-default-workflow-settings.json) · [reverse index](data/reverse-index/github-actions-default-workflow-settings.json) |
-| GitHub fine-grained PAT permissions | `78` | [December 15, 2026](data/diffs/2026-12-15/github-fgpat-permissions.json) | `~6` objects · 3 active days | `~9` objects · 5 active days | [snapshot](data/latest/github-fgpat-permissions.json) · [diff](data/diffs/2026-12-16/github-fgpat-permissions.json) · [reverse index](data/reverse-index/github-fgpat-permissions.json) |
-| GitHub GITHUB_TOKEN permissions | `17` | No movement | No movement | No movement | [snapshot](data/latest/github-token-permissions.json) · [diff](data/diffs/2026-12-16/github-token-permissions.json) · [reverse index](data/reverse-index/github-token-permissions.json) |
+| AWS managed policies | `1,669` | [December 17, 2026](data/diffs/2026-12-17/aws-managed-policies.json) | `+304` net · `+1` object · `~21` objects · `+336` atoms · 2 active days | `+5,608` net · `+44` objects · `~144` objects · `+5,722` atoms · `-50` atoms · 16 active days | [snapshot](data/latest/aws-managed-policies.json) · [diff](data/diffs/2026-12-17/aws-managed-policies.json) · [reverse index](data/reverse-index/aws-managed-policies.json) |
+| Azure built-in roles | `507` | [November 19, 2026](data/diffs/2026-11-19/azure-built-in-roles.json) | No movement | `+34` net · `+1` object · `+34` atoms · 1 active day | [snapshot](data/latest/azure-built-in-roles.json) · [diff](data/diffs/2026-12-17/azure-built-in-roles.json) · [reverse index](data/reverse-index/azure-built-in-roles.json) |
+| GCP predefined roles | `2,429` | [December 17, 2026](data/diffs/2026-12-17/gcp-predefined-roles.json) | `+1,009` net · `+7` objects · `~189` objects · `+1,324` atoms · `-315` atoms · 1 active day | `+1,986` net · `+18` objects · `~312` objects · `+2,359` atoms · `-373` atoms · 5 active days | [snapshot](data/latest/gcp-predefined-roles.json) · [diff](data/diffs/2026-12-17/gcp-predefined-roles.json) · [reverse index](data/reverse-index/gcp-predefined-roles.json) |
+| GitHub Actions default workflow settings | `6` | No movement | No movement | No movement | [snapshot](data/latest/github-actions-default-workflow-settings.json) · [diff](data/diffs/2026-12-17/github-actions-default-workflow-settings.json) · [reverse index](data/reverse-index/github-actions-default-workflow-settings.json) |
+| GitHub fine-grained PAT permissions | `78` | [December 17, 2026](data/diffs/2026-12-17/github-fgpat-permissions.json) | `~7` objects · 4 active days | `~10` objects · 6 active days | [snapshot](data/latest/github-fgpat-permissions.json) · [diff](data/diffs/2026-12-17/github-fgpat-permissions.json) · [reverse index](data/reverse-index/github-fgpat-permissions.json) |
+| GitHub GITHUB_TOKEN permissions | `17` | No movement | No movement | No movement | [snapshot](data/latest/github-token-permissions.json) · [diff](data/diffs/2026-12-17/github-token-permissions.json) · [reverse index](data/reverse-index/github-token-permissions.json) |
 
 ## Latest dataset movement
 
 ### AWS managed policies
 
-- Inventory: `1,668` objects.
-- Last 7 days: `+571` net · `+2` objects · `~28` objects · `+576` atoms · `-1` atom · 2 active days.
-- Last 30 days: `+5,566` net · `+43` objects · `~137` objects · `+5,648` atoms · `-50` atoms · 15 active days.
-- Recent highlights: December 15, 2026: ~14 changed, +262 atoms (`AWSConfigServiceRolePolicy` (+82)); December 10, 2026: +2 objects, ~14 changed, +314 atoms, -1 atoms (`AWSEC2OrganizationsServiceRolePolicy` (+8 atoms), `ReadOnlyAccess` (+99, -1)).
-- Files: [snapshot](data/latest/aws-managed-policies.json) · [diff](data/diffs/2026-12-16/aws-managed-policies.json) · [reverse index](data/reverse-index/aws-managed-policies.json)
+- Inventory: `1,669` objects.
+- Last 7 days: `+304` net · `+1` object · `~21` objects · `+336` atoms · 2 active days.
+- Last 30 days: `+5,608` net · `+44` objects · `~144` objects · `+5,722` atoms · `-50` atoms · 16 active days.
+- Recent highlights: December 17, 2026: +1 objects, ~7 changed, +74 atoms (`AWSMarketplaceStorefrontBuyerServiceRolePolicy` (+47 atoms), `AWSCompromisedKeyQuarantineV4` (+16)); December 15, 2026: ~14 changed, +262 atoms (`AWSConfigServiceRolePolicy` (+82)).
+- Files: [snapshot](data/latest/aws-managed-policies.json) · [diff](data/diffs/2026-12-17/aws-managed-policies.json) · [reverse index](data/reverse-index/aws-managed-policies.json)
 
 ### Azure built-in roles
 
@@ -42,34 +42,34 @@ Daily drift catalog for AWS managed policies, Azure built-in roles, GCP predefin
 - Last 7 days: No movement.
 - Last 30 days: `+34` net · `+1` object · `+34` atoms · 1 active day.
 - Recent highlights: November 19, 2026: +1 objects, +34 atoms (`Azure Arc Kubernetes Reader` (+34 atoms)).
-- Files: [snapshot](data/latest/azure-built-in-roles.json) · [diff](data/diffs/2026-12-16/azure-built-in-roles.json) · [reverse index](data/reverse-index/azure-built-in-roles.json)
+- Files: [snapshot](data/latest/azure-built-in-roles.json) · [diff](data/diffs/2026-12-17/azure-built-in-roles.json) · [reverse index](data/reverse-index/azure-built-in-roles.json)
 
 ### GCP predefined roles
 
-- Inventory: `2,422` objects.
-- Last 7 days: `~4` objects · 1 active day.
-- Last 30 days: `+977` net · `+11` objects · `~123` objects · `+1,035` atoms · `-58` atoms · 4 active days.
-- Recent highlights: December 10, 2026: ~4 changed (`DLP Administrator` (metadata only)).
-- Files: [snapshot](data/latest/gcp-predefined-roles.json) · [diff](data/diffs/2026-12-16/gcp-predefined-roles.json) · [reverse index](data/reverse-index/gcp-predefined-roles.json)
+- Inventory: `2,429` objects.
+- Last 7 days: `+1,009` net · `+7` objects · `~189` objects · `+1,324` atoms · `-315` atoms · 1 active day.
+- Last 30 days: `+1,986` net · `+18` objects · `~312` objects · `+2,359` atoms · `-373` atoms · 5 active days.
+- Recent highlights: December 17, 2026: +7 objects, ~189 changed, +1,324 atoms, -315 atoms (`Fault Testing Service Agent` (+135 atoms), `DLP Organization Data Profiles Driver` (+49, -12)).
+- Files: [snapshot](data/latest/gcp-predefined-roles.json) · [diff](data/diffs/2026-12-17/gcp-predefined-roles.json) · [reverse index](data/reverse-index/gcp-predefined-roles.json)
 
 ### GitHub fine-grained PAT permissions
 
 - Inventory: `78` objects.
-- Last 7 days: `~6` objects · 3 active days.
-- Last 30 days: `~9` objects · 5 active days.
-- Recent highlights: December 15, 2026: ~3 changed (`Pull requests` (+5)); December 14, 2026: ~1 changed (`Administration` (+2, -2)); December 11, 2026: ~2 changed (`Administration` (+2, -2)).
-- Files: [snapshot](data/latest/github-fgpat-permissions.json) · [diff](data/diffs/2026-12-16/github-fgpat-permissions.json) · [reverse index](data/reverse-index/github-fgpat-permissions.json)
+- Last 7 days: `~7` objects · 4 active days.
+- Last 30 days: `~10` objects · 6 active days.
+- Recent highlights: December 17, 2026: ~1 changed (`Contents` (+3)); December 15, 2026: ~3 changed (`Pull requests` (+5)); December 14, 2026: ~1 changed (`Administration` (+2, -2)).
+- Files: [snapshot](data/latest/github-fgpat-permissions.json) · [diff](data/diffs/2026-12-17/github-fgpat-permissions.json) · [reverse index](data/reverse-index/github-fgpat-permissions.json)
 
 ### GitHub GITHUB_TOKEN permissions
 
 - Inventory: `17` objects.
 - Last 7 days: No movement.
 - Last 30 days: No movement.
-- Files: [snapshot](data/latest/github-token-permissions.json) · [diff](data/diffs/2026-12-16/github-token-permissions.json) · [reverse index](data/reverse-index/github-token-permissions.json)
+- Files: [snapshot](data/latest/github-token-permissions.json) · [diff](data/diffs/2026-12-17/github-token-permissions.json) · [reverse index](data/reverse-index/github-token-permissions.json)
 
 ### GitHub Actions default workflow settings
 
 - Inventory: `6` objects.
 - Last 7 days: No movement.
 - Last 30 days: No movement.
-- Files: [snapshot](data/latest/github-actions-default-workflow-settings.json) · [diff](data/diffs/2026-12-16/github-actions-default-workflow-settings.json) · [reverse index](data/reverse-index/github-actions-default-workflow-settings.json)
+- Files: [snapshot](data/latest/github-actions-default-workflow-settings.json) · [diff](data/diffs/2026-12-17/github-actions-default-workflow-settings.json) · [reverse index](data/reverse-index/github-actions-default-workflow-settings.json)

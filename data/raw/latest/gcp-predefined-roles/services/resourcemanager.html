@@ -900,9 +900,7 @@
     </a>
     <section class="devsite-wrapper">
       <devsite-cookie-notification-bar></devsite-cookie-notification-bar>
-        <cloudx-track userCountry="US"></cloudx-track>
-
-<devsite-header role="banner" keep-tabs-visible>
+        <devsite-header role="banner" keep-tabs-visible>
   
     
 
@@ -1829,15 +1827,15 @@
     data-label="Site header link: Console"
     
       
-        referrerpolicy="no-referrer-when-downgrade"
+        track-type="globalNav"
       
         track-metadata-position="nav"
       
-        track-type="globalNav"
+        track-metadata-eventDetail="nav"
       
         track-name="console"
       
-        track-metadata-eventDetail="nav"
+        referrerpolicy="no-referrer-when-downgrade"
       
     >
   Console
@@ -2026,8 +2024,6 @@
     
     
       
-        referrerpolicy="no-referrer-when-downgrade"
-      
         track-metadata-position="nav"
       
         track-type="freeTrial"
@@ -2035,6 +2031,8 @@
         track-metadata-eventDetail="nav"
       
         track-name="gcpCta"
+      
+        referrerpolicy="no-referrer-when-downgrade"
       
     
     >Start free</a>
@@ -2581,15 +2579,15 @@
 
     
       
-        referrerpolicy="no-referrer-when-downgrade"
+        track-type="globalNav"
       
         track-metadata-position="nav"
       
-        track-type="globalNav"
+        track-metadata-eventDetail="nav"
       
         track-name="console"
       
-        track-metadata-eventDetail="nav"
+        referrerpolicy="no-referrer-when-downgrade"
       
     
      data-category="Site-Wide Custom Events"
@@ -4781,7 +4779,9 @@
         class="devsite-nav-title"
       ><span class="devsite-nav-text" tooltip>Audit Manager</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/automl"
         class="devsite-nav-title"
-      ><span class="devsite-nav-text" tooltip>AutoML</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/backupdr"
+      ><span class="devsite-nav-text" tooltip>AutoML</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/automotivecustomdata"
+        class="devsite-nav-title"
+      ><span class="devsite-nav-text" tooltip>Automotive Custom Data</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/backupdr"
         class="devsite-nav-title"
       ><span class="devsite-nav-text" tooltip>Backup and Disaster Recovery</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/gkebackup"
         class="devsite-nav-title"
@@ -5123,7 +5123,7 @@
         class="devsite-nav-title"
       ><span class="devsite-nav-text" tooltip>Gemini Enterprise Agent Platform</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/ces"
         class="devsite-nav-title"
-      ><span class="devsite-nav-text" tooltip>Gemini Enterprise for Customer Experience</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/cloudaicompanion"
+      ><span class="devsite-nav-text" tooltip>Gemini for customer experience</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/cloudaicompanion"
         class="devsite-nav-title"
       ><span class="devsite-nav-text" tooltip>Gemini for Google Cloud API</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/gkedataplanemanagement"
         class="devsite-nav-title"
@@ -5231,7 +5231,9 @@
         class="devsite-nav-title"
       ><span class="devsite-nav-text" tooltip>Maps Platform Datasets</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/marketplacesolutions"
         class="devsite-nav-title"
-      ><span class="devsite-nav-text" tooltip>Marketplace Solutions API</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/mediaasset"
+      ><span class="devsite-nav-text" tooltip>Marketplace Solutions API</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/mcptoolbox"
+        class="devsite-nav-title"
+      ><span class="devsite-nav-text" tooltip>MCP Toolbox</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/mediaasset"
         class="devsite-nav-title"
       ><span class="devsite-nav-text" tooltip>Media Asset</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/memorystore"
         class="devsite-nav-title"
@@ -5409,7 +5411,9 @@
         class="devsite-nav-title"
       ><span class="devsite-nav-text" tooltip>Telco Automation API</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/telemetry"
         class="devsite-nav-title"
-      ><span class="devsite-nav-text" tooltip>Telemetry API</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/transcoder"
+      ><span class="devsite-nav-text" tooltip>Telemetry API</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/telemetrymanagement"
+        class="devsite-nav-title"
+      ><span class="devsite-nav-text" tooltip>Telemetry Management</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/transcoder"
         class="devsite-nav-title"
       ><span class="devsite-nav-text" tooltip>Transcoder API</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/transferappliance"
         class="devsite-nav-title"
@@ -7455,6 +7459,10 @@ Access to list Tags and manage their associations with resources
   <p><code translate="no" dir="ltr">certificatemanager.<wbr>trustconfigs.<wbr>deleteTagBinding</code></p>
   <p><code translate="no" dir="ltr">certificatemanager.<wbr>trustconfigs.<wbr>listEffectiveTags</code></p>
   <p><code translate="no" dir="ltr">certificatemanager.<wbr>trustconfigs.<wbr>listTagBindings</code></p>
+  <p><code translate="no" dir="ltr">ces.apps.createTagBinding</code></p>
+  <p><code translate="no" dir="ltr">ces.apps.deleteTagBinding</code></p>
+  <p><code translate="no" dir="ltr">ces.apps.listEffectiveTags</code></p>
+  <p><code translate="no" dir="ltr">ces.apps.listTagBindings</code></p>
   <p><code translate="no" dir="ltr">clouddeploy.<wbr>deliveryPipelines.<wbr>createTagBinding</code></p>
   <p><code translate="no" dir="ltr">clouddeploy.<wbr>deliveryPipelines.<wbr>deleteTagBinding</code></p>
   <p><code translate="no" dir="ltr">clouddeploy.<wbr>deliveryPipelines.<wbr>listEffectiveTags</code></p>
@@ -7743,6 +7751,14 @@ Access to list Tags and manage their associations with resources
   <p><code translate="no" dir="ltr">config.<wbr>previews.<wbr>deleteTagBinding</code></p>
   <p><code translate="no" dir="ltr">config.<wbr>previews.<wbr>listEffectiveTags</code></p>
   <p><code translate="no" dir="ltr">config.<wbr>previews.<wbr>listTagBindings</code></p>
+  <p><code translate="no" dir="ltr">configdelivery.<wbr>fleetPackages.<wbr>createTagBinding</code></p>
+  <p><code translate="no" dir="ltr">configdelivery.<wbr>fleetPackages.<wbr>deleteTagBinding</code></p>
+  <p><code translate="no" dir="ltr">configdelivery.<wbr>fleetPackages.<wbr>listEffectiveTags</code></p>
+  <p><code translate="no" dir="ltr">configdelivery.<wbr>fleetPackages.<wbr>listTagBindings</code></p>
+  <p><code translate="no" dir="ltr">configdelivery.<wbr>resourceBundles.<wbr>createTagBinding</code></p>
+  <p><code translate="no" dir="ltr">configdelivery.<wbr>resourceBundles.<wbr>deleteTagBinding</code></p>
+  <p><code translate="no" dir="ltr">configdelivery.<wbr>resourceBundles.<wbr>listEffectiveTags</code></p>
+  <p><code translate="no" dir="ltr">configdelivery.<wbr>resourceBundles.<wbr>listTagBindings</code></p>
   <p><code translate="no" dir="ltr">container.<wbr>clusters.<wbr>createTagBinding</code></p>
   <p><code translate="no" dir="ltr">container.<wbr>clusters.<wbr>deleteTagBinding</code></p>
   <p><code translate="no" dir="ltr">container.<wbr>clusters.<wbr>listEffectiveTags</code></p>
@@ -7834,6 +7850,29 @@ Access to list Tags and manage their associations with resources
   <p><code translate="no" dir="ltr">eventarc.<wbr>triggers.<wbr>deleteTagBinding</code></p>
   <p><code translate="no" dir="ltr">eventarc.<wbr>triggers.<wbr>listEffectiveTags</code></p>
   <p><code translate="no" dir="ltr">eventarc.<wbr>triggers.<wbr>listTagBindings</code></p>
+  <devsite-expandable id="expandable-resourcemanager.tagUser-faulttesting.exclusionWindows.*" class="arrow-icon iamperm-wildcard-expandable">
+    <p class="showalways iamperm-marginless">
+      <span class="iamperm-wildcard"><code translate="no" dir="ltr">faulttesting.<wbr>exclusionWindows.*</code></span>
+    </p>
+    <ul class="iamperm-wildcard-list">
+      <li><code translate="no" dir="ltr">faulttesting.<wbr>exclusionWindows.<wbr>createTagBinding</code></li>
+      <li><code translate="no" dir="ltr">faulttesting.<wbr>exclusionWindows.<wbr>deleteTagBinding</code></li>
+      <li><code translate="no" dir="ltr">faulttesting.<wbr>exclusionWindows.<wbr>listEffectiveTags</code></li>
+      <li><code translate="no" dir="ltr">faulttesting.<wbr>exclusionWindows.<wbr>listTagBindings</code></li>
+    </ul>
+  </devsite-expandable>
+  <p><code translate="no" dir="ltr">faulttesting.<wbr>experimentTemplates.<wbr>createTagBinding</code></p>
+  <p><code translate="no" dir="ltr">faulttesting.<wbr>experimentTemplates.<wbr>deleteTagBinding</code></p>
+  <p><code translate="no" dir="ltr">faulttesting.<wbr>experimentTemplates.<wbr>listEffectiveTags</code></p>
+  <p><code translate="no" dir="ltr">faulttesting.<wbr>experimentTemplates.<wbr>listTagBindings</code></p>
+  <p><code translate="no" dir="ltr">faulttesting.<wbr>experiments.<wbr>createTagBinding</code></p>
+  <p><code translate="no" dir="ltr">faulttesting.<wbr>experiments.<wbr>deleteTagBinding</code></p>
+  <p><code translate="no" dir="ltr">faulttesting.<wbr>experiments.<wbr>listEffectiveTags</code></p>
+  <p><code translate="no" dir="ltr">faulttesting.<wbr>experiments.<wbr>listTagBindings</code></p>
+  <p><code translate="no" dir="ltr">faulttesting.<wbr>validations.<wbr>createTagBinding</code></p>
+  <p><code translate="no" dir="ltr">faulttesting.<wbr>validations.<wbr>deleteTagBinding</code></p>
+  <p><code translate="no" dir="ltr">faulttesting.<wbr>validations.<wbr>listEffectiveTags</code></p>
+  <p><code translate="no" dir="ltr">faulttesting.<wbr>validations.<wbr>listTagBindings</code></p>
   <p><code translate="no" dir="ltr">file.backups.createTagBinding</code></p>
   <p><code translate="no" dir="ltr">file.backups.deleteTagBinding</code></p>
   <p><code translate="no" dir="ltr">file.backups.listEffectiveTags</code></p>
@@ -8120,6 +8159,14 @@ Access to list Tags and manage their associations with resources
   <p><code translate="no" dir="ltr">secretmanager.<wbr>secrets.<wbr>deleteTagBinding</code></p>
   <p><code translate="no" dir="ltr">secretmanager.<wbr>secrets.<wbr>listEffectiveTags</code></p>
   <p><code translate="no" dir="ltr">secretmanager.<wbr>secrets.<wbr>listTagBindings</code></p>
+  <p><code translate="no" dir="ltr">securesourcemanager.<wbr>instances.<wbr>createTagBinding</code></p>
+  <p><code translate="no" dir="ltr">securesourcemanager.<wbr>instances.<wbr>deleteTagBinding</code></p>
+  <p><code translate="no" dir="ltr">securesourcemanager.<wbr>instances.<wbr>listEffectiveTags</code></p>
+  <p><code translate="no" dir="ltr">securesourcemanager.<wbr>instances.<wbr>listTagBindings</code></p>
+  <p><code translate="no" dir="ltr">securesourcemanager.<wbr>repositories.<wbr>createTagBinding</code></p>
+  <p><code translate="no" dir="ltr">securesourcemanager.<wbr>repositories.<wbr>deleteTagBinding</code></p>
+  <p><code translate="no" dir="ltr">securesourcemanager.<wbr>repositories.<wbr>listEffectiveTags</code></p>
+  <p><code translate="no" dir="ltr">securesourcemanager.<wbr>repositories.<wbr>listTagBindings</code></p>
   <p><code translate="no" dir="ltr">spanner.<wbr>instances.<wbr>createTagBinding</code></p>
   <p><code translate="no" dir="ltr">spanner.<wbr>instances.<wbr>deleteTagBinding</code></p>
   <p><code translate="no" dir="ltr">spanner.<wbr>instances.<wbr>listEffectiveTags</code></p>
@@ -8252,6 +8299,8 @@ Access to list Tags and their associations with resources
   <p><code translate="no" dir="ltr">certificatemanager.<wbr>dnsauthorizations.<wbr>listTagBindings</code></p>
   <p><code translate="no" dir="ltr">certificatemanager.<wbr>trustconfigs.<wbr>listEffectiveTags</code></p>
   <p><code translate="no" dir="ltr">certificatemanager.<wbr>trustconfigs.<wbr>listTagBindings</code></p>
+  <p><code translate="no" dir="ltr">ces.apps.listEffectiveTags</code></p>
+  <p><code translate="no" dir="ltr">ces.apps.listTagBindings</code></p>
   <p><code translate="no" dir="ltr">clouddeploy.<wbr>deliveryPipelines.<wbr>listEffectiveTags</code></p>
   <p><code translate="no" dir="ltr">clouddeploy.<wbr>deliveryPipelines.<wbr>listTagBindings</code></p>
   <p><code translate="no" dir="ltr">clouddeploy.<wbr>targets.<wbr>listEffectiveTags</code></p>
@@ -8396,6 +8445,10 @@ Access to list Tags and their associations with resources
   <p><code translate="no" dir="ltr">config.<wbr>deployments.<wbr>listTagBindings</code></p>
   <p><code translate="no" dir="ltr">config.<wbr>previews.<wbr>listEffectiveTags</code></p>
   <p><code translate="no" dir="ltr">config.<wbr>previews.<wbr>listTagBindings</code></p>
+  <p><code translate="no" dir="ltr">configdelivery.<wbr>fleetPackages.<wbr>listEffectiveTags</code></p>
+  <p><code translate="no" dir="ltr">configdelivery.<wbr>fleetPackages.<wbr>listTagBindings</code></p>
+  <p><code translate="no" dir="ltr">configdelivery.<wbr>resourceBundles.<wbr>listEffectiveTags</code></p>
+  <p><code translate="no" dir="ltr">configdelivery.<wbr>resourceBundles.<wbr>listTagBindings</code></p>
   <p><code translate="no" dir="ltr">container.<wbr>clusters.<wbr>listEffectiveTags</code></p>
   <p><code translate="no" dir="ltr">container.<wbr>clusters.<wbr>listTagBindings</code></p>
   <p><code translate="no" dir="ltr">dataflow.<wbr>jobs.<wbr>listEffectiveTags</code></p>
@@ -8438,6 +8491,14 @@ Access to list Tags and their associations with resources
   <p><code translate="no" dir="ltr">eventarc.<wbr>channels.<wbr>listTagBindings</code></p>
   <p><code translate="no" dir="ltr">eventarc.<wbr>triggers.<wbr>listEffectiveTags</code></p>
   <p><code translate="no" dir="ltr">eventarc.<wbr>triggers.<wbr>listTagBindings</code></p>
+  <p><code translate="no" dir="ltr">faulttesting.<wbr>exclusionWindows.<wbr>listEffectiveTags</code></p>
+  <p><code translate="no" dir="ltr">faulttesting.<wbr>exclusionWindows.<wbr>listTagBindings</code></p>
+  <p><code translate="no" dir="ltr">faulttesting.<wbr>experimentTemplates.<wbr>listEffectiveTags</code></p>
+  <p><code translate="no" dir="ltr">faulttesting.<wbr>experimentTemplates.<wbr>listTagBindings</code></p>
+  <p><code translate="no" dir="ltr">faulttesting.<wbr>experiments.<wbr>listEffectiveTags</code></p>
+  <p><code translate="no" dir="ltr">faulttesting.<wbr>experiments.<wbr>listTagBindings</code></p>
+  <p><code translate="no" dir="ltr">faulttesting.<wbr>validations.<wbr>listEffectiveTags</code></p>
+  <p><code translate="no" dir="ltr">faulttesting.<wbr>validations.<wbr>listTagBindings</code></p>
   <p><code translate="no" dir="ltr">file.backups.listEffectiveTags</code></p>
   <p><code translate="no" dir="ltr">file.backups.listTagBindings</code></p>
   <p><code translate="no" dir="ltr">file.<wbr>instances.<wbr>listEffectiveTags</code></p>
@@ -8565,6 +8626,10 @@ Access to list Tags and their associations with resources
   <p><code translate="no" dir="ltr">run.services.listTagBindings</code></p>
   <p><code translate="no" dir="ltr">secretmanager.<wbr>secrets.<wbr>listEffectiveTags</code></p>
   <p><code translate="no" dir="ltr">secretmanager.<wbr>secrets.<wbr>listTagBindings</code></p>
+  <p><code translate="no" dir="ltr">securesourcemanager.<wbr>instances.<wbr>listEffectiveTags</code></p>
+  <p><code translate="no" dir="ltr">securesourcemanager.<wbr>instances.<wbr>listTagBindings</code></p>
+  <p><code translate="no" dir="ltr">securesourcemanager.<wbr>repositories.<wbr>listEffectiveTags</code></p>
+  <p><code translate="no" dir="ltr">securesourcemanager.<wbr>repositories.<wbr>listTagBindings</code></p>
   <p><code translate="no" dir="ltr">spanner.<wbr>instances.<wbr>listEffectiveTags</code></p>
   <p><code translate="no" dir="ltr">spanner.<wbr>instances.<wbr>listTagBindings</code></p>
   <p><code translate="no" dir="ltr">storage.<wbr>buckets.<wbr>listEffectiveTags</code></p>
@@ -12322,10 +12387,10 @@ Access to create, delete and list TagHolds under a TagValue
           <a href="/iam/docs/roles-permissions/firebaseml#firebaseml.viewer">Firebase ML Kit Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>firebaseml.viewer</code>)
         </p>
         <p class="iamrole-marginless">
-          <a href="/iam/docs/roles-permissions/firebasecloudmessaging#firebasenotifications.admin">Firebase Cloud Messaging Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>firebasenotifications.admin</code>)
+          <a href="/iam/docs/roles-permissions/firebasecloudmessaging#firebasenotifications.admin">Firebase Cloud Messaging Admin (Deprecated)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>firebasenotifications.admin</code>)
         </p>
         <p class="iamrole-marginless">
-          <a href="/iam/docs/roles-permissions/firebasecloudmessaging#firebasenotifications.viewer">Firebase Cloud Messaging Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>firebasenotifications.viewer</code>)
+          <a href="/iam/docs/roles-permissions/firebasecloudmessaging#firebasenotifications.viewer">Firebase Cloud Messaging Viewer (Deprecated)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>firebasenotifications.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/firebaseperformance#firebaseperformance.admin">Firebase Performance Reporting Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>firebaseperformance.admin</code>)
@@ -12565,7 +12630,7 @@ Access to create, delete and list TagHolds under a TagValue
           <a href="/iam/docs/roles-permissions/lustre#lustre.viewer">Google Cloud Managed Lustre Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>lustre.viewer</code>)
         </p>
         <p class="iamrole-marginless">
-          <a href="/iam/docs/roles-permissions/maintenance#maintenance.admin">Maintenance Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>maintenance.admin</code>)
+          <a href="/iam/docs/roles-permissions/maintenance#maintenance.admin">Maintenance API Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>maintenance.admin</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/maintenance#maintenance.viewer">Maintenance API Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>maintenance.viewer</code>)
@@ -12715,7 +12780,13 @@ Access to create, delete and list TagHolds under a TagValue
           <a href="/iam/docs/roles-permissions/netappcloudvolumes#netappcloudvolumes.viewer">NetApp Cloud Volumes Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>netappcloudvolumes.viewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkmanagement#networkmanagement.admin">Network Management Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkmanagement.admin</code>)
@@ -13160,6 +13231,12 @@ Access to create, delete and list TagHolds under a TagValue
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/telemetry#telemetry.editor">Telemetry Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>telemetry.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/telemetrymanagement#telemetrymanagement.admin">Telemetry Management Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>telemetrymanagement.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/telemetrymanagement#telemetrymanagement.viewer">Telemetry Management Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>telemetrymanagement.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/tpu#tpu.admin">TPU Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>tpu.admin</code>)
@@ -15796,6 +15873,9 @@ Access to create, delete and list TagHolds under a TagValue
               <a href="/iam/docs/roles-permissions/managedidentities#managedidentities.serviceAgent">Cloud Managed Identities Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>managedidentities.serviceAgent</code>)
             </li>
             <li>
+              <a href="/iam/docs/roles-permissions/mcptoolbox#mcptoolbox.serviceAgent">MCP Toolbox Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>mcptoolbox.serviceAgent</code>)
+            </li>
+            <li>
               <a href="/iam/docs/roles-permissions/memcache#memcache.serviceAgent">Cloud Memorystore Memcached Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>memcache.serviceAgent</code>)
             </li>
             <li>
@@ -17227,10 +17307,10 @@ Access to create, delete and list TagHolds under a TagValue
           <a href="/iam/docs/roles-permissions/firebaseml#firebaseml.viewer">Firebase ML Kit Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>firebaseml.viewer</code>)
         </p>
         <p class="iamrole-marginless">
-          <a href="/iam/docs/roles-permissions/firebasecloudmessaging#firebasenotifications.admin">Firebase Cloud Messaging Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>firebasenotifications.admin</code>)
+          <a href="/iam/docs/roles-permissions/firebasecloudmessaging#firebasenotifications.admin">Firebase Cloud Messaging Admin (Deprecated)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>firebasenotifications.admin</code>)
         </p>
         <p class="iamrole-marginless">
-          <a href="/iam/docs/roles-permissions/firebasecloudmessaging#firebasenotifications.viewer">Firebase Cloud Messaging Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>firebasenotifications.viewer</code>)
+          <a href="/iam/docs/roles-permissions/firebasecloudmessaging#firebasenotifications.viewer">Firebase Cloud Messaging Viewer (Deprecated)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>firebasenotifications.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/firebaseperformance#firebaseperformance.admin">Firebase Performance Reporting Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>firebaseperformance.admin</code>)
@@ -17464,7 +17544,7 @@ Access to create, delete and list TagHolds under a TagValue
           <a href="/iam/docs/roles-permissions/lustre#lustre.viewer">Google Cloud Managed Lustre Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>lustre.viewer</code>)
         </p>
         <p class="iamrole-marginless">
-          <a href="/iam/docs/roles-permissions/maintenance#maintenance.admin">Maintenance Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>maintenance.admin</code>)
+          <a href="/iam/docs/roles-permissions/maintenance#maintenance.admin">Maintenance API Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>maintenance.admin</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/maintenance#maintenance.viewer">Maintenance API Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>maintenance.viewer</code>)
@@ -17611,7 +17691,13 @@ Access to create, delete and list TagHolds under a TagValue
           <a href="/iam/docs/roles-permissions/netappcloudvolumes#netappcloudvolumes.viewer">NetApp Cloud Volumes Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>netappcloudvolumes.viewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkmanagement#networkmanagement.admin">Network Management Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkmanagement.admin</code>)
@@ -18023,6 +18109,12 @@ Access to create, delete and list TagHolds under a TagValue
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/telemetry#telemetry.editor">Telemetry Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>telemetry.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/telemetrymanagement#telemetrymanagement.admin">Telemetry Management Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>telemetrymanagement.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/telemetrymanagement#telemetrymanagement.viewer">Telemetry Management Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>telemetrymanagement.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/tpu#tpu.admin">TPU Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>tpu.admin</code>)
@@ -21048,6 +21140,9 @@ Access to create, delete and list TagHolds under a TagValue
             <li>
               <a href="/iam/docs/roles-permissions/dspm#dspm.serviceAgent">DSPM Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>dspm.serviceAgent</code>)
             </li>
+            <li>
+              <a href="/iam/docs/roles-permissions/faulttesting#faulttesting.serviceAgent">Fault Testing Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>faulttesting.serviceAgent</code>)
+            </li>
           </ul>
         </devsite-expandable>
       </td>
@@ -21086,6 +21181,9 @@ Access to create, delete and list TagHolds under a TagValue
           <ul class="serviceagentrole-list">
             <li>
               <a href="/iam/docs/roles-permissions/dspm#dspm.serviceAgent">DSPM Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>dspm.serviceAgent</code>)
+            </li>
+            <li>
+              <a href="/iam/docs/roles-permissions/faulttesting#faulttesting.serviceAgent">Fault Testing Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>faulttesting.serviceAgent</code>)
             </li>
           </ul>
         </devsite-expandable>
@@ -21167,6 +21265,9 @@ Access to create, delete and list TagHolds under a TagValue
             </li>
             <li>
               <a href="/iam/docs/roles-permissions/dspm#dspm.serviceAgent">DSPM Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>dspm.serviceAgent</code>)
+            </li>
+            <li>
+              <a href="/iam/docs/roles-permissions/faulttesting#faulttesting.serviceAgent">Fault Testing Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>faulttesting.serviceAgent</code>)
             </li>
           </ul>
         </devsite-expandable>
@@ -21309,6 +21410,9 @@ Access to create, delete and list TagHolds under a TagValue
             <li>
               <a href="/iam/docs/roles-permissions/dspm#dspm.serviceAgent">DSPM Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>dspm.serviceAgent</code>)
             </li>
+            <li>
+              <a href="/iam/docs/roles-permissions/faulttesting#faulttesting.serviceAgent">Fault Testing Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>faulttesting.serviceAgent</code>)
+            </li>
           </ul>
         </devsite-expandable>
       </td>
@@ -21439,6 +21543,9 @@ Access to create, delete and list TagHolds under a TagValue
               <a href="/iam/docs/roles-permissions/dspm#dspm.serviceAgent">DSPM Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>dspm.serviceAgent</code>)
             </li>
             <li>
+              <a href="/iam/docs/roles-permissions/faulttesting#faulttesting.serviceAgent">Fault Testing Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>faulttesting.serviceAgent</code>)
+            </li>
+            <li>
               <a href="/iam/docs/roles-permissions/hypercomputecluster#hypercomputecluster.serviceAgent">Cluster Director Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>hypercomputecluster.serviceAgent</code>)
             </li>
             <li>
@@ -21499,6 +21606,9 @@ Access to create, delete and list TagHolds under a TagValue
               <a href="/iam/docs/roles-permissions/dspm#dspm.serviceAgent">DSPM Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>dspm.serviceAgent</code>)
             </li>
             <li>
+              <a href="/iam/docs/roles-permissions/faulttesting#faulttesting.serviceAgent">Fault Testing Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>faulttesting.serviceAgent</code>)
+            </li>
+            <li>
               <a href="/iam/docs/roles-permissions/hypercomputecluster#hypercomputecluster.serviceAgent">Cluster Director Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>hypercomputecluster.serviceAgent</code>)
             </li>
             <li>
@@ -21546,6 +21656,9 @@ Access to create, delete and list TagHolds under a TagValue
             <li>
               <a href="/iam/docs/roles-permissions/dspm#dspm.serviceAgent">DSPM Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>dspm.serviceAgent</code>)
             </li>
+            <li>
+              <a href="/iam/docs/roles-permissions/faulttesting#faulttesting.serviceAgent">Fault Testing Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>faulttesting.serviceAgent</code>)
+            </li>
           </ul>
         </devsite-expandable>
       </td>
@@ -21584,6 +21697,9 @@ Access to create, delete and list TagHolds under a TagValue
           <ul class="serviceagentrole-list">
             <li>
               <a href="/iam/docs/roles-permissions/dspm#dspm.serviceAgent">DSPM Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>dspm.serviceAgent</code>)
+            </li>
+            <li>
+              <a href="/iam/docs/roles-permissions/faulttesting#faulttesting.serviceAgent">Fault Testing Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>faulttesting.serviceAgent</code>)
             </li>
           </ul>
         </devsite-expandable>
@@ -21686,6 +21802,9 @@ Access to create, delete and list TagHolds under a TagValue
             </li>
             <li>
               <a href="/iam/docs/roles-permissions/dspm#dspm.serviceAgent">DSPM Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>dspm.serviceAgent</code>)
+            </li>
+            <li>
+              <a href="/iam/docs/roles-permissions/faulttesting#faulttesting.serviceAgent">Fault Testing Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>faulttesting.serviceAgent</code>)
             </li>
             <li>
               <a href="/iam/docs/roles-permissions/securitycenter#securitycenter.controlServiceAgent">Security Center Control Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>securitycenter.controlServiceAgent</code>)
@@ -21831,6 +21950,9 @@ Access to create, delete and list TagHolds under a TagValue
             <li>
               <a href="/iam/docs/roles-permissions/dspm#dspm.serviceAgent">DSPM Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>dspm.serviceAgent</code>)
             </li>
+            <li>
+              <a href="/iam/docs/roles-permissions/faulttesting#faulttesting.serviceAgent">Fault Testing Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>faulttesting.serviceAgent</code>)
+            </li>
           </ul>
         </devsite-expandable>
       </td>
@@ -21962,7 +22084,7 @@ Access to create, delete and list TagHolds under a TagValue
 <devsite-content-footer class="nocontent">
   <div data-nosnippet>
     <p>Except as otherwise noted, the content of this page is licensed under the <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 License</a>, and code samples are licensed under the <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0 License</a>. For details, see the <a href="https://developers.google.com/site-policies">Google Developers Site Policies</a>. Java is a registered trademark of Oracle and/or its affiliates.</p>
-    <p>Last updated 2026-12-14 UTC.</p>
+    <p>Last updated 2026-12-16 UTC.</p>
   </div>
 </devsite-content-footer>
 
@@ -22013,7 +22135,7 @@ Access to create, delete and list TagHolds under a TagValue
   
   
     <template class="devsite-content-data-template">
-      [[["Easy to understand","easyToUnderstand","thumb-up"],["Solved my problem","solvedMyProblem","thumb-up"],["Other","otherUp","thumb-up"]],[["Hard to understand","hardToUnderstand","thumb-down"],["Incorrect information or sample code","incorrectInformationOrSampleCode","thumb-down"],["Missing the information/samples I need","missingTheInformationSamplesINeed","thumb-down"],["Other","otherDown","thumb-down"]],["Last updated 2026-12-14 UTC."],[],[]]
+      [[["Easy to understand","easyToUnderstand","thumb-up"],["Solved my problem","solvedMyProblem","thumb-up"],["Other","otherUp","thumb-up"]],[["Hard to understand","hardToUnderstand","thumb-down"],["Incorrect information or sample code","incorrectInformationOrSampleCode","thumb-down"],["Missing the information/samples I need","missingTheInformationSamplesINeed","thumb-down"],["Other","otherDown","thumb-down"]],["Last updated 2026-12-16 UTC."],[],[]]
     </template>
   
 </div>
@@ -22045,7 +22167,7 @@ Access to create, delete and list TagHolds under a TagValue
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 1)"
-            track-type="footer link"track-name="see all products"track-metadata-child_headline="products and pricing"track-metadata-position="footer"track-metadata-module="footer"track-metadata-eventDetail="cloud.google.com/products/">
+            track-metadata-child_headline="products and pricing"track-metadata-position="footer"track-metadata-eventDetail="cloud.google.com/products/"track-name="see all products"track-metadata-module="footer"track-type="footer link">
             
           
             See all products
@@ -22062,7 +22184,7 @@ Access to create, delete and list TagHolds under a TagValue
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 2)"
-            track-metadata-eventDetail="cloud.google.com/pricing/"track-metadata-module="footer"track-metadata-position="footer"track-name="google cloud pricing"track-type="footer link"track-metadata-child_headline="products and pricing">
+            track-metadata-eventDetail="cloud.google.com/pricing/"track-metadata-position="footer"track-metadata-child_headline="products and pricing"track-metadata-module="footer"track-type="footer link"track-name="google cloud pricing">
             
           
             Google Cloud pricing
@@ -22079,7 +22201,7 @@ Access to create, delete and list TagHolds under a TagValue
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 3)"
-            track-metadata-child_headline="resources"track-type="footer link"track-name="google cloud marketplace"track-metadata-module="footer"track-metadata-eventDetail="cloud.google.com/marketplace/"track-metadata-position="footer">
+            track-metadata-child_headline="resources"track-metadata-position="footer"track-metadata-module="footer"track-name="google cloud marketplace"track-metadata-eventDetail="cloud.google.com/marketplace/"track-type="footer link">
             
           
             Google Cloud Marketplace
@@ -22096,7 +22218,7 @@ Access to create, delete and list TagHolds under a TagValue
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 4)"
-            track-metadata-eventDetail="cloud.google.com/contact/"track-metadata-child_headline="engage"track-metadata-position="footer"track-name="contact sales"track-type="footer link"track-metadata-module="footer">
+            track-metadata-child_headline="engage"track-metadata-module="footer"track-metadata-eventDetail="cloud.google.com/contact/"track-metadata-position="footer"track-name="contact sales"track-type="footer link">
             
               
               
@@ -22123,7 +22245,7 @@ Access to create, delete and list TagHolds under a TagValue
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 1)"
-            track-metadata-module="footer"track-metadata-child_headline="engage"track-metadata-eventDetail="www.googlecloudcommunity.com"target="_blank"track-metadata-position="footer"track-name="google cloud community"track-type="footer link"rel="noopener">
+            rel="noopener"track-metadata-module="footer"track-name="google cloud community"track-metadata-eventDetail="www.googlecloudcommunity.com"track-metadata-child_headline="engage"track-type="footer link"target="_blank"track-metadata-position="footer">
             
           
             Community forums
@@ -22140,7 +22262,7 @@ Access to create, delete and list TagHolds under a TagValue
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 2)"
-            track-metadata-position="footer"track-metadata-module="footer"track-name="support"track-type="footer link"track-metadata-eventDetail="cloud.google.com/support-hub/"track-metadata-child_headline="resources">
+            track-type="footer link"track-metadata-position="footer"track-name="support"track-metadata-child_headline="resources"track-metadata-eventDetail="cloud.google.com/support-hub/"track-metadata-module="footer">
             
           
             Support
@@ -22157,7 +22279,7 @@ Access to create, delete and list TagHolds under a TagValue
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 3)"
-            track-metadata-module="footer"track-metadata-eventDetail="cloud.google.com/release-notes/"track-metadata-child_headline="resources"track-metadata-position="footer"track-name="release notes"track-type="footer link">
+            track-metadata-eventDetail="cloud.google.com/release-notes/"track-name="release notes"track-metadata-module="footer"track-type="footer link"track-metadata-child_headline="resources"track-metadata-position="footer">
             
           
             Release Notes
@@ -22174,7 +22296,7 @@ Access to create, delete and list TagHolds under a TagValue
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 4)"
-            track-name="system status"target="_blank"track-type="footer link"track-metadata-module="footer"track-metadata-position="footer"track-metadata-eventDetail="status.cloud.google.com"track-metadata-child_headline="resources">
+            track-metadata-child_headline="resources"track-metadata-position="footer"track-metadata-eventDetail="status.cloud.google.com"track-metadata-module="footer"track-type="footer link"track-name="system status"target="_blank">
             
               
               
@@ -22201,7 +22323,7 @@ Access to create, delete and list TagHolds under a TagValue
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 1)"
-            track-metadata-child_headline="resources"track-name="github"track-type="footer link"track-metadata-module="footer"track-metadata-position="footer"track-metadata-eventDetail="github.com/googlecloudPlatform/">
+            track-name="github"track-metadata-position="footer"track-type="footer link"track-metadata-eventDetail="github.com/googlecloudPlatform/"track-metadata-module="footer"track-metadata-child_headline="resources">
             
           
             GitHub
@@ -22218,7 +22340,7 @@ Access to create, delete and list TagHolds under a TagValue
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 2)"
-            track-metadata-eventDetail="cloud.google.com/docs/get-started/"track-metadata-child_headline="resources"track-metadata-position="footer"track-metadata-module="footer"track-name="google cloud quickstarts"track-type="footer link">
+            track-metadata-position="footer"track-type="footer link"track-metadata-child_headline="resources"track-name="google cloud quickstarts"track-metadata-eventDetail="cloud.google.com/docs/get-started/"track-metadata-module="footer">
             
           
             Getting Started with Google Cloud
@@ -22235,7 +22357,7 @@ Access to create, delete and list TagHolds under a TagValue
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 3)"
-            track-metadata-eventDetail="cloud.google.com/docs/samples"track-metadata-child_headline="resources"track-metadata-module="footer"track-metadata-position="footer"track-name="code samples"track-type="footer link">
+            track-name="code samples"track-metadata-module="footer"track-type="footer link"track-metadata-child_headline="resources"track-metadata-eventDetail="cloud.google.com/docs/samples"track-metadata-position="footer">
             
           
             Code samples
@@ -22252,7 +22374,7 @@ Access to create, delete and list TagHolds under a TagValue
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 4)"
-            track-metadata-position="footer"track-metadata-module="footer"track-name="cloud architecture center"track-type="footer link"track-metadata-eventDetail="cloud.google.com/architecture/"track-metadata-child_headline="resources">
+            track-name="cloud architecture center"track-metadata-eventDetail="cloud.google.com/architecture/"track-type="footer link"track-metadata-child_headline="resources"track-metadata-position="footer"track-metadata-module="footer">
             
           
             Cloud Architecture Center
@@ -22269,7 +22391,7 @@ Access to create, delete and list TagHolds under a TagValue
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 5)"
-            track-type="footer link"track-name="training"track-metadata-module="footer"track-metadata-position="footer"track-metadata-child_headline="resources"track-metadata-eventDetail="cloud.google.com/learn/training/">
+            track-metadata-module="footer"track-metadata-eventDetail="cloud.google.com/learn/training/"track-metadata-position="footer"track-metadata-child_headline="resources"track-name="training"track-type="footer link">
             
           
             Training and Certification
@@ -22286,7 +22408,7 @@ Access to create, delete and list TagHolds under a TagValue
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 6)"
-            track-metadata-eventDetail="me.developers.google.com/"track-name="builders hub"track-type="footer link"track-metadata-position="footer"track-metadata-child_headline="resources"track-metadata-module="footer">
+            track-metadata-eventDetail="me.developers.google.com/"track-type="footer link"track-metadata-module="footer"track-metadata-position="footer"track-name="builders hub"track-metadata-child_headline="resources">
             
               
               
@@ -22313,7 +22435,7 @@ Access to create, delete and list TagHolds under a TagValue
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 1)"
-            track-metadata-module="footer"track-metadata-child_headline="engage"track-type="footer link"track-name="blog"track-metadata-eventDetail="cloud.google.com/blog/"track-metadata-position="footer">
+            track-type="footer link"track-name="blog"track-metadata-child_headline="engage"track-metadata-module="footer"track-metadata-eventDetail="cloud.google.com/blog/"track-metadata-position="footer">
             
           
             Blog
@@ -22330,7 +22452,7 @@ Access to create, delete and list TagHolds under a TagValue
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 2)"
-            track-metadata-eventDetail="cloud.google.com/events/"track-name="events"track-type="footer link"track-metadata-child_headline="engage"track-metadata-position="footer"track-metadata-module="footer">
+            track-metadata-module="footer"track-metadata-eventDetail="cloud.google.com/events/"track-metadata-child_headline="engage"track-type="footer link"track-metadata-position="footer"track-name="events">
             
           
             Events
@@ -22347,7 +22469,7 @@ Access to create, delete and list TagHolds under a TagValue
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 3)"
-            track-metadata-child_headline="engage"track-type="footer link"track-name="follow on x"track-metadata-eventDetail="x.com/googlecloud"track-metadata-module="footer"track-metadata-position="footer"target="_blank"rel="noopener">
+            track-metadata-module="footer"track-name="follow on x"track-metadata-child_headline="engage"track-metadata-position="footer"track-metadata-eventDetail="x.com/googlecloud"track-type="footer link"rel="noopener"target="_blank">
             
           
             X (Twitter)
@@ -22364,7 +22486,7 @@ Access to create, delete and list TagHolds under a TagValue
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 4)"
-            track-metadata-module="footer"track-metadata-eventDetail="www.youtube.com/googlecloud"rel="noopener"track-metadata-position="footer"track-metadata-child_headline="engage"track-type="footer link"track-name="google cloud on youtube"target="_blank">
+            target="_blank"track-type="footer link"rel="noopener"track-name="google cloud on youtube"track-metadata-module="footer"track-metadata-eventDetail="www.youtube.com/googlecloud"track-metadata-child_headline="engage"track-metadata-position="footer">
             
           
             Google Cloud on YouTube
@@ -22381,7 +22503,7 @@ Access to create, delete and list TagHolds under a TagValue
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 5)"
-            track-name="google cloud tech on youtube"track-type="footer link"rel="noopener"track-metadata-child_headline="engage"track-metadata-eventDetail="www.youtube.com/googlecloudplatform"target="_blank"track-metadata-module="footer"track-metadata-position="footer">
+            track-metadata-child_headline="engage"target="_blank"track-metadata-module="footer"rel="noopener"track-metadata-position="footer"track-name="google cloud tech on youtube"track-metadata-eventDetail="www.youtube.com/googlecloudplatform"track-type="footer link">
             
               
               
@@ -22499,17 +22621,17 @@ Access to create, delete and list TagHolds under a TagValue
            data-category="Site-Wide Custom Events"
            data-label="Footer About Google link"
          
-           track-metadata-eventDetail="//about.google/"
-         
-           track-metadata-position="footer"
+           track-type="footer link"
          
            track-metadata-module="utility footer"
          
-           track-type="footer link"
-         
            track-name="about google"
          
+           track-metadata-eventDetail="//about.google/"
+         
            target="_blank"
+         
+           track-metadata-position="footer"
          >
           About Google
         </a>
@@ -22531,11 +22653,11 @@ Access to create, delete and list TagHolds under a TagValue
          
            track-metadata-position="footer"
          
+           track-name="privacy"
+         
            target="_blank"
          
            track-type="footer link"
-         
-           track-name="privacy"
          >
           Privacy
         </a>
@@ -22551,15 +22673,15 @@ Access to create, delete and list TagHolds under a TagValue
            data-category="Site-Wide Custom Events"
            data-label="Footer Site terms link"
          
+           target="_blank"
+         
            track-metadata-position="footer"
          
            track-metadata-module="utility footer"
          
-           track-metadata-eventDetail="//www.google.com/intl/en/policies/terms/regional.html"
-         
-           target="_blank"
-         
            track-type="footer link"
+         
+           track-metadata-eventDetail="//www.google.com/intl/en/policies/terms/regional.html"
          
            track-name="site terms"
          >
@@ -22577,15 +22699,15 @@ Access to create, delete and list TagHolds under a TagValue
            data-category="Site-Wide Custom Events"
            data-label="Footer Google Cloud terms link"
          
-           track-metadata-position="footer"
+           track-metadata-eventDetail="//cloud.google.com/product-terms"
+         
+           track-metadata-module="utility footer"
          
            track-type="footer link"
          
-           track-metadata-eventDetail="//cloud.google.com/product-terms"
+           track-metadata-position="footer"
          
            track-name="google cloud terms"
-         
-           track-metadata-module="utility footer"
          >
           Google Cloud terms
         </a>
@@ -22601,17 +22723,17 @@ Access to create, delete and list TagHolds under a TagValue
            data-category="Site-Wide Custom Events"
            data-label="Footer Manage cookies link"
          
-           track-type="footer link"
+           track-metadata-position="footer"
          
            track-name="Manage cookies"
          
-           aria-hidden="true"
-         
-           track-metadata-position="footer"
-         
            track-metadata-eventDetail="#"
          
+           track-type="footer link"
+         
            track-metadata-module="utility footer"
+         
+           aria-hidden="true"
          >
           Manage cookies
         </a>
@@ -22627,6 +22749,8 @@ Access to create, delete and list TagHolds under a TagValue
            data-category="Site-Wide Custom Events"
            data-label="Footer Our third decade of climate action: join us link"
          
+           track-metadata-position="footer"
+         
            track-metadata-module="utility footer"
          
            track-type="footer link"
@@ -22634,8 +22758,6 @@ Access to create, delete and list TagHolds under a TagValue
            track-name="Our third decade of climate action: join us"
          
            track-metadata-eventDetail="/sustainability/"
-         
-           track-metadata-position="footer"
          >
           Our third decade of climate action: join us
         </a>
@@ -22653,15 +22775,15 @@ Access to create, delete and list TagHolds under a TagValue
            data-category="Site-Wide Custom Events"
            data-label="Footer Subscribe link"
          
-           track-metadata-position="footer"
-         
            track-metadata-eventDetail="/newsletter/"
          
-           track-metadata-module="utility footer"
+           track-type="footer link"
          
            track-name="subscribe"
          
-           track-type="footer link"
+           track-metadata-module="utility footer"
+         
+           track-metadata-position="footer"
          >
           Subscribe
         </a>
@@ -22744,22 +22866,13 @@ Access to create, delete and list TagHolds under a TagValue
     
     
     
-<cloudx-user></cloudx-user>
-
-
-
-
-  
-    <cloudx-free-trial-eligible-store freeTrialEligible="true"></cloudx-free-trial-eligible-store>
-  
-
     
-<script nonce="k1OHgpQKrzcPL5nQn0bBoPrifmKUPh">
+<script nonce="jBN5BgiPB2oVeF9D5rRItvQMA41erw">
   
   (function(d,e,v,s,i,t,E){d['GoogleDevelopersObject']=i;
     t=e.createElement(v);t.async=1;t.src=s;E=e.getElementsByTagName(v)[0];
     E.parentNode.insertBefore(t,E);})(window, document, 'script',
-    'https://www.gstatic.com/devrel-devsite/prod/v5a4ce6f164184121c7f597402277bca911eae3d163b0fac5e6459801005262cd/clouddocs/js/app_loader.js', '[39,"en",null,"/js/devsite_app_module.js","https://www.gstatic.com/devrel-devsite/prod/v5a4ce6f164184121c7f597402277bca911eae3d163b0fac5e6459801005262cd","https://www.gstatic.com/devrel-devsite/prod/v5a4ce6f164184121c7f597402277bca911eae3d163b0fac5e6459801005262cd/clouddocs","https://clouddocs-dot-devsite-v2-prod.appspot.com",null,null,["/_pwa/clouddocs/manifest.json","https://www.gstatic.com/devrel-devsite/prod/v5a4ce6f164184121c7f597402277bca911eae3d163b0fac5e6459801005262cd/images/video-placeholder.svg","https://www.gstatic.com/devrel-devsite/prod/v5a4ce6f164184121c7f597402277bca911eae3d163b0fac5e6459801005262cd/clouddocs/images/favicons/onecloud/favicon.ico","https://www.gstatic.com/devrel-devsite/prod/v5a4ce6f164184121c7f597402277bca911eae3d163b0fac5e6459801005262cd/clouddocs/images/lockup_full_color.svg","https://fonts.googleapis.com/css?family=Google+Sans+Flex:400,500|Roboto:400,400italic,500,500italic,700,700italic|Roboto+Mono:400,500,700&display=swap"],1,null,[1,6,8,12,14,17,21,25,50,52,63,70,75,76,80,87,91,92,93,97,98,100,101,102,103,104,105,107,108,109,110,112,113,117,118,120,122,124,125,126,127,129,130,131,132,133,134,135,136,138,140,141,147,148,149,151,152,156,157,158,159,161,163,164,168,169,170,179,180,182,183,186,191,193,196],"GOOGLE_API_KEY_REDACTED","GOOGLE_API_KEY_REDACTED","docs.cloud.google.com","GOOGLE_API_KEY_REDACTED","GOOGLE_API_KEY_REDACTED",null,null,null,["Concierge__enable_pushui","Profiles__enable_stripe_subscription_management","DevPro__enable_google_one_card","MiscFeatureFlags__developers_footer_image","MiscFeatureFlags__gdp_dashboard_reskin_enabled","DevPro__enable_embed_profile_creation","Search__enable_dynamic_content_confidential_banner","Concierge__enable_devsite_llm_tools","Profiles__enable_playlist_community_acl","MiscFeatureFlags__enable_markdown_accept_header","DevPro__enable_cloud_innovators_plus","Search__enable_page_map","Profiles__enable_callout_notifications","MiscFeatureFlags__developers_footer_dark_image","Profiles__enable_targeted_hero","Profiles__enable_page_saving","Profiles__enable_join_program_group_endpoint","TpcFeatures__proxy_prod_host","DevPro__remove_eu_tax_intake_form","Profiles__enable_profile_collections","MiscFeatureFlags__enable_explain_this_code","Profiles__enable_auto_apply_credits","Cloud__cache_serialized_dynamic_content","DevPro__enable_nvidia_credits_card","Profiles__enable_complete_playlist_endpoint","Profiles__enable_dashboard_curated_recommendations","Cloud__enable_cloud_dlp_service","Analytics__enable_devpro_interaction_logging","DevPro__enable_g1_integration","MiscFeatureFlags__enable_project_variables","Cloud__enable_cloud_shell","TpcFeatures__enable_unmirrored_page_left_nav","DevPro__enable_google_payments_buyflow","MiscFeatureFlags__enable_dark_theme","EngEduTelemetry__enable_engedu_telemetry","DevPro__enable_credits_banner","Profiles__enable_developer_profile_pages_as_content","DevPro__enable_g1_ineligible_redirect","Concierge__enable_remove_info_panel_tags","Cloud__enable_cloudx_experiment_ids","MiscFeatureFlags__enable_variable_operator","DevPro__enable_devpro_offers","OnSwitch__enable","Search__enable_ai_search_summaries_for_all","DevPro__enable_devsite_captcha","MiscFeatureFlags__enable_explicit_template_dependencies","SignIn__enable_l1_signup_flow","MiscFeatureFlags__enable_variable_operator_index_yaml","Profiles__enable_awarding_url","MiscFeatureFlags__enable_md_servepath_rendering","MiscFeatureFlags__enable_markdown_noindex_and_link_tags","Profiles__enable_completecodelab_endpoint","Profiles__enable_user_type","Profiles__enable_completequiz_endpoint","AIStudioInteractionsToggle__interactions_are_default","DeveloperKnowledge__enable_dk_agent","DevPro__enable_vertex_credit_card","Profiles__enable_purchase_prompts","MiscFeatureFlags__enable_framebox_badge_methods","MiscFeatureFlags__remove_cross_domain_tracking_params","Profiles__enable_developer_profile_benefits_ui_redesign","Concierge__enable_concierge_restricted","MiscFeatureFlags__enable_appearance_cookies","ProgramGroups__enable_auto_enroll","DevPro__enable_free_benefits","CloudShell__cloud_code_overflow_menu","Cloud__enable_legacy_calculator_redirect","Analytics__enable_clearcut_logging","Experiments__reqs_query_experiments","Profiles__enable_developer_profiles_callout","DevPro__enable_firebase_workspaces_card","Home__enable_chatbot","DevPro__enable_developer_subscriptions","BookNav__enable_tenant_cache_key","DevPro__enable_google_payments","Profiles__require_profile_eligibility_for_signin","DevPro__enable_code_assist","MiscFeatureFlags__enable_firebase_utm","DevPro__enable_enterprise","Search__enable_suggestions_from_borg","MiscFeatureFlags__fix_lower_breadcrumbs","Profiles__enable_recognition_badges","Cloud__enable_free_trial_server_call","Cloud__enable_cloud_shell_fte_user_flow","Cloud__fast_free_trial","CloudShell__cloud_shell_button","MiscFeatureFlags__enable_view_transitions","Profiles__enable_public_developer_profiles","Concierge__enable_actions_menu","Search__enable_ai_eligibility_checks"],null,null,"GOOGLE_API_KEY_REDACTED","https://developerscontentserving-pa.clients6.google.com","GOOGLE_API_KEY_REDACTED","https://developerscontentsearch-pa.clients6.google.com",1,4,1,"https://developerprofiles-pa.clients6.google.com",[39,"clouddocs","Google Cloud Documentation","docs.cloud.google.com",null,"clouddocs-dot-devsite-v2-prod.appspot.com",null,null,[1,1,null,null,null,null,null,null,null,null,null,[1],null,null,null,null,null,1,[1],[null,null,null,[1,20],"/terms/recommendations"],[1],null,[1],[1,null,1],null,[1]],null,[54,null,null,null,null,null,"/images/lockup_full_color.svg","/images/favicons/onecloud/apple-icon.png",null,null,null,1,1,1,1,null,[],null,null,[[],[],[],[],[],[],[],[]],null,1,null,null,null,"/images/lockup_dark_theme.svg",[]],[],null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,[54,null,null,null,null,null,"/images/lockup_full_color.svg","/images/favicons/onecloud/apple-icon.png",null,null,null,1,1,1,1,null,[],null,null,[[],[],[],[],[],[],[],[]],null,1,null,null,null,"/images/lockup_dark_theme.svg",[]],null,null,null,null,null,[6,1,14,15,22,23,29,37],null,[[null,null,null,null,null,null,[1,[["docType","Choose a content type",[["ApiReference",null,null,null,null,null,null,null,null,"API reference"],["Sample",null,null,null,null,null,null,null,null,"Code sample"],["ReferenceArchitecture",null,null,null,null,null,null,null,null,"Reference architecture"],["Tutorial",null,null,null,null,null,null,null,null,"Tutorial"]]],["category","Choose a topic",[["AiAndMachineLearning",null,null,null,null,null,null,null,null,"Artificial intelligence and machine learning (AI/ML)"],["ApplicationDevelopment",null,null,null,null,null,null,null,null,"Application development"],["BigDataAndAnalytics",null,null,null,null,null,null,null,null,"Big data and analytics"],["Compute",null,null,null,null,null,null,null,null,"Compute"],["Containers",null,null,null,null,null,null,null,null,"Containers"],["Databases",null,null,null,null,null,null,null,null,"Databases"],["HybridCloud",null,null,null,null,null,null,null,null,"Hybrid and multicloud"],["LoggingAndMonitoring",null,null,null,null,null,null,null,null,"Logging and monitoring"],["Migrations",null,null,null,null,null,null,null,null,"Migrations"],["Networking",null,null,null,null,null,null,null,null,"Networking"],["SecurityAndCompliance",null,null,null,null,null,null,null,null,"Security and compliance"],["Serverless",null,null,null,null,null,null,null,null,"Serverless"],["Storage",null,null,null,null,null,null,null,null,"Storage"]]]]]],[1],null,1],[[null,null,null,null,null,["GTM-5CVQBG"],null,null,null,null,null,[["GTM-5CVQBG",2]],1],null,null,null,null,null,1],"mwETRvWii0eU5NUYprb0Y9z5GVbc",4,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,["cloud.google.com",["docs.cloud.google.com","cloud.google.com","console.cloud.google.com/freetrial"]]],null,"STRIPE_PUBLISHABLE_KEY_REDACTED",1,1,"https://developerscontentinsights-pa.clients6.google.com","GOOGLE_API_KEY_REDACTED","GOOGLE_API_KEY_REDACTED","https://developers.clients6.google.com",null,null,"GOOGLE_API_KEY_REDACTED\n",null,null,"https://developers.googleapis.com"]')
+    'https://www.gstatic.com/devrel-devsite/prod/v5a4ce6f164184121c7f597402277bca911eae3d163b0fac5e6459801005262cd/clouddocs/js/app_loader.js', '[39,"en",null,"/js/devsite_app_module.js","https://www.gstatic.com/devrel-devsite/prod/v5a4ce6f164184121c7f597402277bca911eae3d163b0fac5e6459801005262cd","https://www.gstatic.com/devrel-devsite/prod/v5a4ce6f164184121c7f597402277bca911eae3d163b0fac5e6459801005262cd/clouddocs","https://clouddocs-dot-devsite-v2-prod.appspot.com",null,null,["/_pwa/clouddocs/manifest.json","https://www.gstatic.com/devrel-devsite/prod/v5a4ce6f164184121c7f597402277bca911eae3d163b0fac5e6459801005262cd/images/video-placeholder.svg","https://www.gstatic.com/devrel-devsite/prod/v5a4ce6f164184121c7f597402277bca911eae3d163b0fac5e6459801005262cd/clouddocs/images/favicons/onecloud/favicon.ico","https://www.gstatic.com/devrel-devsite/prod/v5a4ce6f164184121c7f597402277bca911eae3d163b0fac5e6459801005262cd/clouddocs/images/lockup_full_color.svg","https://fonts.googleapis.com/css?family=Google+Sans+Flex:400,500|Roboto:400,400italic,500,500italic,700,700italic|Roboto+Mono:400,500,700&display=swap"],1,null,[1,6,8,12,14,17,21,25,50,52,63,70,75,76,80,87,91,92,93,97,98,100,101,102,103,104,105,107,108,109,110,112,113,116,117,118,120,122,124,125,126,127,129,130,131,132,133,134,135,136,138,140,141,147,148,149,151,152,156,157,158,159,161,163,164,168,169,170,179,180,182,183,186,191,193,196],"GOOGLE_API_KEY_REDACTED","GOOGLE_API_KEY_REDACTED","docs.cloud.google.com","GOOGLE_API_KEY_REDACTED","GOOGLE_API_KEY_REDACTED",null,null,null,["Search__enable_ai_eligibility_checks","Cloud__fast_free_trial","DevPro__enable_embed_profile_creation","Profiles__enable_join_program_group_endpoint","MiscFeatureFlags__enable_markdown_accept_header","DevPro__enable_google_payments","Profiles__enable_public_developer_profiles","MiscFeatureFlags__fix_lower_breadcrumbs","Profiles__enable_awarding_url","Profiles__enable_developer_profile_benefits_ui_redesign","MiscFeatureFlags__enable_variable_operator_index_yaml","MiscFeatureFlags__enable_variable_operator","Profiles__enable_stripe_subscription_management","Cloud__enable_cloud_shell_fte_user_flow","Cloud__enable_legacy_calculator_redirect","Search__enable_dynamic_content_confidential_banner","Profiles__enable_callout_notifications","MiscFeatureFlags__gdp_dashboard_reskin_enabled","EngEduTelemetry__enable_engedu_telemetry","Profiles__enable_targeted_hero","Cloud__enable_cloud_dlp_service","Profiles__enable_page_saving","DevPro__enable_cloud_innovators_plus","MiscFeatureFlags__developers_footer_image","Cloud__enable_free_trial_server_call","MiscFeatureFlags__enable_explicit_template_dependencies","OnSwitch__enable","Profiles__enable_purchase_prompts","Profiles__enable_complete_playlist_endpoint","DevPro__enable_enterprise","CloudShell__cloud_code_overflow_menu","DevPro__enable_code_assist","DevPro__enable_vertex_credit_card","DevPro__enable_developer_subscriptions","Profiles__enable_completecodelab_endpoint","Profiles__enable_auto_apply_credits","Profiles__enable_completequiz_endpoint","Concierge__enable_concierge_restricted","Profiles__enable_dashboard_curated_recommendations","MiscFeatureFlags__enable_appearance_cookies","SignIn__enable_l1_signup_flow","Concierge__enable_pushui","MiscFeatureFlags__enable_markdown_noindex_and_link_tags","Profiles__require_profile_eligibility_for_signin","DevPro__enable_free_benefits","MiscFeatureFlags__enable_md_servepath_rendering","Profiles__enable_user_type","Profiles__enable_profile_collections","MiscFeatureFlags__enable_explain_this_code","MiscFeatureFlags__enable_dark_theme","MiscFeatureFlags__enable_view_transitions","DevPro__enable_g1_integration","Concierge__enable_actions_menu","Cloud__enable_cloud_shell","MiscFeatureFlags__developers_footer_dark_image","DevPro__enable_devpro_offers","Profiles__enable_recognition_badges","Concierge__enable_remove_info_panel_tags","DevPro__enable_credits_banner","Analytics__enable_clearcut_logging","Search__enable_ai_search_summaries_for_all","MiscFeatureFlags__remove_cross_domain_tracking_params","MiscFeatureFlags__enable_project_variables","TpcFeatures__proxy_prod_host","DevPro__enable_google_payments_buyflow","Profiles__enable_developer_profile_pages_as_content","MiscFeatureFlags__enable_framebox_badge_methods","Search__enable_page_map","BookNav__enable_tenant_cache_key","TpcFeatures__enable_unmirrored_page_left_nav","DevPro__remove_eu_tax_intake_form","DevPro__enable_g1_ineligible_redirect","Experiments__reqs_query_experiments","Home__enable_chatbot","Cloud__cache_serialized_dynamic_content","Cloud__enable_cloudx_experiment_ids","Concierge__enable_devsite_llm_tools","Profiles__enable_playlist_community_acl","ProgramGroups__enable_auto_enroll","DeveloperKnowledge__enable_dk_agent","DevPro__enable_firebase_workspaces_card","DevPro__enable_google_one_card","MiscFeatureFlags__enable_firebase_utm","Search__enable_suggestions_from_borg","AIStudioInteractionsToggle__interactions_are_default","Profiles__enable_developer_profiles_callout","Analytics__enable_devpro_interaction_logging","DevPro__enable_nvidia_credits_card","CloudShell__cloud_shell_button","DevPro__enable_devsite_captcha"],null,null,"GOOGLE_API_KEY_REDACTED","https://developerscontentserving-pa.clients6.google.com","GOOGLE_API_KEY_REDACTED","https://developerscontentsearch-pa.clients6.google.com",1,4,1,"https://developerprofiles-pa.clients6.google.com",[39,"clouddocs","Google Cloud Documentation","docs.cloud.google.com",null,"clouddocs-dot-devsite-v2-prod.appspot.com",null,null,[1,1,null,null,null,null,null,null,null,null,null,[1],null,null,null,null,null,1,[1],[null,null,null,[1,20],"/terms/recommendations"],[1],null,[1],[1,null,1],null,[1]],null,[54,null,null,null,null,null,"/images/lockup_full_color.svg","/images/favicons/onecloud/apple-icon.png",null,null,null,1,1,1,1,null,[],null,null,[[],[],[],[],[],[],[],[]],null,1,null,null,null,"/images/lockup_dark_theme.svg",[]],[],null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,[54,null,null,null,null,null,"/images/lockup_full_color.svg","/images/favicons/onecloud/apple-icon.png",null,null,null,1,1,1,1,null,[],null,null,[[],[],[],[],[],[],[],[]],null,1,null,null,null,"/images/lockup_dark_theme.svg",[]],null,null,null,null,null,[6,1,14,15,22,23,29,37],null,[[null,null,null,null,null,null,[1,[["docType","Choose a content type",[["ApiReference",null,null,null,null,null,null,null,null,"API reference"],["Sample",null,null,null,null,null,null,null,null,"Code sample"],["ReferenceArchitecture",null,null,null,null,null,null,null,null,"Reference architecture"],["Tutorial",null,null,null,null,null,null,null,null,"Tutorial"]]],["category","Choose a topic",[["AiAndMachineLearning",null,null,null,null,null,null,null,null,"Artificial intelligence and machine learning (AI/ML)"],["ApplicationDevelopment",null,null,null,null,null,null,null,null,"Application development"],["BigDataAndAnalytics",null,null,null,null,null,null,null,null,"Big data and analytics"],["Compute",null,null,null,null,null,null,null,null,"Compute"],["Containers",null,null,null,null,null,null,null,null,"Containers"],["Databases",null,null,null,null,null,null,null,null,"Databases"],["HybridCloud",null,null,null,null,null,null,null,null,"Hybrid and multicloud"],["LoggingAndMonitoring",null,null,null,null,null,null,null,null,"Logging and monitoring"],["Migrations",null,null,null,null,null,null,null,null,"Migrations"],["Networking",null,null,null,null,null,null,null,null,"Networking"],["SecurityAndCompliance",null,null,null,null,null,null,null,null,"Security and compliance"],["Serverless",null,null,null,null,null,null,null,null,"Serverless"],["Storage",null,null,null,null,null,null,null,null,"Storage"]]]]]],[1],null,1],[[null,null,null,null,null,["GTM-5CVQBG"],null,null,null,null,null,[["GTM-5CVQBG",2]],1],null,null,null,null,null,1],"mwETRvWii0eU5NUYprb0Y9z5GVbc",4,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,["cloud.google.com",["docs.cloud.google.com","cloud.google.com","console.cloud.google.com/freetrial"]]],null,"STRIPE_PUBLISHABLE_KEY_REDACTED",1,1,"https://developerscontentinsights-pa.clients6.google.com","GOOGLE_API_KEY_REDACTED","GOOGLE_API_KEY_REDACTED","https://developers.clients6.google.com",null,null,"GOOGLE_API_KEY_REDACTED\n",null,null,"https://developers.googleapis.com"]')
   
 </script>
 

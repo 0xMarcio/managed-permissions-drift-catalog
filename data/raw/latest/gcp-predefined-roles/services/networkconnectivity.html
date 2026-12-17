@@ -900,9 +900,7 @@
     </a>
     <section class="devsite-wrapper">
       <devsite-cookie-notification-bar></devsite-cookie-notification-bar>
-        <cloudx-track userCountry="US"></cloudx-track>
-
-<devsite-header role="banner" keep-tabs-visible>
+        <devsite-header role="banner" keep-tabs-visible>
   
     
 
@@ -1833,11 +1831,11 @@
       
         track-name="console"
       
-        track-metadata-eventDetail="nav"
+        referrerpolicy="no-referrer-when-downgrade"
       
         track-metadata-position="nav"
       
-        referrerpolicy="no-referrer-when-downgrade"
+        track-metadata-eventDetail="nav"
       
     >
   Console
@@ -2026,15 +2024,15 @@
     
     
       
+        track-metadata-position="nav"
+      
+        track-metadata-eventDetail="nav"
+      
         track-type="freeTrial"
       
         referrerpolicy="no-referrer-when-downgrade"
       
         track-name="gcpCta"
-      
-        track-metadata-position="nav"
-      
-        track-metadata-eventDetail="nav"
       
     
     >Start free</a>
@@ -2585,11 +2583,11 @@
       
         track-name="console"
       
-        track-metadata-eventDetail="nav"
+        referrerpolicy="no-referrer-when-downgrade"
       
         track-metadata-position="nav"
       
-        referrerpolicy="no-referrer-when-downgrade"
+        track-metadata-eventDetail="nav"
       
     
      data-category="Site-Wide Custom Events"
@@ -4781,7 +4779,9 @@
         class="devsite-nav-title"
       ><span class="devsite-nav-text" tooltip>Audit Manager</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/automl"
         class="devsite-nav-title"
-      ><span class="devsite-nav-text" tooltip>AutoML</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/backupdr"
+      ><span class="devsite-nav-text" tooltip>AutoML</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/automotivecustomdata"
+        class="devsite-nav-title"
+      ><span class="devsite-nav-text" tooltip>Automotive Custom Data</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/backupdr"
         class="devsite-nav-title"
       ><span class="devsite-nav-text" tooltip>Backup and Disaster Recovery</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/gkebackup"
         class="devsite-nav-title"
@@ -5123,7 +5123,7 @@
         class="devsite-nav-title"
       ><span class="devsite-nav-text" tooltip>Gemini Enterprise Agent Platform</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/ces"
         class="devsite-nav-title"
-      ><span class="devsite-nav-text" tooltip>Gemini Enterprise for Customer Experience</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/cloudaicompanion"
+      ><span class="devsite-nav-text" tooltip>Gemini for customer experience</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/cloudaicompanion"
         class="devsite-nav-title"
       ><span class="devsite-nav-text" tooltip>Gemini for Google Cloud API</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/gkedataplanemanagement"
         class="devsite-nav-title"
@@ -5231,7 +5231,9 @@
         class="devsite-nav-title"
       ><span class="devsite-nav-text" tooltip>Maps Platform Datasets</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/marketplacesolutions"
         class="devsite-nav-title"
-      ><span class="devsite-nav-text" tooltip>Marketplace Solutions API</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/mediaasset"
+      ><span class="devsite-nav-text" tooltip>Marketplace Solutions API</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/mcptoolbox"
+        class="devsite-nav-title"
+      ><span class="devsite-nav-text" tooltip>MCP Toolbox</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/mediaasset"
         class="devsite-nav-title"
       ><span class="devsite-nav-text" tooltip>Media Asset</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/memorystore"
         class="devsite-nav-title"
@@ -5409,7 +5411,9 @@
         class="devsite-nav-title"
       ><span class="devsite-nav-text" tooltip>Telco Automation API</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/telemetry"
         class="devsite-nav-title"
-      ><span class="devsite-nav-text" tooltip>Telemetry API</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/transcoder"
+      ><span class="devsite-nav-text" tooltip>Telemetry API</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/telemetrymanagement"
+        class="devsite-nav-title"
+      ><span class="devsite-nav-text" tooltip>Telemetry Management</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/transcoder"
         class="devsite-nav-title"
       ><span class="devsite-nav-text" tooltip>Transcoder API</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/transferappliance"
         class="devsite-nav-title"
@@ -6974,12 +6978,144 @@ devsite-expandable.arrow-icon a.exw-control>.showalways:before {
 <tbody class="list">
 <tr>
 <td class="role-description">
+<h4 class="role-title add-link" id="networkconnectivity.admin" data-text="Network Connectivity Admin " tabindex="-1">Network Connectivity Admin
+</h4>
+<p class="iamperm-marginless">(<code translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)</p>
+<span class="role-description">
+<p>
+Admin role for the Network Connectivity API
+</p>
+</span>
+</td>
+<td class="role-permissions">
+  <devsite-expandable id="expandable-networkconnectivity.admin-networkconnectivity.*" class="arrow-icon iamperm-wildcard-expandable">
+    <p class="showalways iamperm-marginless">
+      <span class="iamperm-wildcard"><code translate="no" dir="ltr">networkconnectivity.*</code></span>
+    </p>
+    <ul class="iamperm-wildcard-list">
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>gatewayAdvertisedRoutes.<wbr>create</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>gatewayAdvertisedRoutes.<wbr>delete</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>gatewayAdvertisedRoutes.<wbr>get</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>gatewayAdvertisedRoutes.<wbr>list</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>gatewayAdvertisedRoutes.<wbr>update</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>groups.<wbr>acceptSpoke</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>groups.<wbr>acceptSpokeUpdate</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.groups.get</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>groups.<wbr>getIamPolicy</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>groups.<wbr>list</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>groups.<wbr>rejectSpoke</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>groups.<wbr>rejectSpokeUpdate</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>groups.<wbr>setIamPolicy</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.groups.use</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>hubRouteTables.<wbr>get</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>hubRouteTables.<wbr>getIamPolicy</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>hubRouteTables.<wbr>list</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>hubRouteTables.<wbr>setIamPolicy</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>hubRoutes.<wbr>get</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>hubRoutes.<wbr>getIamPolicy</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>hubRoutes.<wbr>list</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>hubRoutes.<wbr>setIamPolicy</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>hubs.<wbr>create</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>hubs.<wbr>createTagBinding</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>hubs.<wbr>delete</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>hubs.<wbr>deleteTagBinding</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.hubs.get</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>hubs.<wbr>getIamPolicy</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.hubs.list</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>hubs.<wbr>listEffectiveTags</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>hubs.<wbr>listSpokes</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>hubs.<wbr>listTagBindings</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>hubs.<wbr>queryStatus</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>hubs.<wbr>setIamPolicy</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>hubs.<wbr>update</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>internalRanges.<wbr>create</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>internalRanges.<wbr>delete</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>internalRanges.<wbr>get</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>internalRanges.<wbr>getIamPolicy</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>internalRanges.<wbr>list</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>internalRanges.<wbr>setIamPolicy</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>internalRanges.<wbr>update</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>locations.<wbr>get</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>locations.<wbr>list</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>multicloudDataTransferConfigs.<wbr>create</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>multicloudDataTransferConfigs.<wbr>delete</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>multicloudDataTransferConfigs.<wbr>get</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>multicloudDataTransferConfigs.<wbr>list</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>multicloudDataTransferConfigs.<wbr>update</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>multicloudDataTransferDestinations.<wbr>create</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>multicloudDataTransferDestinations.<wbr>delete</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>multicloudDataTransferDestinations.<wbr>get</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>multicloudDataTransferDestinations.<wbr>list</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>multicloudDataTransferDestinations.<wbr>update</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>multicloudDataTransferSupportedServices.<wbr>get</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>multicloudDataTransferSupportedServices.<wbr>list</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>operations.<wbr>cancel</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>operations.<wbr>delete</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>operations.<wbr>get</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>operations.<wbr>list</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>policyBasedRoutes.<wbr>create</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>policyBasedRoutes.<wbr>delete</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>policyBasedRoutes.<wbr>get</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>policyBasedRoutes.<wbr>getIamPolicy</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>policyBasedRoutes.<wbr>list</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>policyBasedRoutes.<wbr>setIamPolicy</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>pscAuthorizationPolicies.<wbr>create</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>pscAuthorizationPolicies.<wbr>delete</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>pscAuthorizationPolicies.<wbr>get</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>pscAuthorizationPolicies.<wbr>list</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>regionalEndpoints.<wbr>create</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>regionalEndpoints.<wbr>delete</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>regionalEndpoints.<wbr>get</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>regionalEndpoints.<wbr>list</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>remoteTransportProfiles.<wbr>get</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>remoteTransportProfiles.<wbr>list</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>serviceClasses.<wbr>create</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>serviceClasses.<wbr>delete</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>serviceClasses.<wbr>get</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>serviceClasses.<wbr>list</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>serviceClasses.<wbr>update</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>serviceClasses.<wbr>use</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>serviceConnectionMaps.<wbr>create</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>serviceConnectionMaps.<wbr>delete</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>serviceConnectionMaps.<wbr>get</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>serviceConnectionMaps.<wbr>list</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>serviceConnectionMaps.<wbr>update</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>serviceConnectionPolicies.<wbr>create</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>serviceConnectionPolicies.<wbr>delete</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>serviceConnectionPolicies.<wbr>get</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>serviceConnectionPolicies.<wbr>list</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>serviceConnectionPolicies.<wbr>update</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>spokes.<wbr>create</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>spokes.<wbr>createTagBinding</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>spokes.<wbr>delete</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>spokes.<wbr>deleteTagBinding</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.spokes.get</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>spokes.<wbr>getIamPolicy</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>spokes.<wbr>list</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>spokes.<wbr>listEffectiveTags</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>spokes.<wbr>listTagBindings</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>spokes.<wbr>setIamPolicy</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>spokes.<wbr>update</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.spokes.use</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>transports.<wbr>create</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>transports.<wbr>delete</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>transports.<wbr>get</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>transports.<wbr>list</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>transports.<wbr>update</code></li>
+    </ul>
+  </devsite-expandable>
+  <p><code translate="no" dir="ltr">resourcemanager.projects.get</code></p>
+  <p><code translate="no" dir="ltr">resourcemanager.projects.list</code></p>
+</td>
+</tr>
+<tr>
+<td class="role-description">
 <h4 class="role-title add-link" id="networkconnectivity.editor" data-text="Network Connectivity Editor " tabindex="-1">Network Connectivity Editor
 </h4>
 <p class="iamperm-marginless">(<code translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)</p>
 <span class="role-description">
 <p>
-Editor role for Network Connectivity
+Editor role for the Network Connectivity API
 </p>
 </span>
 </td>
@@ -7173,6 +7309,96 @@ Editor role for Network Connectivity
       <li><code translate="no" dir="ltr">networkconnectivity.<wbr>transports.<wbr>update</code></li>
     </ul>
   </devsite-expandable>
+  <p><code translate="no" dir="ltr">resourcemanager.projects.get</code></p>
+  <p><code translate="no" dir="ltr">resourcemanager.projects.list</code></p>
+</td>
+</tr>
+<tr>
+<td class="role-description">
+<h4 class="role-title add-link" id="networkconnectivity.viewer" data-text="Network Connectivity Viewer " tabindex="-1">Network Connectivity Viewer
+</h4>
+<p class="iamperm-marginless">(<code translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)</p>
+<span class="role-description">
+<p>
+Viewer role for the Network Connectivity API
+</p>
+</span>
+</td>
+<td class="role-permissions">
+  <p><code translate="no" dir="ltr">networkconnectivity.<wbr>gatewayAdvertisedRoutes.<wbr>get</code></p>
+  <p><code translate="no" dir="ltr">networkconnectivity.<wbr>gatewayAdvertisedRoutes.<wbr>list</code></p>
+  <p><code translate="no" dir="ltr">networkconnectivity.groups.get</code></p>
+  <p><code translate="no" dir="ltr">networkconnectivity.<wbr>groups.<wbr>getIamPolicy</code></p>
+  <p><code translate="no" dir="ltr">networkconnectivity.<wbr>groups.<wbr>list</code></p>
+  <p><code translate="no" dir="ltr">networkconnectivity.<wbr>hubRouteTables.<wbr>get</code></p>
+  <p><code translate="no" dir="ltr">networkconnectivity.<wbr>hubRouteTables.<wbr>getIamPolicy</code></p>
+  <p><code translate="no" dir="ltr">networkconnectivity.<wbr>hubRouteTables.<wbr>list</code></p>
+  <p><code translate="no" dir="ltr">networkconnectivity.<wbr>hubRoutes.<wbr>get</code></p>
+  <p><code translate="no" dir="ltr">networkconnectivity.<wbr>hubRoutes.<wbr>getIamPolicy</code></p>
+  <p><code translate="no" dir="ltr">networkconnectivity.<wbr>hubRoutes.<wbr>list</code></p>
+  <p><code translate="no" dir="ltr">networkconnectivity.hubs.get</code></p>
+  <p><code translate="no" dir="ltr">networkconnectivity.<wbr>hubs.<wbr>getIamPolicy</code></p>
+  <p><code translate="no" dir="ltr">networkconnectivity.hubs.list</code></p>
+  <p><code translate="no" dir="ltr">networkconnectivity.<wbr>hubs.<wbr>listEffectiveTags</code></p>
+  <p><code translate="no" dir="ltr">networkconnectivity.<wbr>hubs.<wbr>listSpokes</code></p>
+  <p><code translate="no" dir="ltr">networkconnectivity.<wbr>hubs.<wbr>listTagBindings</code></p>
+  <p><code translate="no" dir="ltr">networkconnectivity.<wbr>hubs.<wbr>queryStatus</code></p>
+  <p><code translate="no" dir="ltr">networkconnectivity.<wbr>internalRanges.<wbr>get</code></p>
+  <p><code translate="no" dir="ltr">networkconnectivity.<wbr>internalRanges.<wbr>getIamPolicy</code></p>
+  <p><code translate="no" dir="ltr">networkconnectivity.<wbr>internalRanges.<wbr>list</code></p>
+  <devsite-expandable id="expandable-networkconnectivity.viewer-networkconnectivity.locations.*" class="arrow-icon iamperm-wildcard-expandable">
+    <p class="showalways iamperm-marginless">
+      <span class="iamperm-wildcard"><code translate="no" dir="ltr">networkconnectivity.<wbr>locations.*</code></span>
+    </p>
+    <ul class="iamperm-wildcard-list">
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>locations.<wbr>get</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>locations.<wbr>list</code></li>
+    </ul>
+  </devsite-expandable>
+  <p><code translate="no" dir="ltr">networkconnectivity.<wbr>multicloudDataTransferConfigs.<wbr>get</code></p>
+  <p><code translate="no" dir="ltr">networkconnectivity.<wbr>multicloudDataTransferConfigs.<wbr>list</code></p>
+  <p><code translate="no" dir="ltr">networkconnectivity.<wbr>multicloudDataTransferDestinations.<wbr>get</code></p>
+  <p><code translate="no" dir="ltr">networkconnectivity.<wbr>multicloudDataTransferDestinations.<wbr>list</code></p>
+  <devsite-expandable id="expandable-networkconnectivity.viewer-networkconnectivity.multicloudDataTransferSupportedServices.*" class="arrow-icon iamperm-wildcard-expandable">
+    <p class="showalways iamperm-marginless">
+      <span class="iamperm-wildcard"><code translate="no" dir="ltr">networkconnectivity.<wbr>multicloudDataTransferSupportedServices.*</code></span>
+    </p>
+    <ul class="iamperm-wildcard-list">
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>multicloudDataTransferSupportedServices.<wbr>get</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>multicloudDataTransferSupportedServices.<wbr>list</code></li>
+    </ul>
+  </devsite-expandable>
+  <p><code translate="no" dir="ltr">networkconnectivity.<wbr>operations.<wbr>get</code></p>
+  <p><code translate="no" dir="ltr">networkconnectivity.<wbr>operations.<wbr>list</code></p>
+  <p><code translate="no" dir="ltr">networkconnectivity.<wbr>policyBasedRoutes.<wbr>get</code></p>
+  <p><code translate="no" dir="ltr">networkconnectivity.<wbr>policyBasedRoutes.<wbr>getIamPolicy</code></p>
+  <p><code translate="no" dir="ltr">networkconnectivity.<wbr>policyBasedRoutes.<wbr>list</code></p>
+  <p><code translate="no" dir="ltr">networkconnectivity.<wbr>pscAuthorizationPolicies.<wbr>get</code></p>
+  <p><code translate="no" dir="ltr">networkconnectivity.<wbr>pscAuthorizationPolicies.<wbr>list</code></p>
+  <p><code translate="no" dir="ltr">networkconnectivity.<wbr>regionalEndpoints.<wbr>get</code></p>
+  <p><code translate="no" dir="ltr">networkconnectivity.<wbr>regionalEndpoints.<wbr>list</code></p>
+  <devsite-expandable id="expandable-networkconnectivity.viewer-networkconnectivity.remoteTransportProfiles.*" class="arrow-icon iamperm-wildcard-expandable">
+    <p class="showalways iamperm-marginless">
+      <span class="iamperm-wildcard"><code translate="no" dir="ltr">networkconnectivity.<wbr>remoteTransportProfiles.*</code></span>
+    </p>
+    <ul class="iamperm-wildcard-list">
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>remoteTransportProfiles.<wbr>get</code></li>
+      <li><code translate="no" dir="ltr">networkconnectivity.<wbr>remoteTransportProfiles.<wbr>list</code></li>
+    </ul>
+  </devsite-expandable>
+  <p><code translate="no" dir="ltr">networkconnectivity.<wbr>serviceClasses.<wbr>get</code></p>
+  <p><code translate="no" dir="ltr">networkconnectivity.<wbr>serviceClasses.<wbr>list</code></p>
+  <p><code translate="no" dir="ltr">networkconnectivity.<wbr>serviceConnectionMaps.<wbr>get</code></p>
+  <p><code translate="no" dir="ltr">networkconnectivity.<wbr>serviceConnectionMaps.<wbr>list</code></p>
+  <p><code translate="no" dir="ltr">networkconnectivity.<wbr>serviceConnectionPolicies.<wbr>get</code></p>
+  <p><code translate="no" dir="ltr">networkconnectivity.<wbr>serviceConnectionPolicies.<wbr>list</code></p>
+  <p><code translate="no" dir="ltr">networkconnectivity.spokes.get</code></p>
+  <p><code translate="no" dir="ltr">networkconnectivity.<wbr>spokes.<wbr>getIamPolicy</code></p>
+  <p><code translate="no" dir="ltr">networkconnectivity.<wbr>spokes.<wbr>list</code></p>
+  <p><code translate="no" dir="ltr">networkconnectivity.<wbr>spokes.<wbr>listEffectiveTags</code></p>
+  <p><code translate="no" dir="ltr">networkconnectivity.<wbr>spokes.<wbr>listTagBindings</code></p>
+  <p><code translate="no" dir="ltr">networkconnectivity.<wbr>transports.<wbr>get</code></p>
+  <p><code translate="no" dir="ltr">networkconnectivity.<wbr>transports.<wbr>list</code></p>
   <p><code translate="no" dir="ltr">resourcemanager.projects.get</code></p>
   <p><code translate="no" dir="ltr">resourcemanager.projects.list</code></p>
 </td>
@@ -8090,6 +8316,9 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-overview#basic">Editor (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>editor</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
         </p>
         <p class="iamrole-marginless">
@@ -8119,6 +8348,9 @@ Grants the Network Connectivity API authority to read some networking resources.
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-overview#basic">Editor (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
@@ -8158,7 +8390,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-overview#basic">Viewer (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>viewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.networkAdmin">Network Administrator</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.networkAdmin</code>)
@@ -8210,7 +8448,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-permissions/iam#iam.securityReviewer">Security Reviewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.securityReviewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.networkAdmin">Network Administrator</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.networkAdmin</code>)
@@ -8253,6 +8497,9 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-overview#basic">Editor (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>editor</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
         </p>
         <p class="iamrole-marginless">
@@ -8284,6 +8531,9 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-overview#basic">Editor (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>editor</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
         </p>
         <p class="iamrole-marginless">
@@ -8313,6 +8563,9 @@ Grants the Network Connectivity API authority to read some networking resources.
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-overview#basic">Editor (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
@@ -8352,7 +8605,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-overview#basic">Viewer (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>viewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.networkAdmin">Network Administrator</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.networkAdmin</code>)
@@ -8401,7 +8660,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-permissions/iam#iam.securityReviewer">Security Reviewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.securityReviewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.networkAdmin">Network Administrator</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.networkAdmin</code>)
@@ -8453,7 +8718,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-permissions/iam#iam.securityReviewer">Security Reviewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.securityReviewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.networkAdmin">Network Administrator</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.networkAdmin</code>)
@@ -8496,6 +8767,9 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-overview#basic">Editor (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>editor</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
         </p>
         <p class="iamrole-marginless">
@@ -8527,6 +8801,9 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-overview#basic">Editor (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>editor</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
         </p>
         <p class="iamrole-marginless">
@@ -8555,6 +8832,9 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-permissions/iam#iam.securityAdmin">Security Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.securityAdmin</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.networkAdmin">Network Administrator</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.networkAdmin</code>)
         </p>
         <p class="iamrole-marginless">
@@ -8581,6 +8861,9 @@ Grants the Network Connectivity API authority to read some networking resources.
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-overview#basic">Editor (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
@@ -8637,7 +8920,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-overview#basic">Viewer (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>viewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.networkAdmin">Network Administrator</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.networkAdmin</code>)
@@ -8703,7 +8992,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-permissions/iam#iam.securityReviewer">Security Reviewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.securityReviewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.networkAdmin">Network Administrator</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.networkAdmin</code>)
@@ -8758,7 +9053,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-permissions/iam#iam.securityReviewer">Security Reviewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.securityReviewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.networkAdmin">Network Administrator</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.networkAdmin</code>)
@@ -8812,6 +9113,9 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-permissions/iam#iam.securityAdmin">Security Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.securityAdmin</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.networkAdmin">Network Administrator</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.networkAdmin</code>)
         </p>
         <p class="iamrole-marginless">
@@ -8843,7 +9147,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-overview#basic">Viewer (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>viewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.networkAdmin">Network Administrator</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.networkAdmin</code>)
@@ -8909,7 +9219,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-permissions/iam#iam.securityReviewer">Security Reviewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.securityReviewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.networkAdmin">Network Administrator</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.networkAdmin</code>)
@@ -8964,7 +9280,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-permissions/iam#iam.securityReviewer">Security Reviewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.securityReviewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.networkAdmin">Network Administrator</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.networkAdmin</code>)
@@ -9018,6 +9340,9 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-permissions/iam#iam.securityAdmin">Security Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.securityAdmin</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.networkAdmin">Network Administrator</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.networkAdmin</code>)
         </p>
         <p class="iamrole-marginless">
@@ -9043,6 +9368,9 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-overview#basic">Editor (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>editor</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
         </p>
         <p class="iamrole-marginless">
@@ -9063,6 +9391,9 @@ Grants the Network Connectivity API authority to read some networking resources.
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-overview#basic">Owner (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>owner</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/resourcemanager#resourcemanager.tagUser">Tag User</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>resourcemanager.tagUser</code>)
@@ -9099,6 +9430,9 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-overview#basic">Editor (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>editor</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
         </p>
         <p class="iamrole-marginless">
@@ -9119,6 +9453,9 @@ Grants the Network Connectivity API authority to read some networking resources.
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-overview#basic">Owner (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>owner</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/resourcemanager#resourcemanager.tagUser">Tag User</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>resourcemanager.tagUser</code>)
@@ -9161,7 +9498,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-overview#basic">Viewer (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>viewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.networkAdmin">Network Administrator</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.networkAdmin</code>)
@@ -9213,7 +9556,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-permissions/iam#iam.securityReviewer">Security Reviewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.securityReviewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.networkAdmin">Network Administrator</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.networkAdmin</code>)
@@ -9268,7 +9617,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-permissions/iam#iam.securityReviewer">Security Reviewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.securityReviewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.networkAdmin">Network Administrator</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.networkAdmin</code>)
@@ -9320,7 +9675,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-overview#basic">Viewer (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>viewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/resourcemanager#resourcemanager.tagUser">Tag User</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>resourcemanager.tagUser</code>)
@@ -9372,7 +9733,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-overview#basic">Viewer (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>viewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.networkAdmin">Network Administrator</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.networkAdmin</code>)
@@ -9412,7 +9779,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-overview#basic">Viewer (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>viewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/resourcemanager#resourcemanager.tagUser">Tag User</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>resourcemanager.tagUser</code>)
@@ -9464,7 +9837,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-overview#basic">Viewer (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>viewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.networkAdmin">Network Administrator</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.networkAdmin</code>)
@@ -9495,6 +9874,9 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-permissions/iam#iam.securityAdmin">Security Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.securityAdmin</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.networkAdmin">Network Administrator</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.networkAdmin</code>)
         </p>
         <p class="iamrole-marginless">
@@ -9518,6 +9900,9 @@ Grants the Network Connectivity API authority to read some networking resources.
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-overview#basic">Editor (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
@@ -9551,6 +9936,9 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-permissions/compute#compute.networkAdmin">Compute Network Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>compute.networkAdmin</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
         </p>
         <p class="iamrole-marginless">
@@ -9579,6 +9967,9 @@ Grants the Network Connectivity API authority to read some networking resources.
             </li>
             <li>
               <a href="/iam/docs/roles-permissions/dataflow#dataflow.serviceAgent">Cloud Dataflow Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>dataflow.serviceAgent</code>)
+            </li>
+            <li>
+              <a href="/iam/docs/roles-permissions/faulttesting#faulttesting.serviceAgent">Fault Testing Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>faulttesting.serviceAgent</code>)
             </li>
             <li>
               <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.serviceAgent">Network Connectivity Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.serviceAgent</code>)
@@ -9611,6 +10002,9 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-permissions/compute#compute.networkAdmin">Compute Network Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>compute.networkAdmin</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
         </p>
         <p class="iamrole-marginless">
@@ -9639,6 +10033,9 @@ Grants the Network Connectivity API authority to read some networking resources.
             </li>
             <li>
               <a href="/iam/docs/roles-permissions/dataflow#dataflow.serviceAgent">Cloud Dataflow Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>dataflow.serviceAgent</code>)
+            </li>
+            <li>
+              <a href="/iam/docs/roles-permissions/faulttesting#faulttesting.serviceAgent">Fault Testing Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>faulttesting.serviceAgent</code>)
             </li>
             <li>
               <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.serviceAgent">Network Connectivity Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.serviceAgent</code>)
@@ -9683,7 +10080,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-permissions/compute#compute.networkViewer">Compute Network Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>compute.networkViewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.infrastructureAdmin">Infrastructure Administrator</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.infrastructureAdmin</code>)
@@ -9723,6 +10126,9 @@ Grants the Network Connectivity API authority to read some networking resources.
             </li>
             <li>
               <a href="/iam/docs/roles-permissions/externalexposure#externalexposure.serviceAgent">External Exposure Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>externalexposure.serviceAgent</code>)
+            </li>
+            <li>
+              <a href="/iam/docs/roles-permissions/faulttesting#faulttesting.serviceAgent">Fault Testing Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>faulttesting.serviceAgent</code>)
             </li>
             <li>
               <a href="/iam/docs/roles-permissions/hypercomputecluster#hypercomputecluster.sharedVpcServiceAgent">Cluster Director Shared VPC Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>hypercomputecluster.sharedVpcServiceAgent</code>)
@@ -9770,7 +10176,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-permissions/iam#iam.securityReviewer">Security Reviewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.securityReviewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.infrastructureAdmin">Infrastructure Administrator</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.infrastructureAdmin</code>)
@@ -9848,7 +10260,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-permissions/iam#iam.securityReviewer">Security Reviewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.securityReviewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.infrastructureAdmin">Infrastructure Administrator</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.infrastructureAdmin</code>)
@@ -9893,6 +10311,9 @@ Grants the Network Connectivity API authority to read some networking resources.
               <a href="/iam/docs/roles-permissions/externalexposure#externalexposure.serviceAgent">External Exposure Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>externalexposure.serviceAgent</code>)
             </li>
             <li>
+              <a href="/iam/docs/roles-permissions/faulttesting#faulttesting.serviceAgent">Fault Testing Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>faulttesting.serviceAgent</code>)
+            </li>
+            <li>
               <a href="/iam/docs/roles-permissions/hypercomputecluster#hypercomputecluster.sharedVpcServiceAgent">Cluster Director Shared VPC Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>hypercomputecluster.sharedVpcServiceAgent</code>)
             </li>
             <li>
@@ -9924,6 +10345,9 @@ Grants the Network Connectivity API authority to read some networking resources.
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/iam#iam.securityAdmin">Security Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.securityAdmin</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.infrastructureAdmin">Infrastructure Administrator</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.infrastructureAdmin</code>)
@@ -9977,6 +10401,9 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-permissions/compute#compute.networkAdmin">Compute Network Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>compute.networkAdmin</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
         </p>
         <p class="iamrole-marginless">
@@ -10005,6 +10432,9 @@ Grants the Network Connectivity API authority to read some networking resources.
             </li>
             <li>
               <a href="/iam/docs/roles-permissions/dataflow#dataflow.serviceAgent">Cloud Dataflow Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>dataflow.serviceAgent</code>)
+            </li>
+            <li>
+              <a href="/iam/docs/roles-permissions/faulttesting#faulttesting.serviceAgent">Fault Testing Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>faulttesting.serviceAgent</code>)
             </li>
             <li>
               <a href="/iam/docs/roles-permissions/oci#oci.serviceAgent">Oracle Database@Google Cloud Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>oci.serviceAgent</code>)
@@ -10046,7 +10476,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-permissions/compute#compute.networkViewer">Compute Network Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>compute.networkViewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.infrastructureAdmin">Infrastructure Administrator</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.infrastructureAdmin</code>)
@@ -10151,7 +10587,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-permissions/iam#iam.securityReviewer">Security Reviewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.securityReviewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.infrastructureAdmin">Infrastructure Administrator</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.infrastructureAdmin</code>)
@@ -10238,6 +10680,9 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-overview#basic">Editor (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>editor</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
         </p>
         <p class="iamrole-marginless">
@@ -10261,6 +10706,9 @@ Grants the Network Connectivity API authority to read some networking resources.
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-overview#basic">Editor (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
@@ -10294,7 +10742,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-overview#basic">Viewer (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>viewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.supportUser">Support User</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.supportUser</code>)
@@ -10337,7 +10791,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-permissions/iam#iam.securityReviewer">Security Reviewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.securityReviewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.securityAuditor">Security Auditor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.securityAuditor</code>)
@@ -10371,6 +10831,9 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-overview#basic">Editor (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>editor</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
         </p>
         <p class="iamrole-marginless">
@@ -10394,6 +10857,9 @@ Grants the Network Connectivity API authority to read some networking resources.
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-overview#basic">Editor (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
@@ -10422,6 +10888,9 @@ Grants the Network Connectivity API authority to read some networking resources.
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-overview#basic">Editor (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
@@ -10458,7 +10927,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-overview#basic">Viewer (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>viewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.supportUser">Support User</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.supportUser</code>)
@@ -10507,7 +10982,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-permissions/iam#iam.securityReviewer">Security Reviewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.securityReviewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.securityAuditor">Security Auditor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.securityAuditor</code>)
@@ -10547,6 +11028,9 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-overview#basic">Editor (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>editor</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
         </p>
         <p class="iamrole-marginless">
@@ -10581,7 +11065,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-overview#basic">Viewer (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>viewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.supportUser">Support User</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.supportUser</code>)
@@ -10630,7 +11120,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-permissions/iam#iam.securityReviewer">Security Reviewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.securityReviewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.securityAuditor">Security Auditor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.securityAuditor</code>)
@@ -10671,6 +11167,9 @@ Grants the Network Connectivity API authority to read some networking resources.
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/compute#compute.networkAdmin">Compute Network Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>compute.networkAdmin</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
@@ -10734,6 +11233,9 @@ Grants the Network Connectivity API authority to read some networking resources.
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/compute#compute.networkAdmin">Compute Network Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>compute.networkAdmin</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
@@ -10811,7 +11313,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-permissions/compute#compute.networkViewer">Compute Network Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>compute.networkViewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.infrastructureAdmin">Infrastructure Administrator</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.infrastructureAdmin</code>)
@@ -10886,6 +11394,9 @@ Grants the Network Connectivity API authority to read some networking resources.
               <a href="/iam/docs/roles-permissions/externalexposure#externalexposure.serviceAgent">External Exposure Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>externalexposure.serviceAgent</code>)
             </li>
             <li>
+              <a href="/iam/docs/roles-permissions/faulttesting#faulttesting.serviceAgent">Fault Testing Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>faulttesting.serviceAgent</code>)
+            </li>
+            <li>
               <a href="/iam/docs/roles-permissions/hypercomputecluster#hypercomputecluster.sharedVpcServiceAgent">Cluster Director Shared VPC Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>hypercomputecluster.sharedVpcServiceAgent</code>)
             </li>
             <li>
@@ -10937,7 +11448,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-permissions/iam#iam.securityReviewer">Security Reviewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.securityReviewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.infrastructureAdmin">Infrastructure Administrator</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.infrastructureAdmin</code>)
@@ -11042,6 +11559,9 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-permissions/compute#compute.networkAdmin">Compute Network Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>compute.networkAdmin</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
         </p>
         <p class="iamrole-marginless">
@@ -11071,6 +11591,9 @@ Grants the Network Connectivity API authority to read some networking resources.
             <li>
               <a href="/iam/docs/roles-permissions/dataflow#dataflow.serviceAgent">Cloud Dataflow Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>dataflow.serviceAgent</code>)
             </li>
+            <li>
+              <a href="/iam/docs/roles-permissions/faulttesting#faulttesting.serviceAgent">Fault Testing Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>faulttesting.serviceAgent</code>)
+            </li>
           </ul>
         </devsite-expandable>
       </td>
@@ -11094,6 +11617,9 @@ Grants the Network Connectivity API authority to read some networking resources.
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/compute#compute.networkAdmin">Compute Network Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>compute.networkAdmin</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
@@ -11124,6 +11650,9 @@ Grants the Network Connectivity API authority to read some networking resources.
             </li>
             <li>
               <a href="/iam/docs/roles-permissions/dataflow#dataflow.serviceAgent">Cloud Dataflow Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>dataflow.serviceAgent</code>)
+            </li>
+            <li>
+              <a href="/iam/docs/roles-permissions/faulttesting#faulttesting.serviceAgent">Fault Testing Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>faulttesting.serviceAgent</code>)
             </li>
           </ul>
         </devsite-expandable>
@@ -11162,7 +11691,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-permissions/compute#compute.networkViewer">Compute Network Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>compute.networkViewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.infrastructureAdmin">Infrastructure Administrator</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.infrastructureAdmin</code>)
@@ -11204,6 +11739,9 @@ Grants the Network Connectivity API authority to read some networking resources.
               <a href="/iam/docs/roles-permissions/externalexposure#externalexposure.serviceAgent">External Exposure Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>externalexposure.serviceAgent</code>)
             </li>
             <li>
+              <a href="/iam/docs/roles-permissions/faulttesting#faulttesting.serviceAgent">Fault Testing Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>faulttesting.serviceAgent</code>)
+            </li>
+            <li>
               <a href="/iam/docs/roles-permissions/hypercomputecluster#hypercomputecluster.sharedVpcServiceAgent">Cluster Director Shared VPC Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>hypercomputecluster.sharedVpcServiceAgent</code>)
             </li>
           </ul>
@@ -11243,7 +11781,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-permissions/iam#iam.securityReviewer">Security Reviewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.securityReviewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.infrastructureAdmin">Infrastructure Administrator</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.infrastructureAdmin</code>)
@@ -11321,7 +11865,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-permissions/iam#iam.securityReviewer">Security Reviewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.securityReviewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.infrastructureAdmin">Infrastructure Administrator</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.infrastructureAdmin</code>)
@@ -11366,6 +11916,9 @@ Grants the Network Connectivity API authority to read some networking resources.
               <a href="/iam/docs/roles-permissions/externalexposure#externalexposure.serviceAgent">External Exposure Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>externalexposure.serviceAgent</code>)
             </li>
             <li>
+              <a href="/iam/docs/roles-permissions/faulttesting#faulttesting.serviceAgent">Fault Testing Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>faulttesting.serviceAgent</code>)
+            </li>
+            <li>
               <a href="/iam/docs/roles-permissions/hypercomputecluster#hypercomputecluster.sharedVpcServiceAgent">Cluster Director Shared VPC Service Agent</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>hypercomputecluster.sharedVpcServiceAgent</code>)
             </li>
           </ul>
@@ -11388,6 +11941,9 @@ Grants the Network Connectivity API authority to read some networking resources.
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/iam#iam.securityAdmin">Security Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.securityAdmin</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.infrastructureAdmin">Infrastructure Administrator</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.infrastructureAdmin</code>)
@@ -11438,6 +11994,9 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-overview#basic">Editor (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>editor</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
         </p>
         <p class="iamrole-marginless">
@@ -11461,6 +12020,9 @@ Grants the Network Connectivity API authority to read some networking resources.
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-overview#basic">Editor (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
@@ -11494,7 +12056,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-overview#basic">Viewer (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>viewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.supportUser">Support User</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.supportUser</code>)
@@ -11534,7 +12102,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-permissions/iam#iam.securityReviewer">Security Reviewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.securityReviewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.securityAuditor">Security Auditor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.securityAuditor</code>)
@@ -11566,6 +12140,9 @@ Grants the Network Connectivity API authority to read some networking resources.
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/compute#compute.networkAdmin">Compute Network Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>compute.networkAdmin</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
@@ -11623,6 +12200,9 @@ Grants the Network Connectivity API authority to read some networking resources.
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/compute#compute.networkAdmin">Compute Network Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>compute.networkAdmin</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
@@ -11688,7 +12268,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-permissions/compute#compute.networkAdmin">Compute Network Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>compute.networkAdmin</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.infrastructureAdmin">Infrastructure Administrator</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.infrastructureAdmin</code>)
@@ -11763,7 +12349,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-permissions/iam#iam.securityReviewer">Security Reviewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.securityReviewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.infrastructureAdmin">Infrastructure Administrator</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.infrastructureAdmin</code>)
@@ -11832,7 +12424,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-overview#basic">Viewer (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>viewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.supportUser">Support User</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.supportUser</code>)
@@ -11875,7 +12473,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-permissions/iam#iam.securityReviewer">Security Reviewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.securityReviewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.securityAuditor">Security Auditor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.securityAuditor</code>)
@@ -11910,6 +12514,9 @@ Grants the Network Connectivity API authority to read some networking resources.
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/compute#compute.networkAdmin">Compute Network Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>compute.networkAdmin</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
@@ -11967,6 +12574,9 @@ Grants the Network Connectivity API authority to read some networking resources.
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/compute#compute.networkAdmin">Compute Network Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>compute.networkAdmin</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
@@ -12032,7 +12642,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-permissions/compute#compute.networkAdmin">Compute Network Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>compute.networkAdmin</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.infrastructureAdmin">Infrastructure Administrator</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.infrastructureAdmin</code>)
@@ -12107,7 +12723,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-permissions/iam#iam.securityReviewer">Security Reviewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.securityReviewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.infrastructureAdmin">Infrastructure Administrator</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.infrastructureAdmin</code>)
@@ -12173,6 +12795,9 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-permissions/compute#compute.networkAdmin">Compute Network Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>compute.networkAdmin</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
         </p>
         <p class="iamrole-marginless">
@@ -12228,6 +12853,9 @@ Grants the Network Connectivity API authority to read some networking resources.
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/compute#compute.networkAdmin">Compute Network Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>compute.networkAdmin</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
@@ -12293,6 +12921,9 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-permissions/compute#compute.networkAdmin">Compute Network Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>compute.networkAdmin</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
         </p>
         <p class="iamrole-marginless">
@@ -12348,6 +12979,9 @@ Grants the Network Connectivity API authority to read some networking resources.
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/compute#compute.networkAdmin">Compute Network Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>compute.networkAdmin</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
@@ -12413,7 +13047,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-permissions/compute#compute.networkAdmin">Compute Network Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>compute.networkAdmin</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.infrastructureAdmin">Infrastructure Administrator</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.infrastructureAdmin</code>)
@@ -12485,7 +13125,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-permissions/iam#iam.securityReviewer">Security Reviewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.securityReviewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.infrastructureAdmin">Infrastructure Administrator</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.infrastructureAdmin</code>)
@@ -12548,6 +13194,9 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-permissions/compute#compute.networkAdmin">Compute Network Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>compute.networkAdmin</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
         </p>
         <p class="iamrole-marginless">
@@ -12605,6 +13254,9 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-permissions/compute#compute.networkAdmin">Compute Network Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>compute.networkAdmin</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
         </p>
         <p class="iamrole-marginless">
@@ -12660,6 +13312,9 @@ Grants the Network Connectivity API authority to read some networking resources.
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/compute#compute.networkAdmin">Compute Network Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>compute.networkAdmin</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
@@ -12725,7 +13380,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-permissions/compute#compute.networkAdmin">Compute Network Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>compute.networkAdmin</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.infrastructureAdmin">Infrastructure Administrator</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.infrastructureAdmin</code>)
@@ -12797,7 +13458,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-permissions/iam#iam.securityReviewer">Security Reviewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.securityReviewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/redis#redis.admin">Cloud Memorystore Redis Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>redis.admin</code>)
@@ -12869,6 +13536,9 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-permissions/compute#compute.networkAdmin">Compute Network Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>compute.networkAdmin</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
         </p>
         <p class="iamrole-marginless">
@@ -12923,6 +13593,9 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-overview#basic">Editor (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>editor</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
         </p>
         <p class="iamrole-marginless">
@@ -12946,6 +13619,9 @@ Grants the Network Connectivity API authority to read some networking resources.
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-overview#basic">Owner (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>owner</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/resourcemanager#resourcemanager.tagUser">Tag User</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>resourcemanager.tagUser</code>)
@@ -12985,6 +13661,9 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-overview#basic">Editor (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>editor</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
         </p>
         <p class="iamrole-marginless">
@@ -13008,6 +13687,9 @@ Grants the Network Connectivity API authority to read some networking resources.
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-overview#basic">Owner (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>owner</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/resourcemanager#resourcemanager.tagUser">Tag User</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>resourcemanager.tagUser</code>)
@@ -13053,7 +13735,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-overview#basic">Viewer (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>viewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.networkAdmin">Network Administrator</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.networkAdmin</code>)
@@ -13105,7 +13793,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-permissions/iam#iam.securityReviewer">Security Reviewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.securityReviewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.networkAdmin">Network Administrator</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.networkAdmin</code>)
@@ -13160,7 +13854,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-permissions/iam#iam.securityReviewer">Security Reviewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.securityReviewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.networkAdmin">Network Administrator</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.networkAdmin</code>)
@@ -13212,7 +13912,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-overview#basic">Viewer (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>viewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/resourcemanager#resourcemanager.tagUser">Tag User</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>resourcemanager.tagUser</code>)
@@ -13267,7 +13973,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-overview#basic">Viewer (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>viewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/resourcemanager#resourcemanager.tagUser">Tag User</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>resourcemanager.tagUser</code>)
@@ -13313,6 +14025,9 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-permissions/iam#iam.securityAdmin">Security Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.securityAdmin</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.networkAdmin">Network Administrator</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.networkAdmin</code>)
         </p>
         <p class="iamrole-marginless">
@@ -13339,6 +14054,9 @@ Grants the Network Connectivity API authority to read some networking resources.
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-overview#basic">Editor (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
@@ -13370,6 +14088,9 @@ Grants the Network Connectivity API authority to read some networking resources.
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-overview#basic">Editor (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
@@ -13420,6 +14141,9 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-overview#basic">Editor (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>editor</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
         </p>
         <p class="iamrole-marginless">
@@ -13443,6 +14167,9 @@ Grants the Network Connectivity API authority to read some networking resources.
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-overview#basic">Editor (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
@@ -13476,7 +14203,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-overview#basic">Viewer (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>viewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.supportUser">Support User</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.supportUser</code>)
@@ -13519,7 +14252,13 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-permissions/iam#iam.securityReviewer">Security Reviewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.securityReviewer</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.viewer">Network Connectivity Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.viewer</code>)
         </p>
         <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/jobfunctions#iam.securityAuditor">Security Auditor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.securityAuditor</code>)
@@ -13553,6 +14292,9 @@ Grants the Network Connectivity API authority to read some networking resources.
           <a href="/iam/docs/roles-overview#basic">Editor (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>editor</code>)
         </p>
         <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.admin">Network Connectivity Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
           <a href="/iam/docs/roles-permissions/networkconnectivity#networkconnectivity.editor">Network Connectivity Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>networkconnectivity.editor</code>)
         </p>
         <p class="iamrole-marginless">
@@ -13570,7 +14312,7 @@ Grants the Network Connectivity API authority to read some networking resources.
   
     <div data-nosnippet>
       <devsite-hats-survey class="nocontent"
-        hats-id="mwETRvWii0eU5NUYprb0Y9z5GVbc"
+        hats-id="Nd7nTix2o0eU5NUYprb0ThtUc5jf"
         listnr-id="83405"></devsite-hats-survey>
     </div>
   
@@ -13629,7 +14371,7 @@ Grants the Network Connectivity API authority to read some networking resources.
 <devsite-content-footer class="nocontent">
   <div data-nosnippet>
     <p>Except as otherwise noted, the content of this page is licensed under the <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 License</a>, and code samples are licensed under the <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0 License</a>. For details, see the <a href="https://developers.google.com/site-policies">Google Developers Site Policies</a>. Java is a registered trademark of Oracle and/or its affiliates.</p>
-    <p>Last updated 2026-12-14 UTC.</p>
+    <p>Last updated 2026-12-16 UTC.</p>
   </div>
 </devsite-content-footer>
 
@@ -13680,7 +14422,7 @@ Grants the Network Connectivity API authority to read some networking resources.
   
   
     <template class="devsite-content-data-template">
-      [[["Easy to understand","easyToUnderstand","thumb-up"],["Solved my problem","solvedMyProblem","thumb-up"],["Other","otherUp","thumb-up"]],[["Hard to understand","hardToUnderstand","thumb-down"],["Incorrect information or sample code","incorrectInformationOrSampleCode","thumb-down"],["Missing the information/samples I need","missingTheInformationSamplesINeed","thumb-down"],["Other","otherDown","thumb-down"]],["Last updated 2026-12-14 UTC."],[],[]]
+      [[["Easy to understand","easyToUnderstand","thumb-up"],["Solved my problem","solvedMyProblem","thumb-up"],["Other","otherUp","thumb-up"]],[["Hard to understand","hardToUnderstand","thumb-down"],["Incorrect information or sample code","incorrectInformationOrSampleCode","thumb-down"],["Missing the information/samples I need","missingTheInformationSamplesINeed","thumb-down"],["Other","otherDown","thumb-down"]],["Last updated 2026-12-16 UTC."],[],[]]
     </template>
   
 </div>
@@ -13712,7 +14454,7 @@ Grants the Network Connectivity API authority to read some networking resources.
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 1)"
-            track-metadata-eventDetail="cloud.google.com/products/"track-metadata-position="footer"track-name="see all products"track-metadata-child_headline="products and pricing"track-metadata-module="footer"track-type="footer link">
+            track-metadata-eventDetail="cloud.google.com/products/"track-metadata-child_headline="products and pricing"track-type="footer link"track-metadata-module="footer"track-metadata-position="footer"track-name="see all products">
             
           
             See all products
@@ -13729,7 +14471,7 @@ Grants the Network Connectivity API authority to read some networking resources.
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 2)"
-            track-type="footer link"track-metadata-child_headline="products and pricing"track-metadata-position="footer"track-name="google cloud pricing"track-metadata-module="footer"track-metadata-eventDetail="cloud.google.com/pricing/">
+            track-type="footer link"track-metadata-position="footer"track-name="google cloud pricing"track-metadata-child_headline="products and pricing"track-metadata-eventDetail="cloud.google.com/pricing/"track-metadata-module="footer">
             
           
             Google Cloud pricing
@@ -13746,7 +14488,7 @@ Grants the Network Connectivity API authority to read some networking resources.
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 3)"
-            track-metadata-position="footer"track-type="footer link"track-name="google cloud marketplace"track-metadata-eventDetail="cloud.google.com/marketplace/"track-metadata-child_headline="resources"track-metadata-module="footer">
+            track-metadata-position="footer"track-metadata-child_headline="resources"track-metadata-eventDetail="cloud.google.com/marketplace/"track-type="footer link"track-metadata-module="footer"track-name="google cloud marketplace">
             
           
             Google Cloud Marketplace
@@ -13763,7 +14505,7 @@ Grants the Network Connectivity API authority to read some networking resources.
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 4)"
-            track-name="contact sales"track-metadata-position="footer"track-metadata-eventDetail="cloud.google.com/contact/"track-metadata-child_headline="engage"track-type="footer link"track-metadata-module="footer">
+            track-metadata-module="footer"track-name="contact sales"track-type="footer link"track-metadata-eventDetail="cloud.google.com/contact/"track-metadata-child_headline="engage"track-metadata-position="footer">
             
               
               
@@ -13790,7 +14532,7 @@ Grants the Network Connectivity API authority to read some networking resources.
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 1)"
-            rel="noopener"track-metadata-eventDetail="www.googlecloudcommunity.com"track-metadata-position="footer"track-type="footer link"track-metadata-module="footer"track-name="google cloud community"track-metadata-child_headline="engage"target="_blank">
+            track-metadata-position="footer"rel="noopener"track-metadata-eventDetail="www.googlecloudcommunity.com"track-metadata-module="footer"track-name="google cloud community"track-metadata-child_headline="engage"target="_blank"track-type="footer link">
             
           
             Community forums
@@ -13807,7 +14549,7 @@ Grants the Network Connectivity API authority to read some networking resources.
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 2)"
-            track-name="support"track-metadata-child_headline="resources"track-type="footer link"track-metadata-eventDetail="cloud.google.com/support-hub/"track-metadata-module="footer"track-metadata-position="footer">
+            track-metadata-eventDetail="cloud.google.com/support-hub/"track-type="footer link"track-metadata-position="footer"track-metadata-child_headline="resources"track-metadata-module="footer"track-name="support">
             
           
             Support
@@ -13824,7 +14566,7 @@ Grants the Network Connectivity API authority to read some networking resources.
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 3)"
-            track-type="footer link"track-metadata-position="footer"track-metadata-module="footer"track-name="release notes"track-metadata-eventDetail="cloud.google.com/release-notes/"track-metadata-child_headline="resources">
+            track-metadata-eventDetail="cloud.google.com/release-notes/"track-metadata-child_headline="resources"track-name="release notes"track-metadata-module="footer"track-metadata-position="footer"track-type="footer link">
             
           
             Release Notes
@@ -13841,7 +14583,7 @@ Grants the Network Connectivity API authority to read some networking resources.
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 4)"
-            track-metadata-child_headline="resources"track-metadata-eventDetail="status.cloud.google.com"track-name="system status"target="_blank"track-metadata-module="footer"track-metadata-position="footer"track-type="footer link">
+            track-type="footer link"track-metadata-position="footer"target="_blank"track-name="system status"track-metadata-module="footer"track-metadata-eventDetail="status.cloud.google.com"track-metadata-child_headline="resources">
             
               
               
@@ -13868,7 +14610,7 @@ Grants the Network Connectivity API authority to read some networking resources.
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 1)"
-            track-metadata-child_headline="resources"track-metadata-eventDetail="github.com/googlecloudPlatform/"track-name="github"track-metadata-position="footer"track-type="footer link"track-metadata-module="footer">
+            track-metadata-module="footer"track-metadata-position="footer"track-metadata-eventDetail="github.com/googlecloudPlatform/"track-type="footer link"track-metadata-child_headline="resources"track-name="github">
             
           
             GitHub
@@ -13885,7 +14627,7 @@ Grants the Network Connectivity API authority to read some networking resources.
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 2)"
-            track-metadata-child_headline="resources"track-metadata-module="footer"track-name="google cloud quickstarts"track-metadata-position="footer"track-type="footer link"track-metadata-eventDetail="cloud.google.com/docs/get-started/">
+            track-metadata-position="footer"track-metadata-eventDetail="cloud.google.com/docs/get-started/"track-name="google cloud quickstarts"track-metadata-child_headline="resources"track-type="footer link"track-metadata-module="footer">
             
           
             Getting Started with Google Cloud
@@ -13902,7 +14644,7 @@ Grants the Network Connectivity API authority to read some networking resources.
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 3)"
-            track-metadata-position="footer"track-name="code samples"track-metadata-child_headline="resources"track-type="footer link"track-metadata-eventDetail="cloud.google.com/docs/samples"track-metadata-module="footer">
+            track-metadata-eventDetail="cloud.google.com/docs/samples"track-metadata-position="footer"track-metadata-child_headline="resources"track-metadata-module="footer"track-type="footer link"track-name="code samples">
             
           
             Code samples
@@ -13919,7 +14661,7 @@ Grants the Network Connectivity API authority to read some networking resources.
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 4)"
-            track-type="footer link"track-metadata-child_headline="resources"track-name="cloud architecture center"track-metadata-eventDetail="cloud.google.com/architecture/"track-metadata-position="footer"track-metadata-module="footer">
+            track-metadata-eventDetail="cloud.google.com/architecture/"track-type="footer link"track-metadata-child_headline="resources"track-metadata-position="footer"track-name="cloud architecture center"track-metadata-module="footer">
             
           
             Cloud Architecture Center
@@ -13936,7 +14678,7 @@ Grants the Network Connectivity API authority to read some networking resources.
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 5)"
-            track-type="footer link"track-metadata-module="footer"track-name="training"track-metadata-position="footer"track-metadata-child_headline="resources"track-metadata-eventDetail="cloud.google.com/learn/training/">
+            track-name="training"track-metadata-module="footer"track-type="footer link"track-metadata-child_headline="resources"track-metadata-eventDetail="cloud.google.com/learn/training/"track-metadata-position="footer">
             
           
             Training and Certification
@@ -13953,7 +14695,7 @@ Grants the Network Connectivity API authority to read some networking resources.
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 6)"
-            track-metadata-eventDetail="me.developers.google.com/"track-metadata-position="footer"track-metadata-child_headline="resources"track-name="builders hub"track-metadata-module="footer"track-type="footer link">
+            track-type="footer link"track-name="builders hub"track-metadata-position="footer"track-metadata-eventDetail="me.developers.google.com/"track-metadata-child_headline="resources"track-metadata-module="footer">
             
               
               
@@ -13980,7 +14722,7 @@ Grants the Network Connectivity API authority to read some networking resources.
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 1)"
-            track-metadata-child_headline="engage"track-metadata-position="footer"track-type="footer link"track-metadata-module="footer"track-metadata-eventDetail="cloud.google.com/blog/"track-name="blog">
+            track-metadata-module="footer"track-name="blog"track-metadata-position="footer"track-type="footer link"track-metadata-eventDetail="cloud.google.com/blog/"track-metadata-child_headline="engage">
             
           
             Blog
@@ -13997,7 +14739,7 @@ Grants the Network Connectivity API authority to read some networking resources.
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 2)"
-            track-type="footer link"track-metadata-position="footer"track-name="events"track-metadata-child_headline="engage"track-metadata-eventDetail="cloud.google.com/events/"track-metadata-module="footer">
+            track-metadata-position="footer"track-metadata-eventDetail="cloud.google.com/events/"track-metadata-child_headline="engage"track-type="footer link"track-metadata-module="footer"track-name="events">
             
           
             Events
@@ -14014,7 +14756,7 @@ Grants the Network Connectivity API authority to read some networking resources.
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 3)"
-            track-type="footer link"track-name="follow on x"track-metadata-eventDetail="x.com/googlecloud"track-metadata-child_headline="engage"track-metadata-module="footer"target="_blank"track-metadata-position="footer"rel="noopener">
+            track-metadata-position="footer"track-metadata-module="footer"target="_blank"track-metadata-child_headline="engage"track-name="follow on x"track-metadata-eventDetail="x.com/googlecloud"rel="noopener"track-type="footer link">
             
           
             X (Twitter)
@@ -14031,7 +14773,7 @@ Grants the Network Connectivity API authority to read some networking resources.
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 4)"
-            track-metadata-module="footer"track-name="google cloud on youtube"target="_blank"track-metadata-child_headline="engage"rel="noopener"track-type="footer link"track-metadata-eventDetail="www.youtube.com/googlecloud"track-metadata-position="footer">
+            rel="noopener"track-metadata-eventDetail="www.youtube.com/googlecloud"track-metadata-position="footer"target="_blank"track-type="footer link"track-metadata-child_headline="engage"track-metadata-module="footer"track-name="google cloud on youtube">
             
           
             Google Cloud on YouTube
@@ -14048,7 +14790,7 @@ Grants the Network Connectivity API authority to read some networking resources.
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 5)"
-            track-metadata-child_headline="engage"track-metadata-module="footer"track-metadata-eventDetail="www.youtube.com/googlecloudplatform"track-name="google cloud tech on youtube"target="_blank"rel="noopener"track-metadata-position="footer"track-type="footer link">
+            target="_blank"track-metadata-module="footer"track-metadata-eventDetail="www.youtube.com/googlecloudplatform"rel="noopener"track-metadata-position="footer"track-metadata-child_headline="engage"track-name="google cloud tech on youtube"track-type="footer link">
             
               
               
@@ -14166,17 +14908,17 @@ Grants the Network Connectivity API authority to read some networking resources.
            data-category="Site-Wide Custom Events"
            data-label="Footer About Google link"
          
-           track-metadata-eventDetail="//about.google/"
-         
-           track-metadata-position="footer"
-         
            track-type="footer link"
          
-           track-metadata-module="utility footer"
+           track-name="about google"
+         
+           track-metadata-eventDetail="//about.google/"
          
            target="_blank"
          
-           track-name="about google"
+           track-metadata-position="footer"
+         
+           track-metadata-module="utility footer"
          >
           About Google
         </a>
@@ -14192,17 +14934,17 @@ Grants the Network Connectivity API authority to read some networking resources.
            data-category="Site-Wide Custom Events"
            data-label="Footer Privacy link"
          
+           track-name="privacy"
+         
+           track-metadata-module="utility footer"
+         
            track-metadata-position="footer"
          
            track-type="footer link"
          
-           target="_blank"
-         
            track-metadata-eventDetail="//policies.google.com/privacy"
          
-           track-name="privacy"
-         
-           track-metadata-module="utility footer"
+           target="_blank"
          >
           Privacy
         </a>
@@ -14218,17 +14960,17 @@ Grants the Network Connectivity API authority to read some networking resources.
            data-category="Site-Wide Custom Events"
            data-label="Footer Site terms link"
          
-           track-metadata-module="utility footer"
-         
-           track-metadata-position="footer"
-         
            track-name="site terms"
          
            track-metadata-eventDetail="//www.google.com/intl/en/policies/terms/regional.html"
          
-           target="_blank"
+           track-metadata-module="utility footer"
          
            track-type="footer link"
+         
+           track-metadata-position="footer"
+         
+           target="_blank"
          >
           Site terms
         </a>
@@ -14246,13 +14988,13 @@ Grants the Network Connectivity API authority to read some networking resources.
          
            track-name="google cloud terms"
          
-           track-type="footer link"
-         
-           track-metadata-position="footer"
-         
            track-metadata-eventDetail="//cloud.google.com/product-terms"
          
            track-metadata-module="utility footer"
+         
+           track-type="footer link"
+         
+           track-metadata-position="footer"
          >
           Google Cloud terms
         </a>
@@ -14268,17 +15010,17 @@ Grants the Network Connectivity API authority to read some networking resources.
            data-category="Site-Wide Custom Events"
            data-label="Footer Manage cookies link"
          
+           track-name="Manage cookies"
+         
            track-metadata-eventDetail="#"
+         
+           track-metadata-module="utility footer"
+         
+           track-metadata-position="footer"
          
            track-type="footer link"
          
            aria-hidden="true"
-         
-           track-metadata-module="utility footer"
-         
-           track-name="Manage cookies"
-         
-           track-metadata-position="footer"
          >
           Manage cookies
         </a>
@@ -14294,15 +15036,15 @@ Grants the Network Connectivity API authority to read some networking resources.
            data-category="Site-Wide Custom Events"
            data-label="Footer Our third decade of climate action: join us link"
          
-           track-type="footer link"
-         
            track-metadata-module="utility footer"
+         
+           track-metadata-position="footer"
          
            track-name="Our third decade of climate action: join us"
          
-           track-metadata-eventDetail="/sustainability/"
+           track-type="footer link"
          
-           track-metadata-position="footer"
+           track-metadata-eventDetail="/sustainability/"
          >
           Our third decade of climate action: join us
         </a>
@@ -14320,15 +15062,15 @@ Grants the Network Connectivity API authority to read some networking resources.
            data-category="Site-Wide Custom Events"
            data-label="Footer Subscribe link"
          
+           track-type="footer link"
+         
            track-metadata-position="footer"
+         
+           track-name="subscribe"
          
            track-metadata-module="utility footer"
          
            track-metadata-eventDetail="/newsletter/"
-         
-           track-type="footer link"
-         
-           track-name="subscribe"
          >
           Subscribe
         </a>
@@ -14411,22 +15153,13 @@ Grants the Network Connectivity API authority to read some networking resources.
     
     
     
-<cloudx-user></cloudx-user>
-
-
-
-
-  
-    <cloudx-free-trial-eligible-store freeTrialEligible="true"></cloudx-free-trial-eligible-store>
-  
-
     
-<script nonce="+Y4NSBQmrl9Dn3Nvof7qgoq/FsGBzU">
+<script nonce="P2saGV02ICAzMziQkj4Th5GWW9KnUj">
   
   (function(d,e,v,s,i,t,E){d['GoogleDevelopersObject']=i;
     t=e.createElement(v);t.async=1;t.src=s;E=e.getElementsByTagName(v)[0];
     E.parentNode.insertBefore(t,E);})(window, document, 'script',
-    'https://www.gstatic.com/devrel-devsite/prod/v5a4ce6f164184121c7f597402277bca911eae3d163b0fac5e6459801005262cd/clouddocs/js/app_loader.js', '[39,"en",null,"/js/devsite_app_module.js","https://www.gstatic.com/devrel-devsite/prod/v5a4ce6f164184121c7f597402277bca911eae3d163b0fac5e6459801005262cd","https://www.gstatic.com/devrel-devsite/prod/v5a4ce6f164184121c7f597402277bca911eae3d163b0fac5e6459801005262cd/clouddocs","https://clouddocs-dot-devsite-v2-prod.appspot.com",null,null,["/_pwa/clouddocs/manifest.json","https://www.gstatic.com/devrel-devsite/prod/v5a4ce6f164184121c7f597402277bca911eae3d163b0fac5e6459801005262cd/images/video-placeholder.svg","https://www.gstatic.com/devrel-devsite/prod/v5a4ce6f164184121c7f597402277bca911eae3d163b0fac5e6459801005262cd/clouddocs/images/favicons/onecloud/favicon.ico","https://www.gstatic.com/devrel-devsite/prod/v5a4ce6f164184121c7f597402277bca911eae3d163b0fac5e6459801005262cd/clouddocs/images/lockup_full_color.svg","https://fonts.googleapis.com/css?family=Google+Sans+Flex:400,500|Roboto:400,400italic,500,500italic,700,700italic|Roboto+Mono:400,500,700&display=swap"],1,null,[1,6,8,12,14,17,21,25,50,52,63,70,75,76,80,87,91,92,93,97,98,100,101,102,103,104,105,107,108,109,110,112,113,116,117,118,120,122,124,125,126,127,129,130,131,132,133,134,135,136,138,140,141,147,148,149,151,152,156,157,158,159,161,163,164,168,169,170,179,180,182,183,186,191,193,196],"GOOGLE_API_KEY_REDACTED","GOOGLE_API_KEY_REDACTED","docs.cloud.google.com","GOOGLE_API_KEY_REDACTED","GOOGLE_API_KEY_REDACTED",null,null,null,["MiscFeatureFlags__fix_lower_breadcrumbs","Profiles__enable_page_saving","Profiles__enable_targeted_hero","DevPro__enable_cloud_innovators_plus","AIStudioInteractionsToggle__interactions_are_default","Profiles__enable_join_program_group_endpoint","DevPro__enable_firebase_workspaces_card","Profiles__enable_developer_profiles_callout","DevPro__enable_devpro_offers","Cloud__fast_free_trial","Search__enable_page_map","MiscFeatureFlags__enable_view_transitions","Search__enable_suggestions_from_borg","TpcFeatures__proxy_prod_host","Profiles__enable_user_type","EngEduTelemetry__enable_engedu_telemetry","MiscFeatureFlags__developers_footer_image","Concierge__enable_pushui","ProgramGroups__enable_auto_enroll","DevPro__enable_code_assist","Cloud__enable_cloud_dlp_service","Concierge__enable_concierge_restricted","DevPro__enable_nvidia_credits_card","Concierge__enable_actions_menu","MiscFeatureFlags__enable_variable_operator","Concierge__enable_remove_info_panel_tags","Profiles__enable_profile_collections","Search__enable_dynamic_content_confidential_banner","MiscFeatureFlags__enable_explicit_template_dependencies","Profiles__enable_developer_profile_benefits_ui_redesign","DevPro__enable_enterprise","DevPro__enable_developer_subscriptions","Experiments__reqs_query_experiments","DevPro__enable_g1_ineligible_redirect","MiscFeatureFlags__enable_variable_operator_index_yaml","Search__enable_ai_eligibility_checks","Home__enable_chatbot","DevPro__enable_google_one_card","DevPro__enable_free_benefits","MiscFeatureFlags__gdp_dashboard_reskin_enabled","DevPro__enable_embed_profile_creation","Cloud__enable_legacy_calculator_redirect","Profiles__require_profile_eligibility_for_signin","DevPro__enable_google_payments","DevPro__enable_credits_banner","Profiles__enable_recognition_badges","DevPro__enable_devsite_captcha","Search__enable_ai_search_summaries_for_all","MiscFeatureFlags__enable_firebase_utm","DevPro__remove_eu_tax_intake_form","DevPro__enable_vertex_credit_card","Profiles__enable_purchase_prompts","MiscFeatureFlags__remove_cross_domain_tracking_params","CloudShell__cloud_shell_button","MiscFeatureFlags__developers_footer_dark_image","Profiles__enable_developer_profile_pages_as_content","Cloud__cache_serialized_dynamic_content","Analytics__enable_devpro_interaction_logging","OnSwitch__enable","SignIn__enable_l1_signup_flow","DevPro__enable_g1_integration","Profiles__enable_complete_playlist_endpoint","Profiles__enable_completecodelab_endpoint","TpcFeatures__enable_unmirrored_page_left_nav","Profiles__enable_playlist_community_acl","CloudShell__cloud_code_overflow_menu","Analytics__enable_clearcut_logging","MiscFeatureFlags__enable_explain_this_code","Cloud__enable_free_trial_server_call","Cloud__enable_cloudx_experiment_ids","Profiles__enable_public_developer_profiles","Concierge__enable_devsite_llm_tools","MiscFeatureFlags__enable_md_servepath_rendering","MiscFeatureFlags__enable_framebox_badge_methods","Profiles__enable_auto_apply_credits","Profiles__enable_stripe_subscription_management","MiscFeatureFlags__enable_dark_theme","Cloud__enable_cloud_shell","Profiles__enable_awarding_url","MiscFeatureFlags__enable_markdown_accept_header","MiscFeatureFlags__enable_markdown_noindex_and_link_tags","Profiles__enable_callout_notifications","MiscFeatureFlags__enable_project_variables","DevPro__enable_google_payments_buyflow","DeveloperKnowledge__enable_dk_agent","MiscFeatureFlags__enable_appearance_cookies","Profiles__enable_dashboard_curated_recommendations","BookNav__enable_tenant_cache_key","Cloud__enable_cloud_shell_fte_user_flow","Profiles__enable_completequiz_endpoint"],null,null,"GOOGLE_API_KEY_REDACTED","https://developerscontentserving-pa.clients6.google.com","GOOGLE_API_KEY_REDACTED","https://developerscontentsearch-pa.clients6.google.com",1,4,1,"https://developerprofiles-pa.clients6.google.com",[39,"clouddocs","Google Cloud Documentation","docs.cloud.google.com",null,"clouddocs-dot-devsite-v2-prod.appspot.com",null,null,[1,1,null,null,null,null,null,null,null,null,null,[1],null,null,null,null,null,1,[1],[null,null,null,[1,20],"/terms/recommendations"],[1],null,[1],[1,null,1],null,[1]],null,[54,null,null,null,null,null,"/images/lockup_full_color.svg","/images/favicons/onecloud/apple-icon.png",null,null,null,1,1,1,1,null,[],null,null,[[],[],[],[],[],[],[],[]],null,1,null,null,null,"/images/lockup_dark_theme.svg",[]],[],null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,[54,null,null,null,null,null,"/images/lockup_full_color.svg","/images/favicons/onecloud/apple-icon.png",null,null,null,1,1,1,1,null,[],null,null,[[],[],[],[],[],[],[],[]],null,1,null,null,null,"/images/lockup_dark_theme.svg",[]],null,null,null,null,null,[6,1,14,15,22,23,29,37],null,[[null,null,null,null,null,null,[1,[["docType","Choose a content type",[["ApiReference",null,null,null,null,null,null,null,null,"API reference"],["Sample",null,null,null,null,null,null,null,null,"Code sample"],["ReferenceArchitecture",null,null,null,null,null,null,null,null,"Reference architecture"],["Tutorial",null,null,null,null,null,null,null,null,"Tutorial"]]],["category","Choose a topic",[["AiAndMachineLearning",null,null,null,null,null,null,null,null,"Artificial intelligence and machine learning (AI/ML)"],["ApplicationDevelopment",null,null,null,null,null,null,null,null,"Application development"],["BigDataAndAnalytics",null,null,null,null,null,null,null,null,"Big data and analytics"],["Compute",null,null,null,null,null,null,null,null,"Compute"],["Containers",null,null,null,null,null,null,null,null,"Containers"],["Databases",null,null,null,null,null,null,null,null,"Databases"],["HybridCloud",null,null,null,null,null,null,null,null,"Hybrid and multicloud"],["LoggingAndMonitoring",null,null,null,null,null,null,null,null,"Logging and monitoring"],["Migrations",null,null,null,null,null,null,null,null,"Migrations"],["Networking",null,null,null,null,null,null,null,null,"Networking"],["SecurityAndCompliance",null,null,null,null,null,null,null,null,"Security and compliance"],["Serverless",null,null,null,null,null,null,null,null,"Serverless"],["Storage",null,null,null,null,null,null,null,null,"Storage"]]]]]],[1],null,1],[[null,null,null,null,null,["GTM-5CVQBG"],null,null,null,null,null,[["GTM-5CVQBG",2]],1],null,null,null,null,null,1],"mwETRvWii0eU5NUYprb0Y9z5GVbc",4,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,["cloud.google.com",["docs.cloud.google.com","cloud.google.com","console.cloud.google.com/freetrial"]]],null,"STRIPE_PUBLISHABLE_KEY_REDACTED",1,1,"https://developerscontentinsights-pa.clients6.google.com","GOOGLE_API_KEY_REDACTED","GOOGLE_API_KEY_REDACTED","https://developers.clients6.google.com",null,null,"GOOGLE_API_KEY_REDACTED\n",null,null,"https://developers.googleapis.com"]')
+    'https://www.gstatic.com/devrel-devsite/prod/v5a4ce6f164184121c7f597402277bca911eae3d163b0fac5e6459801005262cd/clouddocs/js/app_loader.js', '[39,"en",null,"/js/devsite_app_module.js","https://www.gstatic.com/devrel-devsite/prod/v5a4ce6f164184121c7f597402277bca911eae3d163b0fac5e6459801005262cd","https://www.gstatic.com/devrel-devsite/prod/v5a4ce6f164184121c7f597402277bca911eae3d163b0fac5e6459801005262cd/clouddocs","https://clouddocs-dot-devsite-v2-prod.appspot.com",null,null,["/_pwa/clouddocs/manifest.json","https://www.gstatic.com/devrel-devsite/prod/v5a4ce6f164184121c7f597402277bca911eae3d163b0fac5e6459801005262cd/images/video-placeholder.svg","https://www.gstatic.com/devrel-devsite/prod/v5a4ce6f164184121c7f597402277bca911eae3d163b0fac5e6459801005262cd/clouddocs/images/favicons/onecloud/favicon.ico","https://www.gstatic.com/devrel-devsite/prod/v5a4ce6f164184121c7f597402277bca911eae3d163b0fac5e6459801005262cd/clouddocs/images/lockup_full_color.svg","https://fonts.googleapis.com/css?family=Google+Sans+Flex:400,500|Roboto:400,400italic,500,500italic,700,700italic|Roboto+Mono:400,500,700&display=swap"],1,null,[1,6,8,12,14,17,21,25,50,52,63,70,75,76,80,87,91,92,93,97,98,100,101,102,103,104,105,107,108,109,110,112,113,117,118,120,122,124,125,126,127,129,130,131,132,133,134,135,136,138,140,141,147,148,149,151,152,156,157,158,159,161,163,164,168,169,170,179,180,182,183,186,191,193,196],"GOOGLE_API_KEY_REDACTED","GOOGLE_API_KEY_REDACTED","docs.cloud.google.com","GOOGLE_API_KEY_REDACTED","GOOGLE_API_KEY_REDACTED",null,null,null,["Profiles__enable_dashboard_curated_recommendations","OnSwitch__enable","CloudShell__cloud_shell_button","MiscFeatureFlags__gdp_dashboard_reskin_enabled","Search__enable_page_map","MiscFeatureFlags__fix_lower_breadcrumbs","DevPro__enable_free_benefits","DeveloperKnowledge__enable_dk_agent","DevPro__enable_devpro_offers","EngEduTelemetry__enable_engedu_telemetry","DevPro__enable_credits_banner","MiscFeatureFlags__enable_firebase_utm","Home__enable_chatbot","Profiles__enable_page_saving","MiscFeatureFlags__developers_footer_image","Cloud__enable_cloudx_experiment_ids","MiscFeatureFlags__enable_md_servepath_rendering","ProgramGroups__enable_auto_enroll","Analytics__enable_clearcut_logging","DevPro__enable_firebase_workspaces_card","MiscFeatureFlags__enable_project_variables","Profiles__enable_completecodelab_endpoint","Profiles__require_profile_eligibility_for_signin","MiscFeatureFlags__enable_appearance_cookies","Profiles__enable_completequiz_endpoint","DevPro__enable_vertex_credit_card","Cloud__enable_cloud_shell","Concierge__enable_actions_menu","DevPro__enable_g1_ineligible_redirect","Search__enable_suggestions_from_borg","MiscFeatureFlags__enable_explain_this_code","Profiles__enable_join_program_group_endpoint","Cloud__cache_serialized_dynamic_content","Concierge__enable_devsite_llm_tools","MiscFeatureFlags__remove_cross_domain_tracking_params","Profiles__enable_developer_profiles_callout","DevPro__enable_code_assist","MiscFeatureFlags__enable_markdown_noindex_and_link_tags","TpcFeatures__proxy_prod_host","MiscFeatureFlags__enable_view_transitions","Concierge__enable_pushui","DevPro__remove_eu_tax_intake_form","DevPro__enable_google_payments","Cloud__fast_free_trial","Search__enable_ai_eligibility_checks","Search__enable_ai_search_summaries_for_all","Concierge__enable_remove_info_panel_tags","Cloud__enable_free_trial_server_call","AIStudioInteractionsToggle__interactions_are_default","Concierge__enable_concierge_restricted","MiscFeatureFlags__enable_variable_operator_index_yaml","Profiles__enable_complete_playlist_endpoint","Profiles__enable_developer_profile_benefits_ui_redesign","MiscFeatureFlags__enable_markdown_accept_header","DevPro__enable_google_one_card","DevPro__enable_google_payments_buyflow","Profiles__enable_developer_profile_pages_as_content","DevPro__enable_cloud_innovators_plus","MiscFeatureFlags__enable_dark_theme","MiscFeatureFlags__enable_framebox_badge_methods","Profiles__enable_recognition_badges","MiscFeatureFlags__enable_variable_operator","Profiles__enable_callout_notifications","Profiles__enable_user_type","Search__enable_dynamic_content_confidential_banner","Experiments__reqs_query_experiments","Cloud__enable_cloud_dlp_service","Profiles__enable_public_developer_profiles","SignIn__enable_l1_signup_flow","TpcFeatures__enable_unmirrored_page_left_nav","Profiles__enable_targeted_hero","MiscFeatureFlags__enable_explicit_template_dependencies","DevPro__enable_nvidia_credits_card","Profiles__enable_stripe_subscription_management","MiscFeatureFlags__developers_footer_dark_image","Cloud__enable_legacy_calculator_redirect","Profiles__enable_purchase_prompts","DevPro__enable_enterprise","Analytics__enable_devpro_interaction_logging","DevPro__enable_devsite_captcha","CloudShell__cloud_code_overflow_menu","DevPro__enable_embed_profile_creation","DevPro__enable_developer_subscriptions","Profiles__enable_auto_apply_credits","Profiles__enable_awarding_url","BookNav__enable_tenant_cache_key","Profiles__enable_playlist_community_acl","DevPro__enable_g1_integration","Profiles__enable_profile_collections","Cloud__enable_cloud_shell_fte_user_flow"],null,null,"GOOGLE_API_KEY_REDACTED","https://developerscontentserving-pa.clients6.google.com","GOOGLE_API_KEY_REDACTED","https://developerscontentsearch-pa.clients6.google.com",1,4,1,"https://developerprofiles-pa.clients6.google.com",[39,"clouddocs","Google Cloud Documentation","docs.cloud.google.com",null,"clouddocs-dot-devsite-v2-prod.appspot.com",null,null,[1,1,null,null,null,null,null,null,null,null,null,[1],null,null,null,null,null,1,[1],[null,null,null,[1,20],"/terms/recommendations"],[1],null,[1],[1,null,1],null,[1]],null,[54,null,null,null,null,null,"/images/lockup_full_color.svg","/images/favicons/onecloud/apple-icon.png",null,null,null,1,1,1,1,null,[],null,null,[[],[],[],[],[],[],[],[]],null,1,null,null,null,"/images/lockup_dark_theme.svg",[]],[],null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,[54,null,null,null,null,null,"/images/lockup_full_color.svg","/images/favicons/onecloud/apple-icon.png",null,null,null,1,1,1,1,null,[],null,null,[[],[],[],[],[],[],[],[]],null,1,null,null,null,"/images/lockup_dark_theme.svg",[]],null,null,null,null,null,[6,1,14,15,22,23,29,37],null,[[null,null,null,null,null,null,[1,[["docType","Choose a content type",[["ApiReference",null,null,null,null,null,null,null,null,"API reference"],["Sample",null,null,null,null,null,null,null,null,"Code sample"],["ReferenceArchitecture",null,null,null,null,null,null,null,null,"Reference architecture"],["Tutorial",null,null,null,null,null,null,null,null,"Tutorial"]]],["category","Choose a topic",[["AiAndMachineLearning",null,null,null,null,null,null,null,null,"Artificial intelligence and machine learning (AI/ML)"],["ApplicationDevelopment",null,null,null,null,null,null,null,null,"Application development"],["BigDataAndAnalytics",null,null,null,null,null,null,null,null,"Big data and analytics"],["Compute",null,null,null,null,null,null,null,null,"Compute"],["Containers",null,null,null,null,null,null,null,null,"Containers"],["Databases",null,null,null,null,null,null,null,null,"Databases"],["HybridCloud",null,null,null,null,null,null,null,null,"Hybrid and multicloud"],["LoggingAndMonitoring",null,null,null,null,null,null,null,null,"Logging and monitoring"],["Migrations",null,null,null,null,null,null,null,null,"Migrations"],["Networking",null,null,null,null,null,null,null,null,"Networking"],["SecurityAndCompliance",null,null,null,null,null,null,null,null,"Security and compliance"],["Serverless",null,null,null,null,null,null,null,null,"Serverless"],["Storage",null,null,null,null,null,null,null,null,"Storage"]]]]]],[1],null,1],[[null,null,null,null,null,["GTM-5CVQBG"],null,null,null,null,null,[["GTM-5CVQBG",2]],1],null,null,null,null,null,1],"mwETRvWii0eU5NUYprb0Y9z5GVbc",4,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,["cloud.google.com",["docs.cloud.google.com","cloud.google.com","console.cloud.google.com/freetrial"]]],null,"STRIPE_PUBLISHABLE_KEY_REDACTED",1,1,"https://developerscontentinsights-pa.clients6.google.com","GOOGLE_API_KEY_REDACTED","GOOGLE_API_KEY_REDACTED","https://developers.clients6.google.com",null,null,"GOOGLE_API_KEY_REDACTED\n",null,null,"https://developers.googleapis.com"]')
   
 </script>
 

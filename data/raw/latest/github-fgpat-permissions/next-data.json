@@ -1,6 +1,6 @@
 {
   "appGip": true,
-  "buildId": "W7axS1DI58Q8s1yyyaB_4",
+  "buildId": "ruR9-lpY2TjLu9uwfu7w6",
   "defaultLocale": "en",
   "gssp": true,
   "isExperimentalCompile": false,
@@ -2938,6 +2938,33 @@
               "slug": "delete-a-file",
               "subcategory": "contents",
               "verb": "delete"
+            },
+            {
+              "access": "write",
+              "additional-permissions": false,
+              "category": "dependabot",
+              "requestPath": "/repos/{owner}/{repo}/dependabot/updates",
+              "slug": "trigger-a-dependabot-version-update",
+              "subcategory": "updates",
+              "verb": "post"
+            },
+            {
+              "access": "write",
+              "additional-permissions": false,
+              "category": "dependabot",
+              "requestPath": "/repos/{owner}/{repo}/dependabot/updates/multi-ecosystem-groups/{group_name}",
+              "slug": "trigger-dependabot-version-updates-for-a-multi-ecosystem-group",
+              "subcategory": "updates",
+              "verb": "post"
+            },
+            {
+              "access": "write",
+              "additional-permissions": false,
+              "category": "dependabot",
+              "requestPath": "/repos/{owner}/{repo}/dependabot/updates/{update_job_id}",
+              "slug": "get-a-dependabot-version-update-job",
+              "subcategory": "updates",
+              "verb": "get"
             },
             {
               "access": "read",
@@ -12079,6 +12106,11 @@
                   "childPages": [],
                   "href": "/en/rest/dependabot/secrets",
                   "title": "Secrets"
+                },
+                {
+                  "childPages": [],
+                  "href": "/en/rest/dependabot/updates",
+                  "title": "Updates"
                 }
               ],
               "href": "/en/rest/dependabot",

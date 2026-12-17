@@ -1829,13 +1829,13 @@
     data-label="Site header link: Console"
     
       
-        track-metadata-eventDetail="nav"
-      
-        referrerpolicy="no-referrer-when-downgrade"
+        track-type="globalNav"
       
         track-name="console"
       
-        track-type="globalNav"
+        track-metadata-eventDetail="nav"
+      
+        referrerpolicy="no-referrer-when-downgrade"
       
         track-metadata-position="nav"
       
@@ -2028,13 +2028,13 @@
       
         track-type="freeTrial"
       
-        track-metadata-position="nav"
-      
         track-name="gcpCta"
       
-        referrerpolicy="no-referrer-when-downgrade"
-      
         track-metadata-eventDetail="nav"
+      
+        track-metadata-position="nav"
+      
+        referrerpolicy="no-referrer-when-downgrade"
       
     
     >Start free</a>
@@ -2581,13 +2581,13 @@
 
     
       
-        track-metadata-eventDetail="nav"
-      
-        referrerpolicy="no-referrer-when-downgrade"
+        track-type="globalNav"
       
         track-name="console"
       
-        track-type="globalNav"
+        track-metadata-eventDetail="nav"
+      
+        referrerpolicy="no-referrer-when-downgrade"
       
         track-metadata-position="nav"
       
@@ -4781,7 +4781,9 @@
         class="devsite-nav-title"
       ><span class="devsite-nav-text" tooltip>Audit Manager</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/automl"
         class="devsite-nav-title"
-      ><span class="devsite-nav-text" tooltip>AutoML</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/backupdr"
+      ><span class="devsite-nav-text" tooltip>AutoML</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/automotivecustomdata"
+        class="devsite-nav-title"
+      ><span class="devsite-nav-text" tooltip>Automotive Custom Data</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/backupdr"
         class="devsite-nav-title"
       ><span class="devsite-nav-text" tooltip>Backup and Disaster Recovery</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/gkebackup"
         class="devsite-nav-title"
@@ -5123,7 +5125,7 @@
         class="devsite-nav-title"
       ><span class="devsite-nav-text" tooltip>Gemini Enterprise Agent Platform</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/ces"
         class="devsite-nav-title"
-      ><span class="devsite-nav-text" tooltip>Gemini Enterprise for Customer Experience</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/cloudaicompanion"
+      ><span class="devsite-nav-text" tooltip>Gemini for customer experience</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/cloudaicompanion"
         class="devsite-nav-title"
       ><span class="devsite-nav-text" tooltip>Gemini for Google Cloud API</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/gkedataplanemanagement"
         class="devsite-nav-title"
@@ -5231,7 +5233,9 @@
         class="devsite-nav-title"
       ><span class="devsite-nav-text" tooltip>Maps Platform Datasets</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/marketplacesolutions"
         class="devsite-nav-title"
-      ><span class="devsite-nav-text" tooltip>Marketplace Solutions API</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/mediaasset"
+      ><span class="devsite-nav-text" tooltip>Marketplace Solutions API</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/mcptoolbox"
+        class="devsite-nav-title"
+      ><span class="devsite-nav-text" tooltip>MCP Toolbox</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/mediaasset"
         class="devsite-nav-title"
       ><span class="devsite-nav-text" tooltip>Media Asset</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/memorystore"
         class="devsite-nav-title"
@@ -5409,7 +5413,9 @@
         class="devsite-nav-title"
       ><span class="devsite-nav-text" tooltip>Telco Automation API</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/telemetry"
         class="devsite-nav-title"
-      ><span class="devsite-nav-text" tooltip>Telemetry API</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/transcoder"
+      ><span class="devsite-nav-text" tooltip>Telemetry API</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/telemetrymanagement"
+        class="devsite-nav-title"
+      ><span class="devsite-nav-text" tooltip>Telemetry Management</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/transcoder"
         class="devsite-nav-title"
       ><span class="devsite-nav-text" tooltip>Transcoder API</span></a></li><li class="devsite-nav-item"><a href="/iam/docs/roles-permissions/transferappliance"
         class="devsite-nav-title"
@@ -7181,7 +7187,19 @@ Grants the ability to administer Gemini Cloud Assist chat.
   <p><code translate="no" dir="ltr">designcenter.spaces.get</code></p>
   <p><code translate="no" dir="ltr">designcenter.<wbr>spaces.<wbr>getIamPolicy</code></p>
   <p><code translate="no" dir="ltr">designcenter.spaces.list</code></p>
-  <p><code translate="no" dir="ltr">geminicloudassist.<wbr>agents.<wbr>invoke</code></p>
+  <devsite-expandable id="expandable-geminicloudassist.admin-geminicloudassist.agents.*" class="arrow-icon iamperm-wildcard-expandable">
+    <p class="showalways iamperm-marginless">
+      <span class="iamperm-wildcard"><code translate="no" dir="ltr">geminicloudassist.agents.*</code></span>
+    </p>
+    <ul class="iamperm-wildcard-list">
+      <li><code translate="no" dir="ltr">geminicloudassist.<wbr>agents.<wbr>create</code></li>
+      <li><code translate="no" dir="ltr">geminicloudassist.<wbr>agents.<wbr>delete</code></li>
+      <li><code translate="no" dir="ltr">geminicloudassist.agents.get</code></li>
+      <li><code translate="no" dir="ltr">geminicloudassist.<wbr>agents.<wbr>invoke</code></li>
+      <li><code translate="no" dir="ltr">geminicloudassist.agents.list</code></li>
+      <li><code translate="no" dir="ltr">geminicloudassist.<wbr>agents.<wbr>update</code></li>
+    </ul>
+  </devsite-expandable>
   <p><code translate="no" dir="ltr">geminicloudassist.<wbr>investigationRevisions.<wbr>delete</code></p>
   <p><code translate="no" dir="ltr">geminicloudassist.<wbr>investigationRevisions.<wbr>get</code></p>
   <p><code translate="no" dir="ltr">geminicloudassist.<wbr>investigationRevisions.<wbr>list</code></p>
@@ -7421,7 +7439,19 @@ Grants the ability to edit Gemini Cloud Assist chat.
   <p><code translate="no" dir="ltr">designcenter.spaces.get</code></p>
   <p><code translate="no" dir="ltr">designcenter.<wbr>spaces.<wbr>getIamPolicy</code></p>
   <p><code translate="no" dir="ltr">designcenter.spaces.list</code></p>
-  <p><code translate="no" dir="ltr">geminicloudassist.<wbr>agents.<wbr>invoke</code></p>
+  <devsite-expandable id="expandable-geminicloudassist.editor-geminicloudassist.agents.*" class="arrow-icon iamperm-wildcard-expandable">
+    <p class="showalways iamperm-marginless">
+      <span class="iamperm-wildcard"><code translate="no" dir="ltr">geminicloudassist.agents.*</code></span>
+    </p>
+    <ul class="iamperm-wildcard-list">
+      <li><code translate="no" dir="ltr">geminicloudassist.<wbr>agents.<wbr>create</code></li>
+      <li><code translate="no" dir="ltr">geminicloudassist.<wbr>agents.<wbr>delete</code></li>
+      <li><code translate="no" dir="ltr">geminicloudassist.agents.get</code></li>
+      <li><code translate="no" dir="ltr">geminicloudassist.<wbr>agents.<wbr>invoke</code></li>
+      <li><code translate="no" dir="ltr">geminicloudassist.agents.list</code></li>
+      <li><code translate="no" dir="ltr">geminicloudassist.<wbr>agents.<wbr>update</code></li>
+    </ul>
+  </devsite-expandable>
   <p><code translate="no" dir="ltr">geminicloudassist.<wbr>investigationRevisions.<wbr>delete</code></p>
   <p><code translate="no" dir="ltr">geminicloudassist.<wbr>investigationRevisions.<wbr>get</code></p>
   <p><code translate="no" dir="ltr">geminicloudassist.<wbr>investigationRevisions.<wbr>list</code></p>
@@ -7660,10 +7690,6 @@ Grants full administrative access to Gemini Cloud Assist investigations, except 
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportFirestoreDatabases</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGKEHubFeatures</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGKEHubMemberships</code></p>
-  <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGameservicesGameServerClusters</code></p>
-  <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGameservicesGameServerConfigs</code></p>
-  <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGameservicesGameServerDeployments</code></p>
-  <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGameservicesRealms</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGkeBackupBackupPlans</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGkeBackupBackups</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGkeBackupRestorePlans</code></p>
@@ -7934,10 +7960,6 @@ Grants full administrative access to Gemini Cloud Assist investigations, except 
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listFirestoreDatabases</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGKEHubFeatures</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGKEHubMemberships</code></p>
-  <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGameservicesGameServerClusters</code></p>
-  <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGameservicesGameServerConfigs</code></p>
-  <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGameservicesGameServerDeployments</code></p>
-  <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGameservicesRealms</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGkeBackupBackupPlans</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGkeBackupBackups</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGkeBackupRestorePlans</code></p>
@@ -8293,7 +8315,19 @@ Grants the ability to use Gemini Cloud Assist chat and create investigations.
   <p><code translate="no" dir="ltr">designcenter.spaces.get</code></p>
   <p><code translate="no" dir="ltr">designcenter.<wbr>spaces.<wbr>getIamPolicy</code></p>
   <p><code translate="no" dir="ltr">designcenter.spaces.list</code></p>
-  <p><code translate="no" dir="ltr">geminicloudassist.<wbr>agents.<wbr>invoke</code></p>
+  <devsite-expandable id="expandable-geminicloudassist.user-geminicloudassist.agents.*" class="arrow-icon iamperm-wildcard-expandable">
+    <p class="showalways iamperm-marginless">
+      <span class="iamperm-wildcard"><code translate="no" dir="ltr">geminicloudassist.agents.*</code></span>
+    </p>
+    <ul class="iamperm-wildcard-list">
+      <li><code translate="no" dir="ltr">geminicloudassist.<wbr>agents.<wbr>create</code></li>
+      <li><code translate="no" dir="ltr">geminicloudassist.<wbr>agents.<wbr>delete</code></li>
+      <li><code translate="no" dir="ltr">geminicloudassist.agents.get</code></li>
+      <li><code translate="no" dir="ltr">geminicloudassist.<wbr>agents.<wbr>invoke</code></li>
+      <li><code translate="no" dir="ltr">geminicloudassist.agents.list</code></li>
+      <li><code translate="no" dir="ltr">geminicloudassist.<wbr>agents.<wbr>update</code></li>
+    </ul>
+  </devsite-expandable>
   <p><code translate="no" dir="ltr">geminicloudassist.<wbr>instances.<wbr>explain</code></p>
   <p><code translate="no" dir="ltr">geminicloudassist.<wbr>investigations.<wbr>create</code></p>
   <p><code translate="no" dir="ltr">geminicloudassist.<wbr>investigations.<wbr>list</code></p>
@@ -8445,6 +8479,8 @@ Grants the ability to view Gemini Cloud Assist chat and create investigations.
   <p><code translate="no" dir="ltr">designcenter.spaces.get</code></p>
   <p><code translate="no" dir="ltr">designcenter.<wbr>spaces.<wbr>getIamPolicy</code></p>
   <p><code translate="no" dir="ltr">designcenter.spaces.list</code></p>
+  <p><code translate="no" dir="ltr">geminicloudassist.agents.get</code></p>
+  <p><code translate="no" dir="ltr">geminicloudassist.agents.list</code></p>
   <p><code translate="no" dir="ltr">geminicloudassist.<wbr>investigationRevisions.<wbr>get</code></p>
   <p><code translate="no" dir="ltr">geminicloudassist.<wbr>investigationRevisions.<wbr>list</code></p>
   <p><code translate="no" dir="ltr">geminicloudassist.<wbr>investigations.<wbr>get</code></p>
@@ -8675,10 +8711,6 @@ Grants full administrative access to Gemini Cloud Assist investigations.
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportFirestoreDatabases</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGKEHubFeatures</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGKEHubMemberships</code></p>
-  <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGameservicesGameServerClusters</code></p>
-  <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGameservicesGameServerConfigs</code></p>
-  <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGameservicesGameServerDeployments</code></p>
-  <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGameservicesRealms</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGkeBackupBackupPlans</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGkeBackupBackups</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGkeBackupRestorePlans</code></p>
@@ -8949,10 +8981,6 @@ Grants full administrative access to Gemini Cloud Assist investigations.
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listFirestoreDatabases</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGKEHubFeatures</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGKEHubMemberships</code></p>
-  <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGameservicesGameServerClusters</code></p>
-  <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGameservicesGameServerConfigs</code></p>
-  <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGameservicesGameServerDeployments</code></p>
-  <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGameservicesRealms</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGkeBackupBackupPlans</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGkeBackupBackups</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGkeBackupRestorePlans</code></p>
@@ -9321,10 +9349,6 @@ Grants the ability to create a new Cloud Assist investigation, list existing inv
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportFirestoreDatabases</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGKEHubFeatures</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGKEHubMemberships</code></p>
-  <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGameservicesGameServerClusters</code></p>
-  <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGameservicesGameServerConfigs</code></p>
-  <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGameservicesGameServerDeployments</code></p>
-  <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGameservicesRealms</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGkeBackupBackupPlans</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGkeBackupBackups</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGkeBackupRestorePlans</code></p>
@@ -9595,10 +9619,6 @@ Grants the ability to create a new Cloud Assist investigation, list existing inv
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listFirestoreDatabases</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGKEHubFeatures</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGKEHubMemberships</code></p>
-  <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGameservicesGameServerClusters</code></p>
-  <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGameservicesGameServerConfigs</code></p>
-  <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGameservicesGameServerDeployments</code></p>
-  <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGameservicesRealms</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGkeBackupBackupPlans</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGkeBackupBackups</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGkeBackupRestorePlans</code></p>
@@ -9934,10 +9954,6 @@ Grants the ability to list, view, edit, and run existing Gemini Cloud Assist inv
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportFirestoreDatabases</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGKEHubFeatures</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGKEHubMemberships</code></p>
-  <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGameservicesGameServerClusters</code></p>
-  <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGameservicesGameServerConfigs</code></p>
-  <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGameservicesGameServerDeployments</code></p>
-  <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGameservicesRealms</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGkeBackupBackupPlans</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGkeBackupBackups</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGkeBackupRestorePlans</code></p>
@@ -10208,10 +10224,6 @@ Grants the ability to list, view, edit, and run existing Gemini Cloud Assist inv
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listFirestoreDatabases</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGKEHubFeatures</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGKEHubMemberships</code></p>
-  <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGameservicesGameServerClusters</code></p>
-  <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGameservicesGameServerConfigs</code></p>
-  <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGameservicesGameServerDeployments</code></p>
-  <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGameservicesRealms</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGkeBackupBackupPlans</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGkeBackupBackups</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGkeBackupRestorePlans</code></p>
@@ -10553,10 +10565,6 @@ Grants the ability to list existing investigations that you have permission to v
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportFirestoreDatabases</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGKEHubFeatures</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGKEHubMemberships</code></p>
-  <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGameservicesGameServerClusters</code></p>
-  <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGameservicesGameServerConfigs</code></p>
-  <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGameservicesGameServerDeployments</code></p>
-  <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGameservicesRealms</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGkeBackupBackupPlans</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGkeBackupBackups</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGkeBackupRestorePlans</code></p>
@@ -10827,10 +10835,6 @@ Grants the ability to list existing investigations that you have permission to v
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listFirestoreDatabases</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGKEHubFeatures</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGKEHubMemberships</code></p>
-  <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGameservicesGameServerClusters</code></p>
-  <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGameservicesGameServerConfigs</code></p>
-  <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGameservicesGameServerDeployments</code></p>
-  <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGameservicesRealms</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGkeBackupBackupPlans</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGkeBackupBackups</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGkeBackupRestorePlans</code></p>
@@ -11165,10 +11169,6 @@ Grants read-only access to existing Gemini Cloud Assist investigations, includin
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportFirestoreDatabases</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGKEHubFeatures</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGKEHubMemberships</code></p>
-  <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGameservicesGameServerClusters</code></p>
-  <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGameservicesGameServerConfigs</code></p>
-  <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGameservicesGameServerDeployments</code></p>
-  <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGameservicesRealms</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGkeBackupBackupPlans</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGkeBackupBackups</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>exportGkeBackupRestorePlans</code></p>
@@ -11439,10 +11439,6 @@ Grants read-only access to existing Gemini Cloud Assist investigations, includin
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listFirestoreDatabases</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGKEHubFeatures</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGKEHubMemberships</code></p>
-  <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGameservicesGameServerClusters</code></p>
-  <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGameservicesGameServerConfigs</code></p>
-  <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGameservicesGameServerDeployments</code></p>
-  <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGameservicesRealms</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGkeBackupBackupPlans</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGkeBackupBackups</code></p>
   <p><code translate="no" dir="ltr">cloudasset.<wbr>assets.<wbr>listGkeBackupRestorePlans</code></p>
@@ -11632,6 +11628,102 @@ Grants read-only access to existing Gemini Cloud Assist investigations, includin
   <tbody class="list">
     <tr>
       <td>
+        <h4 class="permission-name add-link" id="geminicloudassist.agents.create" data-text="geminicloudassist.agents.create" tabindex="-1"><code translate="no" dir="ltr">geminicloudassist.<wbr>agents.<wbr>create</code></h4>
+      </td>
+      <td>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-overview#basic">Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>admin</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-overview#basic">Owner (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>owner</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-overview#basic">Writer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>writer</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-overview#basic">Editor (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/geminicloudassist#geminicloudassist.admin">Gemini Cloud Assist Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>geminicloudassist.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/geminicloudassist#geminicloudassist.editor">Gemini Cloud Assist Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>geminicloudassist.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/geminicloudassist#geminicloudassist.user">Gemini Cloud Assist User</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>geminicloudassist.user</code>)
+        </p>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <h4 class="permission-name add-link" id="geminicloudassist.agents.delete" data-text="geminicloudassist.agents.delete" tabindex="-1"><code translate="no" dir="ltr">geminicloudassist.<wbr>agents.<wbr>delete</code></h4>
+      </td>
+      <td>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-overview#basic">Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>admin</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-overview#basic">Owner (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>owner</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-overview#basic">Writer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>writer</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-overview#basic">Editor (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/geminicloudassist#geminicloudassist.admin">Gemini Cloud Assist Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>geminicloudassist.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/geminicloudassist#geminicloudassist.editor">Gemini Cloud Assist Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>geminicloudassist.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/geminicloudassist#geminicloudassist.user">Gemini Cloud Assist User</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>geminicloudassist.user</code>)
+        </p>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <h4 class="permission-name add-link" id="geminicloudassist.agents.get" data-text="geminicloudassist.agents.get" tabindex="-1"><code translate="no" dir="ltr">geminicloudassist.agents.get</code></h4>
+      </td>
+      <td>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-overview#basic">Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>admin</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-overview#basic">Owner (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>owner</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-overview#basic">Writer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>writer</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-overview#basic">Editor (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-overview#basic">Reader</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>reader</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-overview#basic">Viewer (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>viewer</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/geminicloudassist#geminicloudassist.admin">Gemini Cloud Assist Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>geminicloudassist.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/geminicloudassist#geminicloudassist.editor">Gemini Cloud Assist Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>geminicloudassist.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/geminicloudassist#geminicloudassist.user">Gemini Cloud Assist User</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>geminicloudassist.user</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/geminicloudassist#geminicloudassist.viewer">Gemini Cloud Assist Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>geminicloudassist.viewer</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/jobfunctions#iam.supportUser">Support User</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.supportUser</code>)
+        </p>
+      </td>
+    </tr>
+    <tr>
+      <td>
         <h4 class="permission-name add-link" id="geminicloudassist.agents.invoke" data-text="geminicloudassist.agents.invoke" tabindex="-1"><code translate="no" dir="ltr">geminicloudassist.<wbr>agents.<wbr>invoke</code></h4>
       </td>
       <td>
@@ -11706,6 +11798,83 @@ Grants read-only access to existing Gemini Cloud Assist investigations, includin
             </li>
           </ul>
         </devsite-expandable>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <h4 class="permission-name add-link" id="geminicloudassist.agents.list" data-text="geminicloudassist.agents.list" tabindex="-1"><code translate="no" dir="ltr">geminicloudassist.agents.list</code></h4>
+      </td>
+      <td>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-overview#basic">Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>admin</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-overview#basic">Owner (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>owner</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-overview#basic">Writer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>writer</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-overview#basic">Editor (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-overview#basic">Reader</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>reader</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-overview#basic">Viewer (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>viewer</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/geminicloudassist#geminicloudassist.admin">Gemini Cloud Assist Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>geminicloudassist.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/geminicloudassist#geminicloudassist.editor">Gemini Cloud Assist Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>geminicloudassist.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/geminicloudassist#geminicloudassist.user">Gemini Cloud Assist User</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>geminicloudassist.user</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/geminicloudassist#geminicloudassist.viewer">Gemini Cloud Assist Viewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>geminicloudassist.viewer</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/iam#iam.securityAdmin">Security Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.securityAdmin</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/iam#iam.securityReviewer">Security Reviewer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.securityReviewer</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/jobfunctions#iam.securityAuditor">Security Auditor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.securityAuditor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/jobfunctions#iam.supportUser">Support User</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>iam.supportUser</code>)
+        </p>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <h4 class="permission-name add-link" id="geminicloudassist.agents.update" data-text="geminicloudassist.agents.update" tabindex="-1"><code translate="no" dir="ltr">geminicloudassist.<wbr>agents.<wbr>update</code></h4>
+      </td>
+      <td>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-overview#basic">Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>admin</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-overview#basic">Owner (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>owner</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-overview#basic">Writer</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>writer</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-overview#basic">Editor (Legacy)</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/geminicloudassist#geminicloudassist.admin">Gemini Cloud Assist Admin</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>geminicloudassist.admin</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/geminicloudassist#geminicloudassist.editor">Gemini Cloud Assist Editor</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>geminicloudassist.editor</code>)
+        </p>
+        <p class="iamrole-marginless">
+          <a href="/iam/docs/roles-permissions/geminicloudassist#geminicloudassist.user">Gemini Cloud Assist User</a> (<code class="role-name" translate="no" dir="ltr">roles/<wbr>geminicloudassist.user</code>)
+        </p>
       </td>
     </tr>
     <tr>
@@ -12542,7 +12711,7 @@ Grants read-only access to existing Gemini Cloud Assist investigations, includin
   
     <div data-nosnippet>
       <devsite-hats-survey class="nocontent"
-        hats-id="mwETRvWii0eU5NUYprb0Y9z5GVbc"
+        hats-id="Nd7nTix2o0eU5NUYprb0ThtUc5jf"
         listnr-id="83405"></devsite-hats-survey>
     </div>
   
@@ -12601,7 +12770,7 @@ Grants read-only access to existing Gemini Cloud Assist investigations, includin
 <devsite-content-footer class="nocontent">
   <div data-nosnippet>
     <p>Except as otherwise noted, the content of this page is licensed under the <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 License</a>, and code samples are licensed under the <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0 License</a>. For details, see the <a href="https://developers.google.com/site-policies">Google Developers Site Policies</a>. Java is a registered trademark of Oracle and/or its affiliates.</p>
-    <p>Last updated 2026-12-14 UTC.</p>
+    <p>Last updated 2026-12-16 UTC.</p>
   </div>
 </devsite-content-footer>
 
@@ -12652,7 +12821,7 @@ Grants read-only access to existing Gemini Cloud Assist investigations, includin
   
   
     <template class="devsite-content-data-template">
-      [[["Easy to understand","easyToUnderstand","thumb-up"],["Solved my problem","solvedMyProblem","thumb-up"],["Other","otherUp","thumb-up"]],[["Hard to understand","hardToUnderstand","thumb-down"],["Incorrect information or sample code","incorrectInformationOrSampleCode","thumb-down"],["Missing the information/samples I need","missingTheInformationSamplesINeed","thumb-down"],["Other","otherDown","thumb-down"]],["Last updated 2026-12-14 UTC."],[],[]]
+      [[["Easy to understand","easyToUnderstand","thumb-up"],["Solved my problem","solvedMyProblem","thumb-up"],["Other","otherUp","thumb-up"]],[["Hard to understand","hardToUnderstand","thumb-down"],["Incorrect information or sample code","incorrectInformationOrSampleCode","thumb-down"],["Missing the information/samples I need","missingTheInformationSamplesINeed","thumb-down"],["Other","otherDown","thumb-down"]],["Last updated 2026-12-16 UTC."],[],[]]
     </template>
   
 </div>
@@ -12684,7 +12853,7 @@ Grants read-only access to existing Gemini Cloud Assist investigations, includin
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 1)"
-            track-metadata-child_headline="products and pricing"track-metadata-module="footer"track-metadata-position="footer"track-type="footer link"track-metadata-eventDetail="cloud.google.com/products/"track-name="see all products">
+            track-metadata-position="footer"track-metadata-eventDetail="cloud.google.com/products/"track-metadata-child_headline="products and pricing"track-type="footer link"track-name="see all products"track-metadata-module="footer">
             
           
             See all products
@@ -12701,7 +12870,7 @@ Grants read-only access to existing Gemini Cloud Assist investigations, includin
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 2)"
-            track-name="google cloud pricing"track-metadata-eventDetail="cloud.google.com/pricing/"track-metadata-child_headline="products and pricing"track-type="footer link"track-metadata-module="footer"track-metadata-position="footer">
+            track-type="footer link"track-name="google cloud pricing"track-metadata-position="footer"track-metadata-module="footer"track-metadata-eventDetail="cloud.google.com/pricing/"track-metadata-child_headline="products and pricing">
             
           
             Google Cloud pricing
@@ -12718,7 +12887,7 @@ Grants read-only access to existing Gemini Cloud Assist investigations, includin
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 3)"
-            track-metadata-module="footer"track-type="footer link"track-metadata-eventDetail="cloud.google.com/marketplace/"track-name="google cloud marketplace"track-metadata-child_headline="resources"track-metadata-position="footer">
+            track-metadata-module="footer"track-metadata-position="footer"track-type="footer link"track-name="google cloud marketplace"track-metadata-child_headline="resources"track-metadata-eventDetail="cloud.google.com/marketplace/">
             
           
             Google Cloud Marketplace
@@ -12735,7 +12904,7 @@ Grants read-only access to existing Gemini Cloud Assist investigations, includin
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 4)"
-            track-metadata-eventDetail="cloud.google.com/contact/"track-type="footer link"track-metadata-module="footer"track-name="contact sales"track-metadata-position="footer"track-metadata-child_headline="engage">
+            track-metadata-module="footer"track-metadata-position="footer"track-metadata-eventDetail="cloud.google.com/contact/"track-name="contact sales"track-type="footer link"track-metadata-child_headline="engage">
             
               
               
@@ -12762,7 +12931,7 @@ Grants read-only access to existing Gemini Cloud Assist investigations, includin
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 1)"
-            rel="noopener"track-name="google cloud community"track-metadata-module="footer"target="_blank"track-metadata-position="footer"track-type="footer link"track-metadata-child_headline="engage"track-metadata-eventDetail="www.googlecloudcommunity.com">
+            track-metadata-eventDetail="www.googlecloudcommunity.com"rel="noopener"target="_blank"track-metadata-module="footer"track-metadata-child_headline="engage"track-metadata-position="footer"track-name="google cloud community"track-type="footer link">
             
           
             Community forums
@@ -12779,7 +12948,7 @@ Grants read-only access to existing Gemini Cloud Assist investigations, includin
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 2)"
-            track-metadata-child_headline="resources"track-metadata-eventDetail="cloud.google.com/support-hub/"track-type="footer link"track-name="support"track-metadata-position="footer"track-metadata-module="footer">
+            track-metadata-module="footer"track-metadata-eventDetail="cloud.google.com/support-hub/"track-metadata-child_headline="resources"track-name="support"track-type="footer link"track-metadata-position="footer">
             
           
             Support
@@ -12796,7 +12965,7 @@ Grants read-only access to existing Gemini Cloud Assist investigations, includin
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 3)"
-            track-type="footer link"track-metadata-module="footer"track-metadata-eventDetail="cloud.google.com/release-notes/"track-metadata-child_headline="resources"track-name="release notes"track-metadata-position="footer">
+            track-metadata-eventDetail="cloud.google.com/release-notes/"track-metadata-child_headline="resources"track-metadata-position="footer"track-type="footer link"track-name="release notes"track-metadata-module="footer">
             
           
             Release Notes
@@ -12813,7 +12982,7 @@ Grants read-only access to existing Gemini Cloud Assist investigations, includin
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 4)"
-            target="_blank"track-metadata-module="footer"track-metadata-child_headline="resources"track-type="footer link"track-metadata-eventDetail="status.cloud.google.com"track-name="system status"track-metadata-position="footer">
+            track-metadata-position="footer"track-metadata-eventDetail="status.cloud.google.com"track-name="system status"track-type="footer link"track-metadata-child_headline="resources"track-metadata-module="footer"target="_blank">
             
               
               
@@ -12840,7 +13009,7 @@ Grants read-only access to existing Gemini Cloud Assist investigations, includin
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 1)"
-            track-name="github"track-metadata-module="footer"track-metadata-eventDetail="github.com/googlecloudPlatform/"track-type="footer link"track-metadata-position="footer"track-metadata-child_headline="resources">
+            track-metadata-module="footer"track-type="footer link"track-name="github"track-metadata-eventDetail="github.com/googlecloudPlatform/"track-metadata-position="footer"track-metadata-child_headline="resources">
             
           
             GitHub
@@ -12857,7 +13026,7 @@ Grants read-only access to existing Gemini Cloud Assist investigations, includin
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 2)"
-            track-type="footer link"track-metadata-position="footer"track-name="google cloud quickstarts"track-metadata-child_headline="resources"track-metadata-eventDetail="cloud.google.com/docs/get-started/"track-metadata-module="footer">
+            track-metadata-position="footer"track-name="google cloud quickstarts"track-type="footer link"track-metadata-child_headline="resources"track-metadata-module="footer"track-metadata-eventDetail="cloud.google.com/docs/get-started/">
             
           
             Getting Started with Google Cloud
@@ -12874,7 +13043,7 @@ Grants read-only access to existing Gemini Cloud Assist investigations, includin
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 3)"
-            track-metadata-position="footer"track-type="footer link"track-metadata-eventDetail="cloud.google.com/docs/samples"track-metadata-child_headline="resources"track-metadata-module="footer"track-name="code samples">
+            track-metadata-eventDetail="cloud.google.com/docs/samples"track-name="code samples"track-type="footer link"track-metadata-child_headline="resources"track-metadata-position="footer"track-metadata-module="footer">
             
           
             Code samples
@@ -12891,7 +13060,7 @@ Grants read-only access to existing Gemini Cloud Assist investigations, includin
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 4)"
-            track-name="cloud architecture center"track-metadata-position="footer"track-metadata-child_headline="resources"track-metadata-module="footer"track-type="footer link"track-metadata-eventDetail="cloud.google.com/architecture/">
+            track-metadata-module="footer"track-name="cloud architecture center"track-type="footer link"track-metadata-eventDetail="cloud.google.com/architecture/"track-metadata-child_headline="resources"track-metadata-position="footer">
             
           
             Cloud Architecture Center
@@ -12908,7 +13077,7 @@ Grants read-only access to existing Gemini Cloud Assist investigations, includin
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 5)"
-            track-name="training"track-metadata-module="footer"track-metadata-position="footer"track-type="footer link"track-metadata-eventDetail="cloud.google.com/learn/training/"track-metadata-child_headline="resources">
+            track-metadata-eventDetail="cloud.google.com/learn/training/"track-metadata-module="footer"track-name="training"track-type="footer link"track-metadata-child_headline="resources"track-metadata-position="footer">
             
           
             Training and Certification
@@ -12925,7 +13094,7 @@ Grants read-only access to existing Gemini Cloud Assist investigations, includin
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 6)"
-            track-type="footer link"track-metadata-child_headline="resources"track-metadata-position="footer"track-metadata-module="footer"track-name="builders hub"track-metadata-eventDetail="me.developers.google.com/">
+            track-metadata-child_headline="resources"track-metadata-module="footer"track-name="builders hub"track-type="footer link"track-metadata-position="footer"track-metadata-eventDetail="me.developers.google.com/">
             
               
               
@@ -12952,7 +13121,7 @@ Grants read-only access to existing Gemini Cloud Assist investigations, includin
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 1)"
-            track-name="blog"track-metadata-position="footer"track-metadata-eventDetail="cloud.google.com/blog/"track-metadata-child_headline="engage"track-metadata-module="footer"track-type="footer link">
+            track-type="footer link"track-name="blog"track-metadata-position="footer"track-metadata-module="footer"track-metadata-child_headline="engage"track-metadata-eventDetail="cloud.google.com/blog/">
             
           
             Blog
@@ -12969,7 +13138,7 @@ Grants read-only access to existing Gemini Cloud Assist investigations, includin
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 2)"
-            track-metadata-position="footer"track-name="events"track-metadata-module="footer"track-metadata-eventDetail="cloud.google.com/events/"track-metadata-child_headline="engage"track-type="footer link">
+            track-metadata-module="footer"track-name="events"track-type="footer link"track-metadata-position="footer"track-metadata-child_headline="engage"track-metadata-eventDetail="cloud.google.com/events/">
             
           
             Events
@@ -12986,7 +13155,7 @@ Grants read-only access to existing Gemini Cloud Assist investigations, includin
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 3)"
-            rel="noopener"track-metadata-module="footer"track-name="follow on x"track-type="footer link"target="_blank"track-metadata-eventDetail="x.com/googlecloud"track-metadata-position="footer"track-metadata-child_headline="engage">
+            rel="noopener"track-metadata-child_headline="engage"track-type="footer link"track-name="follow on x"target="_blank"track-metadata-eventDetail="x.com/googlecloud"track-metadata-position="footer"track-metadata-module="footer">
             
           
             X (Twitter)
@@ -13003,7 +13172,7 @@ Grants read-only access to existing Gemini Cloud Assist investigations, includin
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 4)"
-            track-name="google cloud on youtube"track-metadata-eventDetail="www.youtube.com/googlecloud"rel="noopener"track-metadata-module="footer"track-metadata-child_headline="engage"target="_blank"track-type="footer link"track-metadata-position="footer">
+            rel="noopener"track-type="footer link"track-name="google cloud on youtube"track-metadata-eventDetail="www.youtube.com/googlecloud"track-metadata-module="footer"track-metadata-child_headline="engage"target="_blank"track-metadata-position="footer">
             
           
             Google Cloud on YouTube
@@ -13020,7 +13189,7 @@ Grants read-only access to existing Gemini Cloud Assist investigations, includin
              data-category="Site-Wide Custom Events"
             
              data-label="Footer Link (index 5)"
-            track-metadata-eventDetail="www.youtube.com/googlecloudplatform"track-name="google cloud tech on youtube"target="_blank"track-metadata-child_headline="engage"track-metadata-position="footer"track-type="footer link"track-metadata-module="footer"rel="noopener">
+            rel="noopener"target="_blank"track-type="footer link"track-name="google cloud tech on youtube"track-metadata-position="footer"track-metadata-eventDetail="www.youtube.com/googlecloudplatform"track-metadata-module="footer"track-metadata-child_headline="engage">
             
               
               
@@ -13142,13 +13311,13 @@ Grants read-only access to existing Gemini Cloud Assist investigations, includin
          
            track-metadata-eventDetail="//about.google/"
          
-           track-name="about google"
+           track-type="footer link"
          
-           track-metadata-position="footer"
+           track-name="about google"
          
            track-metadata-module="utility footer"
          
-           track-type="footer link"
+           track-metadata-position="footer"
          >
           About Google
         </a>
@@ -13164,17 +13333,17 @@ Grants read-only access to existing Gemini Cloud Assist investigations, includin
            data-category="Site-Wide Custom Events"
            data-label="Footer Privacy link"
          
-           target="_blank"
-         
-           track-metadata-module="utility footer"
-         
            track-metadata-eventDetail="//policies.google.com/privacy"
          
            track-name="privacy"
          
+           track-type="footer link"
+         
+           track-metadata-module="utility footer"
+         
            track-metadata-position="footer"
          
-           track-type="footer link"
+           target="_blank"
          >
           Privacy
         </a>
@@ -13190,17 +13359,17 @@ Grants read-only access to existing Gemini Cloud Assist investigations, includin
            data-category="Site-Wide Custom Events"
            data-label="Footer Site terms link"
          
-           track-metadata-eventDetail="//www.google.com/intl/en/policies/terms/regional.html"
-         
-           track-name="site terms"
+           track-metadata-position="footer"
          
            track-metadata-module="utility footer"
          
            target="_blank"
          
+           track-metadata-eventDetail="//www.google.com/intl/en/policies/terms/regional.html"
+         
            track-type="footer link"
          
-           track-metadata-position="footer"
+           track-name="site terms"
          >
           Site terms
         </a>
@@ -13216,15 +13385,15 @@ Grants read-only access to existing Gemini Cloud Assist investigations, includin
            data-category="Site-Wide Custom Events"
            data-label="Footer Google Cloud terms link"
          
-           track-metadata-module="utility footer"
+           track-name="google cloud terms"
          
            track-type="footer link"
          
-           track-metadata-position="footer"
-         
            track-metadata-eventDetail="//cloud.google.com/product-terms"
          
-           track-name="google cloud terms"
+           track-metadata-module="utility footer"
+         
+           track-metadata-position="footer"
          >
           Google Cloud terms
         </a>
@@ -13240,17 +13409,17 @@ Grants read-only access to existing Gemini Cloud Assist investigations, includin
            data-category="Site-Wide Custom Events"
            data-label="Footer Manage cookies link"
          
-           track-metadata-position="footer"
-         
            aria-hidden="true"
          
-           track-metadata-module="utility footer"
+           track-metadata-position="footer"
+         
+           track-metadata-eventDetail="#"
          
            track-type="footer link"
          
            track-name="Manage cookies"
          
-           track-metadata-eventDetail="#"
+           track-metadata-module="utility footer"
          >
           Manage cookies
         </a>
@@ -13266,15 +13435,15 @@ Grants read-only access to existing Gemini Cloud Assist investigations, includin
            data-category="Site-Wide Custom Events"
            data-label="Footer Our third decade of climate action: join us link"
          
-           track-metadata-position="footer"
-         
            track-name="Our third decade of climate action: join us"
-         
-           track-metadata-module="utility footer"
          
            track-type="footer link"
          
+           track-metadata-position="footer"
+         
            track-metadata-eventDetail="/sustainability/"
+         
+           track-metadata-module="utility footer"
          >
           Our third decade of climate action: join us
         </a>
@@ -13292,15 +13461,15 @@ Grants read-only access to existing Gemini Cloud Assist investigations, includin
            data-category="Site-Wide Custom Events"
            data-label="Footer Subscribe link"
          
+           track-metadata-module="utility footer"
+         
+           track-name="subscribe"
+         
            track-type="footer link"
          
            track-metadata-eventDetail="/newsletter/"
          
-           track-name="subscribe"
-         
            track-metadata-position="footer"
-         
-           track-metadata-module="utility footer"
          >
           Subscribe
         </a>
@@ -13393,12 +13562,12 @@ Grants read-only access to existing Gemini Cloud Assist investigations, includin
   
 
     
-<script nonce="J/EQjq2eLeH5FskFIRcgPl5XAs9XwN">
+<script nonce="sbr6QaPiHj3SllA5JTMVkCr0go9YxM">
   
   (function(d,e,v,s,i,t,E){d['GoogleDevelopersObject']=i;
     t=e.createElement(v);t.async=1;t.src=s;E=e.getElementsByTagName(v)[0];
     E.parentNode.insertBefore(t,E);})(window, document, 'script',
-    'https://www.gstatic.com/devrel-devsite/prod/v5a4ce6f164184121c7f597402277bca911eae3d163b0fac5e6459801005262cd/clouddocs/js/app_loader.js', '[39,"en",null,"/js/devsite_app_module.js","https://www.gstatic.com/devrel-devsite/prod/v5a4ce6f164184121c7f597402277bca911eae3d163b0fac5e6459801005262cd","https://www.gstatic.com/devrel-devsite/prod/v5a4ce6f164184121c7f597402277bca911eae3d163b0fac5e6459801005262cd/clouddocs","https://clouddocs-dot-devsite-v2-prod.appspot.com",null,null,["/_pwa/clouddocs/manifest.json","https://www.gstatic.com/devrel-devsite/prod/v5a4ce6f164184121c7f597402277bca911eae3d163b0fac5e6459801005262cd/images/video-placeholder.svg","https://www.gstatic.com/devrel-devsite/prod/v5a4ce6f164184121c7f597402277bca911eae3d163b0fac5e6459801005262cd/clouddocs/images/favicons/onecloud/favicon.ico","https://www.gstatic.com/devrel-devsite/prod/v5a4ce6f164184121c7f597402277bca911eae3d163b0fac5e6459801005262cd/clouddocs/images/lockup_full_color.svg","https://fonts.googleapis.com/css?family=Google+Sans+Flex:400,500|Roboto:400,400italic,500,500italic,700,700italic|Roboto+Mono:400,500,700&display=swap"],1,null,[1,6,8,12,14,17,21,25,50,52,63,70,75,76,80,87,91,92,93,97,98,100,101,102,103,104,105,107,108,109,110,112,113,116,117,118,120,122,124,125,126,127,129,130,131,132,133,134,135,136,138,140,141,147,148,149,151,152,156,157,158,159,161,163,164,168,169,170,179,180,182,183,186,191,193,196],"GOOGLE_API_KEY_REDACTED","GOOGLE_API_KEY_REDACTED","docs.cloud.google.com","GOOGLE_API_KEY_REDACTED","GOOGLE_API_KEY_REDACTED",null,null,null,["Cloud__enable_cloud_shell_fte_user_flow","DevPro__enable_g1_ineligible_redirect","DevPro__enable_google_one_card","Search__enable_ai_search_summaries_for_all","DevPro__enable_devpro_offers","Cloud__cache_serialized_dynamic_content","CloudShell__cloud_shell_button","DevPro__enable_cloud_innovators_plus","Analytics__enable_clearcut_logging","DevPro__enable_firebase_workspaces_card","Profiles__enable_recognition_badges","Search__enable_page_map","Cloud__enable_free_trial_server_call","CloudShell__cloud_code_overflow_menu","DevPro__enable_google_payments","MiscFeatureFlags__enable_md_servepath_rendering","Profiles__enable_join_program_group_endpoint","MiscFeatureFlags__enable_appearance_cookies","Concierge__enable_devsite_llm_tools","MiscFeatureFlags__developers_footer_image","MiscFeatureFlags__enable_markdown_noindex_and_link_tags","MiscFeatureFlags__enable_variable_operator_index_yaml","DevPro__enable_credits_banner","DevPro__enable_developer_subscriptions","MiscFeatureFlags__fix_lower_breadcrumbs","MiscFeatureFlags__enable_view_transitions","MiscFeatureFlags__enable_dark_theme","Concierge__enable_concierge_restricted","DevPro__enable_embed_profile_creation","DevPro__enable_enterprise","ProgramGroups__enable_auto_enroll","MiscFeatureFlags__enable_framebox_badge_methods","Profiles__enable_user_type","Profiles__enable_targeted_hero","Profiles__require_profile_eligibility_for_signin","Cloud__enable_cloud_dlp_service","MiscFeatureFlags__enable_project_variables","Profiles__enable_page_saving","Cloud__fast_free_trial","Search__enable_ai_eligibility_checks","Profiles__enable_stripe_subscription_management","Experiments__reqs_query_experiments","Profiles__enable_complete_playlist_endpoint","Profiles__enable_profile_collections","DevPro__enable_vertex_credit_card","Profiles__enable_completequiz_endpoint","TpcFeatures__proxy_prod_host","MiscFeatureFlags__developers_footer_dark_image","Profiles__enable_developer_profile_benefits_ui_redesign","AIStudioInteractionsToggle__interactions_are_default","Profiles__enable_developer_profile_pages_as_content","DevPro__enable_free_benefits","MiscFeatureFlags__gdp_dashboard_reskin_enabled","OnSwitch__enable","Analytics__enable_devpro_interaction_logging","SignIn__enable_l1_signup_flow","Profiles__enable_purchase_prompts","Concierge__enable_actions_menu","BookNav__enable_tenant_cache_key","Profiles__enable_public_developer_profiles","Cloud__enable_legacy_calculator_redirect","MiscFeatureFlags__remove_cross_domain_tracking_params","Concierge__enable_pushui","DevPro__enable_devsite_captcha","DeveloperKnowledge__enable_dk_agent","DevPro__enable_google_payments_buyflow","Home__enable_chatbot","DevPro__enable_nvidia_credits_card","Cloud__enable_cloudx_experiment_ids","Cloud__enable_cloud_shell","Profiles__enable_callout_notifications","Profiles__enable_completecodelab_endpoint","MiscFeatureFlags__enable_markdown_accept_header","DevPro__remove_eu_tax_intake_form","Profiles__enable_awarding_url","TpcFeatures__enable_unmirrored_page_left_nav","EngEduTelemetry__enable_engedu_telemetry","Profiles__enable_developer_profiles_callout","Search__enable_dynamic_content_confidential_banner","MiscFeatureFlags__enable_firebase_utm","MiscFeatureFlags__enable_variable_operator","Profiles__enable_playlist_community_acl","MiscFeatureFlags__enable_explicit_template_dependencies","Profiles__enable_auto_apply_credits","DevPro__enable_g1_integration","Profiles__enable_dashboard_curated_recommendations","Search__enable_suggestions_from_borg","MiscFeatureFlags__enable_explain_this_code","Concierge__enable_remove_info_panel_tags","DevPro__enable_code_assist"],null,null,"GOOGLE_API_KEY_REDACTED","https://developerscontentserving-pa.clients6.google.com","GOOGLE_API_KEY_REDACTED","https://developerscontentsearch-pa.clients6.google.com",1,4,1,"https://developerprofiles-pa.clients6.google.com",[39,"clouddocs","Google Cloud Documentation","docs.cloud.google.com",null,"clouddocs-dot-devsite-v2-prod.appspot.com",null,null,[1,1,null,null,null,null,null,null,null,null,null,[1],null,null,null,null,null,1,[1],[null,null,null,[1,20],"/terms/recommendations"],[1],null,[1],[1,null,1],null,[1]],null,[54,null,null,null,null,null,"/images/lockup_full_color.svg","/images/favicons/onecloud/apple-icon.png",null,null,null,1,1,1,1,null,[],null,null,[[],[],[],[],[],[],[],[]],null,1,null,null,null,"/images/lockup_dark_theme.svg",[]],[],null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,[54,null,null,null,null,null,"/images/lockup_full_color.svg","/images/favicons/onecloud/apple-icon.png",null,null,null,1,1,1,1,null,[],null,null,[[],[],[],[],[],[],[],[]],null,1,null,null,null,"/images/lockup_dark_theme.svg",[]],null,null,null,null,null,[6,1,14,15,22,23,29,37],null,[[null,null,null,null,null,null,[1,[["docType","Choose a content type",[["ApiReference",null,null,null,null,null,null,null,null,"API reference"],["Sample",null,null,null,null,null,null,null,null,"Code sample"],["ReferenceArchitecture",null,null,null,null,null,null,null,null,"Reference architecture"],["Tutorial",null,null,null,null,null,null,null,null,"Tutorial"]]],["category","Choose a topic",[["AiAndMachineLearning",null,null,null,null,null,null,null,null,"Artificial intelligence and machine learning (AI/ML)"],["ApplicationDevelopment",null,null,null,null,null,null,null,null,"Application development"],["BigDataAndAnalytics",null,null,null,null,null,null,null,null,"Big data and analytics"],["Compute",null,null,null,null,null,null,null,null,"Compute"],["Containers",null,null,null,null,null,null,null,null,"Containers"],["Databases",null,null,null,null,null,null,null,null,"Databases"],["HybridCloud",null,null,null,null,null,null,null,null,"Hybrid and multicloud"],["LoggingAndMonitoring",null,null,null,null,null,null,null,null,"Logging and monitoring"],["Migrations",null,null,null,null,null,null,null,null,"Migrations"],["Networking",null,null,null,null,null,null,null,null,"Networking"],["SecurityAndCompliance",null,null,null,null,null,null,null,null,"Security and compliance"],["Serverless",null,null,null,null,null,null,null,null,"Serverless"],["Storage",null,null,null,null,null,null,null,null,"Storage"]]]]]],[1],null,1],[[null,null,null,null,null,["GTM-5CVQBG"],null,null,null,null,null,[["GTM-5CVQBG",2]],1],null,null,null,null,null,1],"mwETRvWii0eU5NUYprb0Y9z5GVbc",4,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,["cloud.google.com",["docs.cloud.google.com","cloud.google.com","console.cloud.google.com/freetrial"]]],null,"STRIPE_PUBLISHABLE_KEY_REDACTED",1,1,"https://developerscontentinsights-pa.clients6.google.com","GOOGLE_API_KEY_REDACTED","GOOGLE_API_KEY_REDACTED","https://developers.clients6.google.com",null,null,"GOOGLE_API_KEY_REDACTED\n",null,null,"https://developers.googleapis.com"]')
+    'https://www.gstatic.com/devrel-devsite/prod/v5a4ce6f164184121c7f597402277bca911eae3d163b0fac5e6459801005262cd/clouddocs/js/app_loader.js', '[39,"en",null,"/js/devsite_app_module.js","https://www.gstatic.com/devrel-devsite/prod/v5a4ce6f164184121c7f597402277bca911eae3d163b0fac5e6459801005262cd","https://www.gstatic.com/devrel-devsite/prod/v5a4ce6f164184121c7f597402277bca911eae3d163b0fac5e6459801005262cd/clouddocs","https://clouddocs-dot-devsite-v2-prod.appspot.com",null,null,["/_pwa/clouddocs/manifest.json","https://www.gstatic.com/devrel-devsite/prod/v5a4ce6f164184121c7f597402277bca911eae3d163b0fac5e6459801005262cd/images/video-placeholder.svg","https://www.gstatic.com/devrel-devsite/prod/v5a4ce6f164184121c7f597402277bca911eae3d163b0fac5e6459801005262cd/clouddocs/images/favicons/onecloud/favicon.ico","https://www.gstatic.com/devrel-devsite/prod/v5a4ce6f164184121c7f597402277bca911eae3d163b0fac5e6459801005262cd/clouddocs/images/lockup_full_color.svg","https://fonts.googleapis.com/css?family=Google+Sans+Flex:400,500|Roboto:400,400italic,500,500italic,700,700italic|Roboto+Mono:400,500,700&display=swap"],1,null,[1,6,8,12,14,17,21,25,50,52,63,70,75,76,80,87,91,92,93,97,98,100,101,102,103,104,105,107,108,109,110,112,113,116,117,118,120,122,124,125,126,127,129,130,131,132,133,134,135,136,138,140,141,147,148,149,151,152,156,157,158,159,161,163,164,168,169,170,179,180,182,183,186,191,193,196],"GOOGLE_API_KEY_REDACTED","GOOGLE_API_KEY_REDACTED","docs.cloud.google.com","GOOGLE_API_KEY_REDACTED","GOOGLE_API_KEY_REDACTED",null,null,null,["DevPro__enable_google_one_card","EngEduTelemetry__enable_engedu_telemetry","Profiles__enable_purchase_prompts","OnSwitch__enable","Profiles__enable_dashboard_curated_recommendations","Home__enable_chatbot","Profiles__enable_page_saving","DevPro__enable_code_assist","MiscFeatureFlags__developers_footer_dark_image","Concierge__enable_actions_menu","Search__enable_page_map","Search__enable_suggestions_from_borg","MiscFeatureFlags__enable_dark_theme","Cloud__enable_cloudx_experiment_ids","MiscFeatureFlags__enable_variable_operator","DevPro__remove_eu_tax_intake_form","DevPro__enable_devsite_captcha","Profiles__enable_completequiz_endpoint","Search__enable_dynamic_content_confidential_banner","Profiles__enable_callout_notifications","Profiles__enable_completecodelab_endpoint","Cloud__enable_cloud_dlp_service","DevPro__enable_g1_ineligible_redirect","DeveloperKnowledge__enable_dk_agent","MiscFeatureFlags__gdp_dashboard_reskin_enabled","Profiles__enable_join_program_group_endpoint","Cloud__cache_serialized_dynamic_content","MiscFeatureFlags__enable_appearance_cookies","MiscFeatureFlags__enable_project_variables","DevPro__enable_cloud_innovators_plus","TpcFeatures__proxy_prod_host","Search__enable_ai_eligibility_checks","MiscFeatureFlags__enable_firebase_utm","CloudShell__cloud_shell_button","Cloud__enable_cloud_shell_fte_user_flow","MiscFeatureFlags__enable_markdown_accept_header","Profiles__enable_targeted_hero","DevPro__enable_vertex_credit_card","SignIn__enable_l1_signup_flow","Profiles__enable_public_developer_profiles","MiscFeatureFlags__enable_md_servepath_rendering","Profiles__enable_user_type","Profiles__require_profile_eligibility_for_signin","DevPro__enable_embed_profile_creation","AIStudioInteractionsToggle__interactions_are_default","Concierge__enable_pushui","ProgramGroups__enable_auto_enroll","Profiles__enable_developer_profile_benefits_ui_redesign","Profiles__enable_developer_profile_pages_as_content","MiscFeatureFlags__enable_explain_this_code","Cloud__enable_legacy_calculator_redirect","Profiles__enable_awarding_url","BookNav__enable_tenant_cache_key","DevPro__enable_firebase_workspaces_card","Analytics__enable_clearcut_logging","Analytics__enable_devpro_interaction_logging","Profiles__enable_stripe_subscription_management","CloudShell__cloud_code_overflow_menu","DevPro__enable_devpro_offers","Profiles__enable_recognition_badges","Profiles__enable_complete_playlist_endpoint","MiscFeatureFlags__enable_framebox_badge_methods","DevPro__enable_free_benefits","MiscFeatureFlags__enable_explicit_template_dependencies","MiscFeatureFlags__enable_view_transitions","MiscFeatureFlags__developers_footer_image","Cloud__fast_free_trial","DevPro__enable_nvidia_credits_card","Experiments__reqs_query_experiments","DevPro__enable_credits_banner","DevPro__enable_developer_subscriptions","MiscFeatureFlags__remove_cross_domain_tracking_params","Concierge__enable_remove_info_panel_tags","DevPro__enable_g1_integration","Profiles__enable_auto_apply_credits","Search__enable_ai_search_summaries_for_all","DevPro__enable_google_payments_buyflow","DevPro__enable_google_payments","Concierge__enable_concierge_restricted","MiscFeatureFlags__enable_variable_operator_index_yaml","MiscFeatureFlags__enable_markdown_noindex_and_link_tags","Profiles__enable_profile_collections","Concierge__enable_devsite_llm_tools","Profiles__enable_playlist_community_acl","MiscFeatureFlags__fix_lower_breadcrumbs","Cloud__enable_cloud_shell","TpcFeatures__enable_unmirrored_page_left_nav","Cloud__enable_free_trial_server_call","Profiles__enable_developer_profiles_callout","DevPro__enable_enterprise"],null,null,"GOOGLE_API_KEY_REDACTED","https://developerscontentserving-pa.clients6.google.com","GOOGLE_API_KEY_REDACTED","https://developerscontentsearch-pa.clients6.google.com",1,4,1,"https://developerprofiles-pa.clients6.google.com",[39,"clouddocs","Google Cloud Documentation","docs.cloud.google.com",null,"clouddocs-dot-devsite-v2-prod.appspot.com",null,null,[1,1,null,null,null,null,null,null,null,null,null,[1],null,null,null,null,null,1,[1],[null,null,null,[1,20],"/terms/recommendations"],[1],null,[1],[1,null,1],null,[1]],null,[54,null,null,null,null,null,"/images/lockup_full_color.svg","/images/favicons/onecloud/apple-icon.png",null,null,null,1,1,1,1,null,[],null,null,[[],[],[],[],[],[],[],[]],null,1,null,null,null,"/images/lockup_dark_theme.svg",[]],[],null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,[54,null,null,null,null,null,"/images/lockup_full_color.svg","/images/favicons/onecloud/apple-icon.png",null,null,null,1,1,1,1,null,[],null,null,[[],[],[],[],[],[],[],[]],null,1,null,null,null,"/images/lockup_dark_theme.svg",[]],null,null,null,null,null,[6,1,14,15,22,23,29,37],null,[[null,null,null,null,null,null,[1,[["docType","Choose a content type",[["ApiReference",null,null,null,null,null,null,null,null,"API reference"],["Sample",null,null,null,null,null,null,null,null,"Code sample"],["ReferenceArchitecture",null,null,null,null,null,null,null,null,"Reference architecture"],["Tutorial",null,null,null,null,null,null,null,null,"Tutorial"]]],["category","Choose a topic",[["AiAndMachineLearning",null,null,null,null,null,null,null,null,"Artificial intelligence and machine learning (AI/ML)"],["ApplicationDevelopment",null,null,null,null,null,null,null,null,"Application development"],["BigDataAndAnalytics",null,null,null,null,null,null,null,null,"Big data and analytics"],["Compute",null,null,null,null,null,null,null,null,"Compute"],["Containers",null,null,null,null,null,null,null,null,"Containers"],["Databases",null,null,null,null,null,null,null,null,"Databases"],["HybridCloud",null,null,null,null,null,null,null,null,"Hybrid and multicloud"],["LoggingAndMonitoring",null,null,null,null,null,null,null,null,"Logging and monitoring"],["Migrations",null,null,null,null,null,null,null,null,"Migrations"],["Networking",null,null,null,null,null,null,null,null,"Networking"],["SecurityAndCompliance",null,null,null,null,null,null,null,null,"Security and compliance"],["Serverless",null,null,null,null,null,null,null,null,"Serverless"],["Storage",null,null,null,null,null,null,null,null,"Storage"]]]]]],[1],null,1],[[null,null,null,null,null,["GTM-5CVQBG"],null,null,null,null,null,[["GTM-5CVQBG",2]],1],null,null,null,null,null,1],"mwETRvWii0eU5NUYprb0Y9z5GVbc",4,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,["cloud.google.com",["docs.cloud.google.com","cloud.google.com","console.cloud.google.com/freetrial"]]],null,"STRIPE_PUBLISHABLE_KEY_REDACTED",1,1,"https://developerscontentinsights-pa.clients6.google.com","GOOGLE_API_KEY_REDACTED","GOOGLE_API_KEY_REDACTED","https://developers.clients6.google.com",null,null,"GOOGLE_API_KEY_REDACTED\n",null,null,"https://developers.googleapis.com"]')
   
 </script>
 

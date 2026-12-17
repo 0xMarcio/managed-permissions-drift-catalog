@@ -56,14 +56,14 @@
                 <p><b>Creation time</b>: August 26, 2026, 21:07 UTC
                 </p>
             </li><li class="listitem">
-                <p><b>Edited time:</b>  October 26, 2026, 22:17 UTC</p>
+                <p><b>Edited time:</b>  December 15, 2026, 21:17 UTC</p>
             </li><li class="listitem">
                 <p><b>ARN</b>:
                     <code class="code">arn:aws:iam::aws:policy/service-role/AIDevOpsChannelAccessPolicy</code></p>
             </li></ul></div>
      
         <h2 id="AIDevOpsChannelAccessPolicy-version">Policy version</h2>
-        <p><b>Policy version:</b> v2 (default)</p>
+        <p><b>Policy version:</b> v3 (default)</p>
         <p>The policy's default version is the version that defines the permissions for the policy. When a user or role with the policy makes a
             request to access an AWS resource, AWS checks the default version of the policy to determine whether to allow the request. </p>
      
@@ -115,7 +115,8 @@
         "aidevops:ListExecutions",
         "aidevops:ListJournalRecords",
         "aidevops:GetAssociation",
-        "aidevops:ListAssociations"
+        "aidevops:ListAssociations",
+        "aidevops:GetAgentSpace"
       ],
       "Resource" : [
         "arn:aws:aidevops:*:*:agentspace/$<span>{</span>aws:PrincipalTag/AgentSpaceId}",
@@ -124,6 +125,24 @@
       "Condition" : <span>{</span>
         "StringEquals" : <span>{</span>
           "aws:ResourceAccount" : "$<span>{</span>aws:PrincipalAccount}"
+        }
+      }
+    },
+    <span>{</span>
+      "Sid" : "AllowSupportCaseActions",
+      "Effect" : "Allow",
+      "Action" : [
+        "support:CreateCase",
+        "support:DescribeCases",
+        "support:DescribeSupportedLanguages"
+      ],
+      "Resource" : "*",
+      "Condition" : <span>{</span>
+        "StringEquals" : <span>{</span>
+          "aws:ResourceAccount" : "$<span>{</span>aws:PrincipalAccount}"
+        },
+        "Null" : <span>{</span>
+          "aws:PrincipalTag/AgentSpaceId" : "false"
         }
       }
     }

@@ -56,14 +56,14 @@
                 <p><b>Creation time</b>: September 01, 2023, 17:14 UTC
                 </p>
             </li><li class="listitem">
-                <p><b>Edited time:</b>  November 23, 2026, 20:37 UTC</p>
+                <p><b>Edited time:</b>  December 15, 2026, 18:07 UTC</p>
             </li><li class="listitem">
                 <p><b>ARN</b>:
                     <code class="code">arn:aws:iam::aws:policy/AmazonLaunchWizardFullAccessV2</code></p>
             </li></ul></div>
      
         <h2 id="AmazonLaunchWizardFullAccessV2-version">Policy version</h2>
-        <p><b>Policy version:</b> v4 (default)</p>
+        <p><b>Policy version:</b> v5 (default)</p>
         <p>The policy's default version is the version that defines the permissions for the policy. When a user or role with the policy makes a
             request to access an AWS resource, AWS checks the default version of the policy to determine whether to allow the request. </p>
      
@@ -602,11 +602,25 @@
       "Sid" : "SsmActions7",
       "Effect" : "Allow",
       "Action" : [
-        "ssm:CreateAssociation",
-        "ssm:DeleteAssociation"
+        "ssm:CreateAssociation"
       ],
       "Resource" : [
         "arn:aws:ssm:*:*:document/AWS-ConfigureAWSPackage",
+        "arn:aws:ssm:*:*:association/*"
+      ],
+      "Condition" : <span>{</span>
+        "ForAnyValue:StringEquals" : <span>{</span>
+          "aws:CalledVia" : "launchwizard.amazonaws.com"
+        }
+      }
+    },
+    <span>{</span>
+      "Sid" : "SsmActions7b",
+      "Effect" : "Allow",
+      "Action" : [
+        "ssm:DeleteAssociation"
+      ],
+      "Resource" : [
         "arn:aws:ssm:*:*:association/*"
       ],
       "Condition" : <span>{</span>
