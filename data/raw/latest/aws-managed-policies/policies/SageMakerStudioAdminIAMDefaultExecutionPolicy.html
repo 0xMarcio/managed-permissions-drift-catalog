@@ -56,14 +56,14 @@
                 <p><b>Creation time</b>: August 18, 2025, 17:19 UTC
                 </p>
             </li><li class="listitem">
-                <p><b>Edited time:</b>  November 17, 2026, 21:17 UTC</p>
+                <p><b>Edited time:</b>  December 16, 2026, 22:15 UTC</p>
             </li><li class="listitem">
                 <p><b>ARN</b>:
                     <code class="code">arn:aws:iam::aws:policy/SageMakerStudioAdminIAMDefaultExecutionPolicy</code></p>
             </li></ul></div>
      
         <h2 id="SageMakerStudioAdminIAMDefaultExecutionPolicy-version">Policy version</h2>
-        <p><b>Policy version:</b> v30 (default)</p>
+        <p><b>Policy version:</b> v31 (default)</p>
         <p>The policy's default version is the version that defines the permissions for the policy. When a user or role with the policy makes a
             request to access an AWS resource, AWS checks the default version of the policy to determine whether to allow the request. </p>
      
@@ -628,7 +628,8 @@
         "redshift:GetClusterCredentialsWithIAM",
         "redshift:AuthorizeDataShare",
         "redshift:AssociateDataShareConsumer",
-        "redshift-serverless:GetCredentials"
+        "redshift-serverless:GetCredentials",
+        "redshift-serverless:GetExpressConfiguration"
       ],
       "Resource" : "*"
     },
@@ -665,6 +666,7 @@
       "Action" : [
         "airflow-serverless:List*",
         "airflow-serverless:Get*",
+        "airflow-serverless:CreateAirflowUiUrl",
         "airflow-serverless:CreateWorkflow",
         "airflow-serverless:UpdateWorkflow",
         "airflow-serverless:DeleteWorkflow",
@@ -948,6 +950,19 @@
         },
         "StringLike" : <span>{</span>
           "kms:ViaService" : "glue.*.amazonaws.com"
+        }
+      }
+    },
+    <span>{</span>
+      "Sid" : "AthenaKms",
+      "Effect" : "Allow",
+      "Action" : [
+        "kms:GenerateDataKey"
+      ],
+      "Resource" : "*",
+      "Condition" : <span>{</span>
+        "StringLike" : <span>{</span>
+          "kms:ViaService" : "athena.*.amazonaws.com"
         }
       }
     },

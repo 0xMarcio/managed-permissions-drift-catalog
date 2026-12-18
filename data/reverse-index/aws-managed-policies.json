@@ -7636,6 +7636,11 @@
     ],
     "aws:allow_action:airflow-serverless:CreateAirflowUiUrl": [
       {
+        "display_name": "SageMakerStudioAdminIAMDefaultExecutionPolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/SageMakerStudioAdminIAMDefaultExecutionPolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/SageMakerStudioAdminIAMDefaultExecutionPolicy"
+      },
+      {
         "display_name": "SageMakerStudioProjectRoleMachineLearningPolicy",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/SageMakerStudioProjectRoleMachineLearningPolicy.html",
         "stable_id": "arn:aws:iam::aws:policy/SageMakerStudioProjectRoleMachineLearningPolicy"
@@ -10326,6 +10331,11 @@
         "display_name": "AWS_ConfigRole",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWS_ConfigRole.html",
         "stable_id": "arn:aws:iam::aws:policy/service-role/AWS_ConfigRole"
+      },
+      {
+        "display_name": "SageMakerStudioProjectProvisioningRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/SageMakerStudioProjectProvisioningRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/service-role/SageMakerStudioProjectProvisioningRolePolicy"
       }
     ],
     "aws:allow_action:aoss:ListVpcEndpoints": [
@@ -23093,6 +23103,13 @@
         "stable_id": "arn:aws:iam::aws:policy/service-role/AWSQuicksightAthenaAccess"
       }
     ],
+    "aws:allow_action:athena:GetQueryResultStream": [
+      {
+        "display_name": "SageMakerStudioProjectUserRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/SageMakerStudioProjectUserRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/SageMakerStudioProjectUserRolePolicy"
+      }
+    ],
     "aws:allow_action:athena:GetQueryResults": [
       {
         "display_name": "AmazonDataZoneEnvironmentRolePermissionsBoundary",
@@ -28753,6 +28770,13 @@
         "stable_id": "arn:aws:iam::aws:policy/AWSMarketplaceSellerFullAccess"
       }
     ],
+    "aws:allow_action:aws-marketplace:BatchMeterUsage": [
+      {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
+      }
+    ],
     "aws:allow_action:aws-marketplace:CancelAgreement": [
       {
         "display_name": "AWSMarketplaceManageSubscriptions",
@@ -28950,6 +28974,11 @@
         "display_name": "AWSMarketplaceStorefrontBuyerServiceRolePolicy",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontBuyerServiceRolePolicy.html",
         "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontBuyerServiceRolePolicy"
+      },
+      {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
       }
     ],
     "aws:allow_action:aws-marketplace:DescribeAssessment": [
@@ -29041,6 +29070,11 @@
         "display_name": "AWSMarketplaceStorefrontBuyerServiceRolePolicy",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontBuyerServiceRolePolicy.html",
         "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontBuyerServiceRolePolicy"
+      },
+      {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
       },
       {
         "display_name": "AWSServiceRoleForPrivateMarketplaceAdminPolicy",
@@ -29143,6 +29177,11 @@
         "display_name": "AWSMarketplaceStorefrontBuyerServiceRolePolicy",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontBuyerServiceRolePolicy.html",
         "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontBuyerServiceRolePolicy"
+      },
+      {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
       },
       {
         "display_name": "AWSServiceRoleForPrivateMarketplaceAdminPolicy",
@@ -29429,6 +29468,11 @@
         "display_name": "AWSMarketplaceStorefrontBuyerServiceRolePolicy",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontBuyerServiceRolePolicy.html",
         "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontBuyerServiceRolePolicy"
+      },
+      {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
       }
     ],
     "aws:allow_action:aws-marketplace:GetBillingAdjustmentRequest": [
@@ -29499,6 +29543,11 @@
         "display_name": "AWSMarketplaceGetEntitlements",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceGetEntitlements.html",
         "stable_id": "arn:aws:iam::aws:policy/AWSMarketplaceGetEntitlements"
+      },
+      {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
       }
     ],
     "aws:allow_action:aws-marketplace:GetInvoiceSubmissionTask": [
@@ -29535,6 +29584,11 @@
         "display_name": "AWSMarketplaceAgenticCommerceServiceRolePolicy",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceAgenticCommerceServiceRolePolicy.html",
         "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceAgenticCommerceServiceRolePolicy"
+      },
+      {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
       }
     ],
     "aws:allow_action:aws-marketplace:GetOffer": [
@@ -29562,6 +29616,11 @@
         "display_name": "AWSMarketplaceStorefrontBuyerServiceRolePolicy",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontBuyerServiceRolePolicy.html",
         "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontBuyerServiceRolePolicy"
+      },
+      {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
       }
     ],
     "aws:allow_action:aws-marketplace:GetOfferSet": [
@@ -29611,6 +29670,11 @@
         "display_name": "AWSMarketplaceStorefrontBuyerServiceRolePolicy",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontBuyerServiceRolePolicy.html",
         "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontBuyerServiceRolePolicy"
+      },
+      {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
       }
     ],
     "aws:allow_action:aws-marketplace:GetPrincipalOffer": [
@@ -29672,6 +29736,11 @@
         "display_name": "AWSMarketplaceStorefrontBuyerServiceRolePolicy",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontBuyerServiceRolePolicy.html",
         "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontBuyerServiceRolePolicy"
+      },
+      {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
       }
     ],
     "aws:allow_action:aws-marketplace:GetResourcePolicy": [
@@ -29978,6 +30047,11 @@
         "stable_id": "arn:aws:iam::aws:policy/AWSPrivateMarketplaceRequests"
       },
       {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
+      },
+      {
         "display_name": "AWSServiceRoleForPrivateMarketplaceAdminPolicy",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSServiceRoleForPrivateMarketplaceAdminPolicy.html",
         "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSServiceRoleForPrivateMarketplaceAdminPolicy"
@@ -30097,6 +30171,11 @@
         "display_name": "AWSMarketplaceStorefrontBuyerServiceRolePolicy",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontBuyerServiceRolePolicy.html",
         "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontBuyerServiceRolePolicy"
+      },
+      {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
       },
       {
         "display_name": "AWSServiceRoleForPrivateMarketplaceAdminPolicy",
@@ -30255,6 +30334,11 @@
         "display_name": "AWSMarketplaceStorefrontBuyerServiceRolePolicy",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontBuyerServiceRolePolicy.html",
         "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontBuyerServiceRolePolicy"
+      },
+      {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
       }
     ],
     "aws:allow_action:aws-marketplace:ListTagsForResource": [
@@ -30342,6 +30426,11 @@
         "display_name": "AWSMarketplaceAgenticCommerceServiceRolePolicy",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceAgenticCommerceServiceRolePolicy.html",
         "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceAgenticCommerceServiceRolePolicy"
+      },
+      {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
       }
     ],
     "aws:allow_action:aws-marketplace:PutProcurementSystemConfiguration": [
@@ -30423,6 +30512,13 @@
         "stable_id": "arn:aws:iam::aws:policy/AWSMarketplaceManageSubscriptions"
       }
     ],
+    "aws:allow_action:aws-marketplace:ResolveCustomer": [
+      {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
+      }
+    ],
     "aws:allow_action:aws-marketplace:SearchAgreements": [
       {
         "display_name": "AWSDataExchangeFullAccess",
@@ -30493,6 +30589,11 @@
         "display_name": "AWSMarketplaceStorefrontBuyerServiceRolePolicy",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontBuyerServiceRolePolicy.html",
         "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontBuyerServiceRolePolicy"
+      },
+      {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
       }
     ],
     "aws:allow_action:aws-marketplace:SearchFacets": [
@@ -30527,6 +30628,11 @@
         "display_name": "AWSMarketplaceRead-only",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceRead-only.html",
         "stable_id": "arn:aws:iam::aws:policy/AWSMarketplaceRead-only"
+      },
+      {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
       }
     ],
     "aws:allow_action:aws-marketplace:SendAgreementCancellationRequest": [
@@ -30629,6 +30735,11 @@
         "display_name": "AWSMarketplaceStorefrontBuyerServiceRolePolicy",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontBuyerServiceRolePolicy.html",
         "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontBuyerServiceRolePolicy"
+      },
+      {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
       },
       {
         "display_name": "AWSServiceRoleForPrivateMarketplaceAdminPolicy",
@@ -69629,6 +69740,11 @@
         "display_name": "EndUserMessagingServiceRolePolicy",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/EndUserMessagingServiceRolePolicy.html",
         "stable_id": "arn:aws:iam::aws:policy/aws-service-role/EndUserMessagingServiceRolePolicy"
+      },
+      {
+        "display_name": "GlacierUsageMetricsServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/GlacierUsageMetricsServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/GlacierUsageMetricsServiceRolePolicy"
       },
       {
         "display_name": "KeyspacesCDCServiceRolePolicy",
@@ -117520,6 +117636,11 @@
         "display_name": "AmazonSageMakerQuickSightVPCPolicy",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AmazonSageMakerQuickSightVPCPolicy.html",
         "stable_id": "arn:aws:iam::aws:policy/service-role/AmazonSageMakerQuickSightVPCPolicy"
+      },
+      {
+        "display_name": "SageMakerStudioProjectProvisioningRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/SageMakerStudioProjectProvisioningRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/service-role/SageMakerStudioProjectProvisioningRolePolicy"
       }
     ],
     "aws:allow_action:ec2:DeleteNetworkInterfacePermission": [
@@ -140481,6 +140602,11 @@
         "display_name": "AmazonElasticMapReduceRole",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AmazonElasticMapReduceRole.html",
         "stable_id": "arn:aws:iam::aws:policy/service-role/AmazonElasticMapReduceRole"
+      },
+      {
+        "display_name": "SageMakerStudioProjectProvisioningRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/SageMakerStudioProjectProvisioningRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/service-role/SageMakerStudioProjectProvisioningRolePolicy"
       }
     ],
     "aws:allow_action:ec2:DetachVolume": [
@@ -165420,6 +165546,11 @@
         "stable_id": "arn:aws:iam::aws:policy/AmazonEMRReadOnlyAccessPolicy_v2"
       },
       {
+        "display_name": "SageMakerStudioProjectUserRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/SageMakerStudioProjectUserRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/SageMakerStudioProjectUserRolePolicy"
+      },
+      {
         "display_name": "AWSConfigServiceRolePolicy",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSConfigServiceRolePolicy.html",
         "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSConfigServiceRolePolicy"
@@ -165902,6 +166033,11 @@
     ],
     "aws:allow_action:elasticmapreduce:ListInstance*": [
       {
+        "display_name": "SageMakerStudioProjectUserRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/SageMakerStudioProjectUserRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/SageMakerStudioProjectUserRolePolicy"
+      },
+      {
         "display_name": "AmazonEC2RoleforDataPipelineRole",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AmazonEC2RoleforDataPipelineRole.html",
         "stable_id": "arn:aws:iam::aws:policy/service-role/AmazonEC2RoleforDataPipelineRole"
@@ -165922,11 +166058,6 @@
         "display_name": "SageMakerStudioProjectUserRolePermissionsBoundary",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/SageMakerStudioProjectUserRolePermissionsBoundary.html",
         "stable_id": "arn:aws:iam::aws:policy/SageMakerStudioProjectUserRolePermissionsBoundary"
-      },
-      {
-        "display_name": "SageMakerStudioProjectUserRolePolicy",
-        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/SageMakerStudioProjectUserRolePolicy.html",
-        "stable_id": "arn:aws:iam::aws:policy/SageMakerStudioProjectUserRolePolicy"
       },
       {
         "display_name": "SecurityAudit",
@@ -165979,11 +166110,6 @@
         "display_name": "SageMakerStudioProjectUserRolePermissionsBoundary",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/SageMakerStudioProjectUserRolePermissionsBoundary.html",
         "stable_id": "arn:aws:iam::aws:policy/SageMakerStudioProjectUserRolePermissionsBoundary"
-      },
-      {
-        "display_name": "SageMakerStudioProjectUserRolePolicy",
-        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/SageMakerStudioProjectUserRolePolicy.html",
-        "stable_id": "arn:aws:iam::aws:policy/SageMakerStudioProjectUserRolePolicy"
       },
       {
         "display_name": "SecurityAudit",
@@ -166041,11 +166167,6 @@
         "display_name": "SageMakerStudioProjectUserRolePermissionsBoundary",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/SageMakerStudioProjectUserRolePermissionsBoundary.html",
         "stable_id": "arn:aws:iam::aws:policy/SageMakerStudioProjectUserRolePermissionsBoundary"
-      },
-      {
-        "display_name": "SageMakerStudioProjectUserRolePolicy",
-        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/SageMakerStudioProjectUserRolePolicy.html",
-        "stable_id": "arn:aws:iam::aws:policy/SageMakerStudioProjectUserRolePolicy"
       },
       {
         "display_name": "SecurityAudit",
@@ -170064,6 +170185,11 @@
         "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontBuyerServiceRolePolicy"
       },
       {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
+      },
+      {
         "display_name": "AWSMigrationHubOrchestratorServiceRolePolicy",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMigrationHubOrchestratorServiceRolePolicy.html",
         "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMigrationHubOrchestratorServiceRolePolicy"
@@ -170680,6 +170806,11 @@
         "display_name": "AWSMarketplaceStorefrontBuyerServiceRolePolicy",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontBuyerServiceRolePolicy.html",
         "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontBuyerServiceRolePolicy"
+      },
+      {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
       },
       {
         "display_name": "AWSMigrationHubOrchestratorServiceRolePolicy",
@@ -171708,6 +171839,11 @@
         "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontBuyerServiceRolePolicy"
       },
       {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
+      },
+      {
         "display_name": "AWSObservabilityAdminTelemetryEnablementServiceRolePolicy",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSObservabilityAdminTelemetryEnablementServiceRolePolicy.html",
         "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSObservabilityAdminTelemetryEnablementServiceRolePolicy"
@@ -171985,6 +172121,11 @@
         "display_name": "AWSMarketplaceStorefrontBuyerServiceRolePolicy",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontBuyerServiceRolePolicy.html",
         "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontBuyerServiceRolePolicy"
+      },
+      {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
       },
       {
         "display_name": "AWSMigrationHubOrchestratorServiceRolePolicy",
@@ -172304,6 +172445,11 @@
         "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontBuyerServiceRolePolicy"
       },
       {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
+      },
+      {
         "display_name": "AWSMigrationHubOrchestratorServiceRolePolicy",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMigrationHubOrchestratorServiceRolePolicy.html",
         "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMigrationHubOrchestratorServiceRolePolicy"
@@ -172584,6 +172730,11 @@
         "display_name": "AWSMarketplaceStorefrontBuyerServiceRolePolicy",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontBuyerServiceRolePolicy.html",
         "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontBuyerServiceRolePolicy"
+      },
+      {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
       },
       {
         "display_name": "AWSMigrationHubOrchestratorServiceRolePolicy",
@@ -210244,6 +210395,11 @@
         "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSFinOpsAgentServiceRolePolicy"
       },
       {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
+      },
+      {
         "display_name": "Billing",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/Billing.html",
         "stable_id": "arn:aws:iam::aws:policy/job-function/Billing"
@@ -210387,6 +210543,11 @@
         "display_name": "AWSFinOpsAgentServiceRolePolicy",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSFinOpsAgentServiceRolePolicy.html",
         "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSFinOpsAgentServiceRolePolicy"
+      },
+      {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
       },
       {
         "display_name": "Billing",
@@ -226526,6 +226687,11 @@
         "stable_id": "arn:aws:iam::aws:policy/AWSKeyManagementServicePowerUser"
       },
       {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
+      },
+      {
         "display_name": "SystemAdministrator",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/SystemAdministrator.html",
         "stable_id": "arn:aws:iam::aws:policy/job-function/SystemAdministrator"
@@ -226783,6 +226949,11 @@
         "display_name": "AmazonDataZoneProjectDeploymentPermissionsBoundary",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AmazonDataZoneProjectDeploymentPermissionsBoundary.html",
         "stable_id": "arn:aws:iam::aws:policy/AmazonDataZoneProjectDeploymentPermissionsBoundary"
+      },
+      {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
       },
       {
         "display_name": "SystemAdministrator",
@@ -227180,6 +227351,11 @@
         "display_name": "AWSLicenseManagerLinuxSubscriptionsServiceRolePolicy",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSLicenseManagerLinuxSubscriptionsServiceRolePolicy.html",
         "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSLicenseManagerLinuxSubscriptionsServiceRolePolicy"
+      },
+      {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
       },
       {
         "display_name": "AWSObservabilityAdminLogsCentralizationServiceRolePolicy",
@@ -230335,6 +230511,11 @@
         "display_name": "ResourceGroupsTaggingAPITagUntagSupportedResources",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/ResourceGroupsTaggingAPITagUntagSupportedResources.html",
         "stable_id": "arn:aws:iam::aws:policy/ResourceGroupsTaggingAPITagUntagSupportedResources"
+      },
+      {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
       }
     ],
     "aws:allow_action:kms:UntagResource": [
@@ -276361,6 +276542,11 @@
         "display_name": "AWSPartnerCentralOpportunityManagement",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSPartnerCentralOpportunityManagement.html",
         "stable_id": "arn:aws:iam::aws:policy/AWSPartnerCentralOpportunityManagement"
+      },
+      {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
       }
     ],
     "aws:allow_action:partnercentral:BatchCreateCampaignAsset": [
@@ -276514,6 +276700,11 @@
         "stable_id": "arn:aws:iam::aws:policy/AWSPartnerCentralOpportunityManagement"
       },
       {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
+      },
+      {
         "display_name": "AWSPartnerCentralMarketingServiceRolePolicy",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSPartnerCentralMarketingServiceRolePolicy.html",
         "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSPartnerCentralMarketingServiceRolePolicy"
@@ -276531,6 +276722,11 @@
         "display_name": "AWSPartnerCentralOpportunityManagement",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSPartnerCentralOpportunityManagement.html",
         "stable_id": "arn:aws:iam::aws:policy/AWSPartnerCentralOpportunityManagement"
+      },
+      {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
       }
     ],
     "aws:allow_action:partnercentral:CreateMarketplaceRevenueShare": [
@@ -276552,6 +276748,11 @@
         "display_name": "AWSPartnerCentralOpportunityManagement",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSPartnerCentralOpportunityManagement.html",
         "stable_id": "arn:aws:iam::aws:policy/AWSPartnerCentralOpportunityManagement"
+      },
+      {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
       }
     ],
     "aws:allow_action:partnercentral:CreateProgramManagementAccount": [
@@ -276578,6 +276779,11 @@
         "display_name": "AWSPartnerCentralSellingResourceSnapshotJobExecutionRolePolicy",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSPartnerCentralSellingResourceSnapshotJobExecutionRolePolicy.html",
         "stable_id": "arn:aws:iam::aws:policy/AWSPartnerCentralSellingResourceSnapshotJobExecutionRolePolicy"
+      },
+      {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
       }
     ],
     "aws:allow_action:partnercentral:CreateResourceSnapshotJob": [
@@ -276585,6 +276791,11 @@
         "display_name": "AWSPartnerCentralOpportunityManagement",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSPartnerCentralOpportunityManagement.html",
         "stable_id": "arn:aws:iam::aws:policy/AWSPartnerCentralOpportunityManagement"
+      },
+      {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
       }
     ],
     "aws:allow_action:partnercentral:CreateRevenueAttribution": [
@@ -276727,6 +276938,11 @@
         "display_name": "AWSPartnerCentralOpportunityManagement",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSPartnerCentralOpportunityManagement.html",
         "stable_id": "arn:aws:iam::aws:policy/AWSPartnerCentralOpportunityManagement"
+      },
+      {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
       }
     ],
     "aws:allow_action:partnercentral:GetAwsOpportunitySummary": [
@@ -276739,6 +276955,11 @@
         "display_name": "PartnerCentralIncentiveBenefitManagement",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/PartnerCentralIncentiveBenefitManagement.html",
         "stable_id": "arn:aws:iam::aws:policy/PartnerCentralIncentiveBenefitManagement"
+      },
+      {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
       }
     ],
     "aws:allow_action:partnercentral:GetBenefit": [
@@ -276949,6 +277170,11 @@
         "display_name": "AWSPartnerCentralOpportunityManagement",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSPartnerCentralOpportunityManagement.html",
         "stable_id": "arn:aws:iam::aws:policy/AWSPartnerCentralOpportunityManagement"
+      },
+      {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
       }
     ],
     "aws:allow_action:partnercentral:GetEngagementInvitation": [
@@ -276997,6 +277223,11 @@
         "display_name": "AWSConfigServiceRolePolicy",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSConfigServiceRolePolicy.html",
         "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSConfigServiceRolePolicy"
+      },
+      {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
       },
       {
         "display_name": "AWSResourceExplorerServiceRolePolicy",
@@ -277470,6 +277701,11 @@
         "display_name": "AWSPartnerCentralOpportunityManagement",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSPartnerCentralOpportunityManagement.html",
         "stable_id": "arn:aws:iam::aws:policy/AWSPartnerCentralOpportunityManagement"
+      },
+      {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
       }
     ],
     "aws:allow_action:partnercentral:ListEngagementGroups": [
@@ -277576,6 +277812,11 @@
         "display_name": "AWSConfigServiceRolePolicy",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSConfigServiceRolePolicy.html",
         "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSConfigServiceRolePolicy"
+      },
+      {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
       },
       {
         "display_name": "AWSResourceExplorerServiceRolePolicy",
@@ -277789,6 +278030,11 @@
         "display_name": "AWSPartnerCentralOpportunityManagement",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSPartnerCentralOpportunityManagement.html",
         "stable_id": "arn:aws:iam::aws:policy/AWSPartnerCentralOpportunityManagement"
+      },
+      {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
       }
     ],
     "aws:allow_action:partnercentral:ListTagsForResource": [
@@ -278017,6 +278263,11 @@
         "display_name": "AWSPartnerCentralOpportunityManagement",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSPartnerCentralOpportunityManagement.html",
         "stable_id": "arn:aws:iam::aws:policy/AWSPartnerCentralOpportunityManagement"
+      },
+      {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
       }
     ],
     "aws:allow_action:partnercentral:StartOpportunityBulkJob": [
@@ -278052,6 +278303,11 @@
         "display_name": "AWSPartnerCentralOpportunityManagement",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSPartnerCentralOpportunityManagement.html",
         "stable_id": "arn:aws:iam::aws:policy/AWSPartnerCentralOpportunityManagement"
+      },
+      {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
       }
     ],
     "aws:allow_action:partnercentral:StartRevenueAttributionAllocationsTask": [
@@ -278092,6 +278348,11 @@
         "display_name": "AWSPartnerCentralOpportunityManagement",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSPartnerCentralOpportunityManagement.html",
         "stable_id": "arn:aws:iam::aws:policy/AWSPartnerCentralOpportunityManagement"
+      },
+      {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
       }
     ],
     "aws:allow_action:partnercentral:TagResource": [
@@ -278251,6 +278512,11 @@
         "display_name": "AWSPartnerCentralOpportunityManagement",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSPartnerCentralOpportunityManagement.html",
         "stable_id": "arn:aws:iam::aws:policy/AWSPartnerCentralOpportunityManagement"
+      },
+      {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
       }
     ],
     "aws:allow_action:partnercentral:UpdateProgramManagementAccount": [
@@ -297073,6 +297339,18 @@
         "stable_id": "arn:aws:iam::aws:policy/service-role/AWS_ConfigRole"
       }
     ],
+    "aws:allow_action:redshift-serverless:GetExpressConfiguration": [
+      {
+        "display_name": "SageMakerStudioAdminIAMDefaultExecutionPolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/SageMakerStudioAdminIAMDefaultExecutionPolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/SageMakerStudioAdminIAMDefaultExecutionPolicy"
+      },
+      {
+        "display_name": "SageMakerStudioProjectProvisioningRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/SageMakerStudioProjectProvisioningRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/service-role/SageMakerStudioProjectProvisioningRolePolicy"
+      }
+    ],
     "aws:allow_action:redshift-serverless:GetManagedWorkgroup": [
       {
         "display_name": "SageMakerStudioProjectUserRolePermissionsBoundary",
@@ -313675,6 +313953,11 @@
         "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSManagedServices_DetectiveControlsConfig_ServiceRolePolicy"
       },
       {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
+      },
+      {
         "display_name": "AWSServiceRoleForSMS",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSServiceRoleForSMS.html",
         "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSServiceRoleForSMS"
@@ -318940,6 +319223,11 @@
         "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSManagedServicesDeploymentToolkitPolicy"
       },
       {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
+      },
+      {
         "display_name": "AWSMigrationHubOrchestratorServiceRolePolicy",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMigrationHubOrchestratorServiceRolePolicy.html",
         "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMigrationHubOrchestratorServiceRolePolicy"
@@ -321750,6 +322038,11 @@
         "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSManagedServices_DetectiveControlsConfig_ServiceRolePolicy"
       },
       {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
+      },
+      {
         "display_name": "AWSMigrationHubOrchestratorServiceRolePolicy",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMigrationHubOrchestratorServiceRolePolicy.html",
         "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMigrationHubOrchestratorServiceRolePolicy"
@@ -323098,6 +323391,11 @@
         "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSManagedServices_DetectiveControlsConfig_ServiceRolePolicy"
       },
       {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
+      },
+      {
         "display_name": "NetworkSecurityManagerServiceRolePolicy",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/NetworkSecurityManagerServiceRolePolicy.html",
         "stable_id": "arn:aws:iam::aws:policy/aws-service-role/NetworkSecurityManagerServiceRolePolicy"
@@ -323476,6 +323774,11 @@
         "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSManagedServices_DetectiveControlsConfig_ServiceRolePolicy"
       },
       {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
+      },
+      {
         "display_name": "DatabaseAdministrator",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/DatabaseAdministrator.html",
         "stable_id": "arn:aws:iam::aws:policy/job-function/DatabaseAdministrator"
@@ -323598,6 +323901,11 @@
         "display_name": "AWSManagedServices_DetectiveControlsConfig_ServiceRolePolicy",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSManagedServices_DetectiveControlsConfig_ServiceRolePolicy.html",
         "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSManagedServices_DetectiveControlsConfig_ServiceRolePolicy"
+      },
+      {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
       },
       {
         "display_name": "ApplicationDiscoveryServiceContinuousExportServiceRolePolicy",
@@ -359182,6 +359490,13 @@
         "stable_id": "arn:aws:iam::aws:policy/job-function/ViewOnlyAccess"
       }
     ],
+    "aws:allow_action:sns:ConfirmSubscription": [
+      {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
+      }
+    ],
     "aws:allow_action:sns:CreateSMSSandboxPhoneNumber": [
       {
         "display_name": "AdministratorAccess-Amplify",
@@ -361087,6 +361402,11 @@
         "display_name": "AWSChatbotServiceLinkedRolePolicy",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSChatbotServiceLinkedRolePolicy.html",
         "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSChatbotServiceLinkedRolePolicy"
+      },
+      {
+        "display_name": "AWSMarketplaceStorefrontSellerServiceRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSMarketplaceStorefrontSellerServiceRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
       },
       {
         "display_name": "DatabaseAdministrator",
@@ -409512,7 +409832,7 @@
       }
     ]
   },
-  "generated_at_utc": "2026-12-17T09:57:55Z",
+  "generated_at_utc": "2026-12-18T09:43:41Z",
   "platform": "aws",
   "wildcard_atoms": [
     {
@@ -426949,6 +427269,18 @@
       "terms": [
         "elasticmapreduce:List*",
         "aws:allow_action:elasticmapreduce:List*"
+      ]
+    },
+    {
+      "atom": "aws:allow_action:elasticmapreduce:ListInstance*",
+      "object": {
+        "display_name": "SageMakerStudioProjectUserRolePolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/SageMakerStudioProjectUserRolePolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/SageMakerStudioProjectUserRolePolicy"
+      },
+      "terms": [
+        "elasticmapreduce:ListInstance*",
+        "aws:allow_action:elasticmapreduce:ListInstance*"
       ]
     },
     {
