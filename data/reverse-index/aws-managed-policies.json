@@ -87997,6 +87997,11 @@
     ],
     "aws:allow_action:controltower:ListLandingZones": [
       {
+        "display_name": "AIDevOpsAgentAccessPolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AIDevOpsAgentAccessPolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/AIDevOpsAgentAccessPolicy"
+      },
+      {
         "display_name": "AWSTransformLandingZoneAgentPolicy",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSTransformLandingZoneAgentPolicy.html",
         "stable_id": "arn:aws:iam::aws:policy/AWSTransformLandingZoneAgentPolicy"
@@ -141406,6 +141411,23 @@
         "stable_id": "arn:aws:iam::aws:policy/job-function/NetworkAdministrator"
       }
     ],
+    "aws:allow_action:ec2:FailoverVolumes": [
+      {
+        "display_name": "AmazonEBSCSIDriverEKSClusterScopedPolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AmazonEBSCSIDriverEKSClusterScopedPolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/AmazonEBSCSIDriverEKSClusterScopedPolicy"
+      },
+      {
+        "display_name": "AmazonEBSCSIDriverPolicyV2",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AmazonEBSCSIDriverPolicyV2.html",
+        "stable_id": "arn:aws:iam::aws:policy/AmazonEBSCSIDriverPolicyV2"
+      },
+      {
+        "display_name": "AmazonEBSCSIDriverPolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AmazonEBSCSIDriverPolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/service-role/AmazonEBSCSIDriverPolicy"
+      }
+    ],
     "aws:allow_action:ec2:Get*": [
       {
         "display_name": "AmazonDataZoneProjectDeploymentPermissionsBoundary",
@@ -141541,6 +141563,21 @@
         "display_name": "AIDevOpsAgentAccessPolicy",
         "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AIDevOpsAgentAccessPolicy.html",
         "stable_id": "arn:aws:iam::aws:policy/AIDevOpsAgentAccessPolicy"
+      },
+      {
+        "display_name": "AmazonEBSCSIDriverEKSClusterScopedPolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AmazonEBSCSIDriverEKSClusterScopedPolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/AmazonEBSCSIDriverEKSClusterScopedPolicy"
+      },
+      {
+        "display_name": "AmazonEBSCSIDriverPolicyV2",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AmazonEBSCSIDriverPolicyV2.html",
+        "stable_id": "arn:aws:iam::aws:policy/AmazonEBSCSIDriverPolicyV2"
+      },
+      {
+        "display_name": "AmazonEBSCSIDriverPolicy",
+        "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AmazonEBSCSIDriverPolicy.html",
+        "stable_id": "arn:aws:iam::aws:policy/service-role/AmazonEBSCSIDriverPolicy"
       }
     ],
     "aws:allow_action:ec2:GetCapacityManagerAttributes": [
@@ -409832,7 +409869,7 @@
       }
     ]
   },
-  "generated_at_utc": "2026-12-18T09:43:41Z",
+  "generated_at_utc": "2026-12-19T09:19:28Z",
   "platform": "aws",
   "wildcard_atoms": [
     {

@@ -56,14 +56,14 @@
                 <p><b>Creation time</b>: April 16, 2026, 17:27 UTC
                 </p>
             </li><li class="listitem">
-                <p><b>Edited time:</b>  April 16, 2026, 17:27 UTC</p>
+                <p><b>Edited time:</b>  December 17, 2026, 19:20 UTC</p>
             </li><li class="listitem">
                 <p><b>ARN</b>:
                     <code class="code">arn:aws:iam::aws:policy/AmazonEBSCSIDriverPolicyV2</code></p>
             </li></ul></div>
      
         <h2 id="AmazonEBSCSIDriverPolicyV2-version">Policy version</h2>
-        <p><b>Policy version:</b> v1 (default)</p>
+        <p><b>Policy version:</b> v2 (default)</p>
         <p>The policy's default version is the version that defines the permissions for the policy. When a user or role with the policy makes a
             request to access an AWS resource, AWS checks the default version of the policy to determine whether to allow the request. </p>
      
@@ -81,7 +81,8 @@
         "ec2:DescribeSnapshots",
         "ec2:DescribeVolumes",
         "ec2:DescribeVolumesModifications",
-        "ec2:DescribeVolumeStatus"
+        "ec2:DescribeVolumeStatus",
+        "ec2:GetAwsNetworkPerformanceData"
       ],
       "Resource" : "*"
     },
@@ -158,7 +159,8 @@
         "ec2:ModifyVolume",
         "ec2:AttachVolume",
         "ec2:DetachVolume",
-        "ec2:DeleteVolume"
+        "ec2:DeleteVolume",
+        "ec2:FailoverVolumes"
       ],
       "Resource" : "arn:aws:ec2:*:*:volume/*",
       "Condition" : <span>{</span>
