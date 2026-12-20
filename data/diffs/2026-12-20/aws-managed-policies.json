@@ -1,0 +1,168 @@
+{
+  "added_objects": [],
+  "atom_changes": {
+    "added": [
+      "aws:allow_action:aws-catalog:GetCatalogDiscovery",
+      "aws:allow_action:aws-marketplace:Subscribe",
+      "aws:allow_action:aws-marketplace:ViewSubscriptions",
+      "aws:allow_action:sagemaker:CreateConversation",
+      "aws:allow_action:sagemaker:DeleteConversation",
+      "aws:allow_action:sagemaker:GetAgentSession",
+      "aws:allow_action:sagemaker:GetConversation",
+      "aws:allow_action:sagemaker:InvokeAgent",
+      "aws:allow_action:sagemaker:SendTurnAction",
+      "aws:allow_action:sagemaker:StartAgentSession",
+      "aws:allow_action:sagemaker:UpdateAgentSession",
+      "aws:allow_action:sagemaker:UpdateConversation"
+    ],
+    "by_facet": {
+      "added": {
+        "grant:allow_actions": [
+          "aws-catalog:GetCatalogDiscovery",
+          "aws-marketplace:Subscribe",
+          "aws-marketplace:ViewSubscriptions",
+          "sagemaker:CreateConversation",
+          "sagemaker:DeleteConversation",
+          "sagemaker:GetAgentSession",
+          "sagemaker:GetConversation",
+          "sagemaker:InvokeAgent",
+          "sagemaker:SendTurnAction",
+          "sagemaker:StartAgentSession",
+          "sagemaker:UpdateAgentSession",
+          "sagemaker:UpdateConversation"
+        ]
+      },
+      "removed": {}
+    },
+    "removed": []
+  },
+  "changed_objects": [
+    {
+      "display_name": "AWSElasticDisasterRecoveryConsoleFullAccess_v2",
+      "facet_changes": {
+        "grants": {},
+        "restrictions": {}
+      },
+      "metadata_changes": [
+        {
+          "after": "v11 (default)",
+          "before": "v10 (default)",
+          "field": "source_version"
+        },
+        {
+          "after": "December 18, 2026, 20:28 UTC",
+          "before": "June 18, 2026, 22:57 UTC",
+          "field": "source_revision"
+        },
+        {
+          "after": "December 18, 2026, 20:28 UTC",
+          "before": "June 18, 2026, 22:57 UTC",
+          "field": "metadata.edited_time"
+        }
+      ],
+      "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSElasticDisasterRecoveryConsoleFullAccess_v2.html",
+      "stable_id": "arn:aws:iam::aws:policy/AWSElasticDisasterRecoveryConsoleFullAccess_v2"
+    },
+    {
+      "display_name": "AmazonSageMakerAICoreAccess",
+      "facet_changes": {
+        "grants": {
+          "allow_actions": {
+            "added": [
+              "aws-catalog:GetCatalogDiscovery",
+              "aws-marketplace:Subscribe",
+              "aws-marketplace:ViewSubscriptions"
+            ],
+            "removed": []
+          }
+        },
+        "restrictions": {}
+      },
+      "metadata_changes": [
+        {
+          "after": "v2 (default)",
+          "before": "v1 (default)",
+          "field": "source_version"
+        },
+        {
+          "after": "December 18, 2026, 23:54 UTC",
+          "before": "November 29, 2026, 19:07 UTC",
+          "field": "source_revision"
+        },
+        {
+          "after": "December 18, 2026, 23:54 UTC",
+          "before": "November 29, 2026, 19:07 UTC",
+          "field": "metadata.edited_time"
+        },
+        {
+          "after": 34,
+          "before": 33,
+          "field": "metadata.statement_count"
+        }
+      ],
+      "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AmazonSageMakerAICoreAccess.html",
+      "stable_id": "arn:aws:iam::aws:policy/AmazonSageMakerAICoreAccess"
+    },
+    {
+      "display_name": "AmazonSageMakerFullAccess",
+      "facet_changes": {
+        "grants": {
+          "allow_actions": {
+            "added": [
+              "sagemaker:CreateConversation",
+              "sagemaker:DeleteConversation",
+              "sagemaker:GetAgentSession",
+              "sagemaker:GetConversation",
+              "sagemaker:InvokeAgent",
+              "sagemaker:SendTurnAction",
+              "sagemaker:StartAgentSession",
+              "sagemaker:UpdateAgentSession",
+              "sagemaker:UpdateConversation"
+            ],
+            "removed": []
+          }
+        },
+        "restrictions": {}
+      },
+      "metadata_changes": [
+        {
+          "after": "v30 (default)",
+          "before": "v29 (default)",
+          "field": "source_version"
+        },
+        {
+          "after": "December 18, 2026, 23:51 UTC",
+          "before": "February 12, 2026, 17:58 UTC",
+          "field": "source_revision"
+        },
+        {
+          "after": "December 18, 2026, 23:51 UTC",
+          "before": "February 12, 2026, 17:58 UTC",
+          "field": "metadata.edited_time"
+        },
+        {
+          "after": 46,
+          "before": 44,
+          "field": "metadata.statement_count"
+        }
+      ],
+      "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AmazonSageMakerFullAccess.html",
+      "stable_id": "arn:aws:iam::aws:policy/AmazonSageMakerFullAccess"
+    }
+  ],
+  "compared_at_utc": "2026-12-20T09:29:04Z",
+  "counts": {
+    "added_atoms": 12,
+    "added_objects": 0,
+    "changed_objects": 3,
+    "current_objects": 1671,
+    "previous_objects": 1671,
+    "removed_atoms": 0,
+    "removed_objects": 0
+  },
+  "current_snapshot_date": "2026-12-20",
+  "dataset": "aws-managed-policies",
+  "platform": "aws",
+  "previous_snapshot_date": "2026-12-19",
+  "removed_objects": []
+}

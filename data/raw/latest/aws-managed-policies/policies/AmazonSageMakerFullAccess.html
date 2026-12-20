@@ -56,14 +56,14 @@
                 <p><b>Creation time</b>: November 29, 2017, 13:07 UTC
                 </p>
             </li><li class="listitem">
-                <p><b>Edited time:</b>  February 12, 2026, 17:58 UTC</p>
+                <p><b>Edited time:</b>  December 18, 2026, 23:51 UTC</p>
             </li><li class="listitem">
                 <p><b>ARN</b>:
                     <code class="code">arn:aws:iam::aws:policy/AmazonSageMakerFullAccess</code></p>
             </li></ul></div>
      
         <h2 id="AmazonSageMakerFullAccess-version">Policy version</h2>
-        <p><b>Policy version:</b> v29 (default)</p>
+        <p><b>Policy version:</b> v30 (default)</p>
         <p>The policy's default version is the version that defines the permissions for the policy. When a user or role with the policy makes a
             request to access an AWS resource, AWS checks the default version of the policy to determine whether to allow the request. </p>
      
@@ -384,6 +384,7 @@
     },
     <span>{</span>
       "Sid" : "AllowCodeBuildActions",
+      "Effect" : "Allow",
       "Action" : [
         "codebuild:BatchGetBuilds",
         "codebuild:StartBuild"
@@ -391,11 +392,11 @@
       "Resource" : [
         "arn:aws:codebuild:*:*:project/sagemaker*",
         "arn:aws:codebuild:*:*:build/*"
-      ],
-      "Effect" : "Allow"
+      ]
     },
     <span>{</span>
       "Sid" : "AllowStepFunctionsActions",
+      "Effect" : "Allow",
       "Action" : [
         "states:DescribeExecution",
         "states:GetExecutionHistory",
@@ -406,8 +407,7 @@
       "Resource" : [
         "arn:aws:states:*:*:statemachine:*sagemaker*",
         "arn:aws:states:*:*:execution:*sagemaker*:*"
-      ],
-      "Effect" : "Allow"
+      ]
     },
     <span>{</span>
       "Sid" : "AllowSecretManagerActions",
@@ -544,8 +544,8 @@
     },
     <span>{</span>
       "Sid" : "AllowCreateServiceLinkedRoleForSageMakerApplicationAutoscaling",
-      "Action" : "iam:CreateServiceLinkedRole",
       "Effect" : "Allow",
+      "Action" : "iam:CreateServiceLinkedRole",
       "Resource" : "arn:aws:iam::*:role/aws-service-role/sagemaker.application-autoscaling.amazonaws.com/AWSServiceRoleForApplicationAutoScaling_SageMakerEndpoint",
       "Condition" : <span>{</span>
         "StringLike" : <span>{</span>
@@ -725,6 +725,39 @@
       "Resource" : [
         "arn:aws:sagemaker:*:*:user-profile/*"
       ]
+    },
+    <span>{</span>
+      "Sid" : "AgentConversations",
+      "Effect" : "Allow",
+      "Action" : [
+        "sagemaker:CreateConversation",
+        "sagemaker:GetConversation",
+        "sagemaker:UpdateConversation",
+        "sagemaker:DeleteConversation",
+        "sagemaker:InvokeAgent",
+        "sagemaker:SendTurnAction"
+      ],
+      "Resource" : "arn:aws:sagemaker:*:*:user-profile/$<span>{</span>sagemaker:DomainId}/$<span>{</span>sagemaker:UserProfileName}",
+      "Condition" : <span>{</span>
+        "StringEquals" : <span>{</span>
+          "aws:ResourceAccount" : "$<span>{</span>aws:PrincipalAccount}"
+        }
+      }
+    },
+    <span>{</span>
+      "Sid" : "AgentSession",
+      "Effect" : "Allow",
+      "Action" : [
+        "sagemaker:StartAgentSession",
+        "sagemaker:GetAgentSession",
+        "sagemaker:UpdateAgentSession"
+      ],
+      "Resource" : "arn:aws:sagemaker:*:*:user-profile/$<span>{</span>sagemaker:DomainId}/$<span>{</span>sagemaker:UserProfileName}",
+      "Condition" : <span>{</span>
+        "StringEquals" : <span>{</span>
+          "aws:ResourceAccount" : "$<span>{</span>aws:PrincipalAccount}"
+        }
+      }
     },
     <span>{</span>
       "Sid" : "AllowCloudformationListStackResources",
