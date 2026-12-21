@@ -56,14 +56,14 @@
                 <p><b>Creation time</b>: March 26, 2026, 03:42 UTC
                 </p>
             </li><li class="listitem">
-                <p><b>Edited time:</b>  December 10, 2026, 19:17 UTC</p>
+                <p><b>Edited time:</b>  December 19, 2026, 20:15 UTC</p>
             </li><li class="listitem">
                 <p><b>ARN</b>:
                     <code class="code">arn:aws:iam::aws:policy/AIDevOpsOperatorAppAccessPolicy</code></p>
             </li></ul></div>
      
         <h2 id="AIDevOpsOperatorAppAccessPolicy-version">Policy version</h2>
-        <p><b>Policy version:</b> v14 (default)</p>
+        <p><b>Policy version:</b> v15 (default)</p>
         <p>The policy's default version is the version that defines the permissions for the policy. When a user or role with the policy makes a
             request to access an AWS resource, AWS checks the default version of the policy to determine whether to allow the request. </p>
      
@@ -75,6 +75,7 @@
       "Sid" : "AllowOperatorAgentSpaceActions",
       "Effect" : "Allow",
       "Action" : [
+        "aidevops:CompleteUserAssociation",
         "aidevops:CreateAccessToken",
         "aidevops:CreateAsset",
         "aidevops:CreateAssetFile",
@@ -86,6 +87,7 @@
         "aidevops:DeleteAssetFile",
         "aidevops:DeleteKnowledgeItem",
         "aidevops:DeleteTrigger",
+        "aidevops:DeleteUserAssociation",
         "aidevops:DescribeServices",
         "aidevops:DescribeSupportLevel",
         "aidevops:DiscoverTopology",
@@ -103,7 +105,9 @@
         "aidevops:GetPlan",
         "aidevops:GetRecommendation",
         "aidevops:GetTrigger",
+        "aidevops:GetUserAssociation",
         "aidevops:InitiateChatForCase",
+        "aidevops:InitiateUserAssociation",
         "aidevops:ListAccessTokens",
         "aidevops:ListAgentSpaceMetrics",
         "aidevops:ListAssetChanges",
@@ -122,6 +126,7 @@
         "aidevops:ListPendingMessages",
         "aidevops:ListRecommendations",
         "aidevops:ListTriggers",
+        "aidevops:ListUserAssociations",
         "aidevops:ListWebhooks",
         "aidevops:RevokeAccessToken",
         "aidevops:RotateAccessToken",
@@ -136,7 +141,8 @@
         "aidevops:UpdateGoal",
         "aidevops:UpdateKnowledgeItem",
         "aidevops:UpdateRecommendation",
-        "aidevops:UpdateTrigger"
+        "aidevops:UpdateTrigger",
+        "aidevops:UpdateUserAssociation"
       ],
       "Resource" : [
         "arn:aws:aidevops:*:*:agentspace/$<span>{</span>aws:PrincipalTag/AgentSpaceId}",

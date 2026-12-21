@@ -1,0 +1,82 @@
+{
+  "added_objects": [],
+  "atom_changes": {
+    "added": [
+      "aws:allow_action:aidevops:CompleteUserAssociation",
+      "aws:allow_action:aidevops:DeleteUserAssociation",
+      "aws:allow_action:aidevops:GetUserAssociation",
+      "aws:allow_action:aidevops:InitiateUserAssociation",
+      "aws:allow_action:aidevops:ListUserAssociations",
+      "aws:allow_action:aidevops:UpdateUserAssociation"
+    ],
+    "by_facet": {
+      "added": {
+        "grant:allow_actions": [
+          "aidevops:CompleteUserAssociation",
+          "aidevops:DeleteUserAssociation",
+          "aidevops:GetUserAssociation",
+          "aidevops:InitiateUserAssociation",
+          "aidevops:ListUserAssociations",
+          "aidevops:UpdateUserAssociation"
+        ]
+      },
+      "removed": {}
+    },
+    "removed": []
+  },
+  "changed_objects": [
+    {
+      "display_name": "AIDevOpsOperatorAppAccessPolicy",
+      "facet_changes": {
+        "grants": {
+          "allow_actions": {
+            "added": [
+              "aidevops:CompleteUserAssociation",
+              "aidevops:DeleteUserAssociation",
+              "aidevops:GetUserAssociation",
+              "aidevops:InitiateUserAssociation",
+              "aidevops:ListUserAssociations",
+              "aidevops:UpdateUserAssociation"
+            ],
+            "removed": []
+          }
+        },
+        "restrictions": {}
+      },
+      "metadata_changes": [
+        {
+          "after": "v15 (default)",
+          "before": "v14 (default)",
+          "field": "source_version"
+        },
+        {
+          "after": "December 19, 2026, 20:15 UTC",
+          "before": "December 10, 2026, 19:17 UTC",
+          "field": "source_revision"
+        },
+        {
+          "after": "December 19, 2026, 20:15 UTC",
+          "before": "December 10, 2026, 19:17 UTC",
+          "field": "metadata.edited_time"
+        }
+      ],
+      "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AIDevOpsOperatorAppAccessPolicy.html",
+      "stable_id": "arn:aws:iam::aws:policy/AIDevOpsOperatorAppAccessPolicy"
+    }
+  ],
+  "compared_at_utc": "2026-12-21T10:43:47Z",
+  "counts": {
+    "added_atoms": 6,
+    "added_objects": 0,
+    "changed_objects": 1,
+    "current_objects": 1671,
+    "previous_objects": 1671,
+    "removed_atoms": 0,
+    "removed_objects": 0
+  },
+  "current_snapshot_date": "2026-12-21",
+  "dataset": "aws-managed-policies",
+  "platform": "aws",
+  "previous_snapshot_date": "2026-12-20",
+  "removed_objects": []
+}
