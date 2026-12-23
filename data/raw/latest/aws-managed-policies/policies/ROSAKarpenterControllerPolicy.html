@@ -56,14 +56,14 @@
                 <p><b>Creation time</b>: July 27, 2026, 16:42 UTC
                 </p>
             </li><li class="listitem">
-                <p><b>Edited time:</b>  July 27, 2026, 16:42 UTC</p>
+                <p><b>Edited time:</b>  December 21, 2026, 21:57 UTC</p>
             </li><li class="listitem">
                 <p><b>ARN</b>:
                     <code class="code">arn:aws:iam::aws:policy/service-role/ROSAKarpenterControllerPolicy</code></p>
             </li></ul></div>
      
         <h2 id="ROSAKarpenterControllerPolicy-version">Policy version</h2>
-        <p><b>Policy version:</b> v1 (default)</p>
+        <p><b>Policy version:</b> v2 (default)</p>
         <p>The policy's default version is the version that defines the permissions for the policy. When a user or role with the policy makes a
             request to access an AWS resource, AWS checks the default version of the policy to determine whether to allow the request. </p>
      
@@ -77,11 +77,14 @@
       "Action" : [
         "ec2:DescribeAvailabilityZones",
         "ec2:DescribeCapacityReservations",
+        "ec2:DescribeDhcpOptions",
         "ec2:DescribeImages",
         "ec2:DescribeInstances",
+        "ec2:DescribeInstanceStatus",
         "ec2:DescribeInstanceTypeOfferings",
         "ec2:DescribeInstanceTypes",
         "ec2:DescribeLaunchTemplates",
+        "ec2:DescribePlacementGroups",
         "ec2:DescribeSecurityGroups",
         "ec2:DescribeSnapshots",
         "ec2:DescribeSpotPriceHistory",
@@ -174,7 +177,9 @@
       "Resource" : [
         "arn:aws:ec2:*:*:security-group/*",
         "arn:aws:ec2:*:*:subnet/*",
-        "arn:aws:ec2:*:*:capacity-reservation/*"
+        "arn:aws:ec2:*:*:capacity-reservation/*",
+        "arn:aws:ec2:*:*:placement-group/*",
+        "arn:aws:ec2:*::snapshot/*"
       ]
     },
     <span>{</span>
@@ -274,6 +279,7 @@
       "Effect" : "Allow",
       "Action" : [
         "ec2:TerminateInstances",
+        "ec2:RebootInstances",
         "ec2:DeleteLaunchTemplate"
       ],
       "Resource" : [

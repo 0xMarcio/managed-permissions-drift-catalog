@@ -84,13 +84,13 @@
 	
 		<meta name="document_version_independent_id" content="38da9fd6-7b3a-9234-b1bb-5f1255b82ba7" />
 	
-		<meta name="updated_at" content="2026-11-26T06:13:00Z" />
+		<meta name="updated_at" content="2026-12-22T23:11:00Z" />
 	
 		<meta name="original_content_git_url" content="https://github.com/MicrosoftDocs/azure-docs-pr/blob/live/articles/role-based-access-control/built-in-roles/containers.md" />
 	
-		<meta name="gitcommit" content="https://github.com/MicrosoftDocs/azure-docs-pr/blob/56b41e87bb4933717c07e1a4851a323058fce56c/articles/role-based-access-control/built-in-roles/containers.md" />
+		<meta name="gitcommit" content="https://github.com/MicrosoftDocs/azure-docs-pr/blob/6ffac72a65b815681a85aa53e575738e62a7b621/articles/role-based-access-control/built-in-roles/containers.md" />
 	
-		<meta name="git_commit_id" content="56b41e87bb4933717c07e1a4851a323058fce56c" />
+		<meta name="git_commit_id" content="6ffac72a65b815681a85aa53e575738e62a7b621" />
 	
 		<meta name="site_name" content="Docs" />
 	
@@ -102,7 +102,7 @@
 	
 		<meta name="pdf_url_template" content="https://learn.microsoft.com/pdfstore/en-us/Azure.azure-documents/{branchName}{pdfName}" />
 	
-		<meta name="word_count" content="15555" />
+		<meta name="word_count" content="16393" />
 	
 		<meta name="asset_id" content="role-based-access-control/built-in-roles/containers" />
 	
@@ -118,17 +118,17 @@
 	
 		<meta name="markdown_url" content="https://learn.microsoft.com/en-us/azure/role-based-access-control/built-in-roles/containers?accept=text/markdown" />
 	 
-		<meta name="cmProducts" content="https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b" data-source="generated" />
-	
 		<meta name="cmProducts" content="https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d" data-source="generated" />
 	
 		<meta name="cmProducts" content="https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d" data-source="generated" />
 	
-		<meta name="spProducts" content="https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58" data-source="generated" />
+		<meta name="cmProducts" content="https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b" data-source="generated" />
 	
 		<meta name="spProducts" content="https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778" data-source="generated" />
 	
 		<meta name="spProducts" content="https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d" data-source="generated" />
+	
+		<meta name="spProducts" content="https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58" data-source="generated" />
 	
 
 			<!-- Apply persisted/system theme before first paint to prevent wrong-theme flash when scripts are deferred. -->
@@ -2918,6 +2918,344 @@
     }
   ],
   "roleName": "Azure Container Storage Owner",
+  "roleType": "BuiltInRole",
+  "type": "Microsoft.Authorization/roleDefinitions"
+}
+</code></pre>
+<h2 id="azure-kubernetes-fleet-manager-abac-custom-resources-reader">Azure Kubernetes Fleet Manager ABAC Custom Resources Reader</h2>
+<p>Allows read-only access to view Kubernetes custom resources on Azure Kubernetes Fleet Manager fleets. This role enables viewing custom resources without the ability to create, modify, or delete them. Applying this role at cluster scope will give read access to custom resources across all namespaces. More information on supported attributes for Attribute-Based Access Control (ABAC) conditions can be found under documentation at aka.ms/aks/abac/custom-resources/docs</p>
+<p><a href="/en-us/azure/kubernetes-fleet/concepts-rbac" data-linktype="absolute-path">Learn more</a></p>
+<div class="mx-tableFixed">
+<table>
+<thead>
+<tr>
+<th>Actions</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../permissions/management-and-governance#microsoftresources" data-linktype="relative-path">Microsoft.Resources</a>/subscriptions/operationresults/read</td>
+<td>Get the subscription operation results.</td>
+</tr>
+<tr>
+<td><a href="../permissions/management-and-governance#microsoftresources" data-linktype="relative-path">Microsoft.Resources</a>/subscriptions/read</td>
+<td>Gets the list of subscriptions.</td>
+</tr>
+<tr>
+<td><a href="../permissions/management-and-governance#microsoftresources" data-linktype="relative-path">Microsoft.Resources</a>/subscriptions/resourceGroups/read</td>
+<td>Gets or lists resource groups.</td>
+</tr>
+<tr>
+<td><a href="../permissions/containers#microsoftcontainerservice" data-linktype="relative-path">Microsoft.ContainerService</a>/fleets/read</td>
+<td>Get fleet</td>
+</tr>
+<tr>
+<td><a href="../permissions/containers#microsoftcontainerservice" data-linktype="relative-path">Microsoft.ContainerService</a>/fleets/listCredentials/action</td>
+<td>List fleet credentials</td>
+</tr>
+<tr>
+<td><strong>NotActions</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><em>none</em></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>DataActions</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="../permissions/containers#microsoftcontainerservice" data-linktype="relative-path">Microsoft.ContainerService</a>/fleets/customresources/read</td>
+<td>Reads custom resources</td>
+</tr>
+<tr>
+<td><strong>NotDataActions</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><em>none</em></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+</div>
+<pre><code class="lang-json">{
+  "assignableScopes": [
+    "/"
+  ],
+  "description": "Allows read-only access to view Kubernetes custom resources on Azure Kubernetes Fleet Manager fleets. This role enables viewing custom resources without the ability to create, modify, or delete them. Applying this role at cluster scope will give read access to custom resources across all namespaces. More information on supported attributes for Attribute-Based Access Control (ABAC) conditions can be found under documentation at aka.ms/aks/abac/custom-resources/docs",
+  "id": "/providers/Microsoft.Authorization/roleDefinitions/20cf746c-c765-402a-885e-c389c64478ce",
+  "name": "20cf746c-c765-402a-885e-c389c64478ce",
+  "permissions": [
+    {
+      "actions": [
+        "Microsoft.Resources/subscriptions/operationresults/read",
+        "Microsoft.Resources/subscriptions/read",
+        "Microsoft.Resources/subscriptions/resourceGroups/read",
+        "Microsoft.ContainerService/fleets/read",
+        "Microsoft.ContainerService/fleets/listCredentials/action"
+      ],
+      "notActions": [],
+      "dataActions": [
+        "Microsoft.ContainerService/fleets/customresources/read"
+      ],
+      "notDataActions": []
+    }
+  ],
+  "roleName": "Azure Kubernetes Fleet Manager ABAC Custom Resources Reader",
+  "roleType": "BuiltInRole",
+  "type": "Microsoft.Authorization/roleDefinitions"
+}
+</code></pre>
+<h2 id="azure-kubernetes-fleet-manager-abac-custom-resources-reader-for-member-clusters">Azure Kubernetes Fleet Manager ABAC Custom Resources Reader for Member Clusters</h2>
+<p>Allows read-only access to view Kubernetes custom resources on Azure Kubernetes Fleet Manager member clusters. This role enables viewing custom resources without the ability to create, modify, or delete them. Applying this role at cluster scope will give read access to custom resources across all namespaces. More information on supported attributes for Attribute-Based Access Control (ABAC) conditions can be found under documentation at aka.ms/aks/abac/custom-resources/docs</p>
+<p><a href="/en-us/azure/kubernetes-fleet/concepts-rbac" data-linktype="absolute-path">Learn more</a></p>
+<div class="mx-tableFixed">
+<table>
+<thead>
+<tr>
+<th>Actions</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../permissions/management-and-governance#microsoftresources" data-linktype="relative-path">Microsoft.Resources</a>/subscriptions/operationresults/read</td>
+<td>Get the subscription operation results.</td>
+</tr>
+<tr>
+<td><a href="../permissions/management-and-governance#microsoftresources" data-linktype="relative-path">Microsoft.Resources</a>/subscriptions/read</td>
+<td>Gets the list of subscriptions.</td>
+</tr>
+<tr>
+<td><a href="../permissions/management-and-governance#microsoftresources" data-linktype="relative-path">Microsoft.Resources</a>/subscriptions/resourceGroups/read</td>
+<td>Gets or lists resource groups.</td>
+</tr>
+<tr>
+<td><strong>NotActions</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><em>none</em></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>DataActions</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="../permissions/containers#microsoftcontainerservice" data-linktype="relative-path">Microsoft.ContainerService</a>/fleets/members/customresources/read</td>
+<td>Reads custom resources</td>
+</tr>
+<tr>
+<td><strong>NotDataActions</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><em>none</em></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+</div>
+<pre><code class="lang-json">{
+  "assignableScopes": [
+    "/"
+  ],
+  "description": "Allows read-only access to view Kubernetes custom resources on Azure Kubernetes Fleet Manager member clusters. This role enables viewing custom resources without the ability to create, modify, or delete them. Applying this role at cluster scope will give read access to custom resources across all namespaces. More information on supported attributes for Attribute-Based Access Control (ABAC) conditions can be found under documentation at aka.ms/aks/abac/custom-resources/docs",
+  "id": "/providers/Microsoft.Authorization/roleDefinitions/e1663658-d5f7-4383-9afb-af9fdc9c5eae",
+  "name": "e1663658-d5f7-4383-9afb-af9fdc9c5eae",
+  "permissions": [
+    {
+      "actions": [
+        "Microsoft.Resources/subscriptions/operationresults/read",
+        "Microsoft.Resources/subscriptions/read",
+        "Microsoft.Resources/subscriptions/resourceGroups/read"
+      ],
+      "notActions": [],
+      "dataActions": [
+        "Microsoft.ContainerService/fleets/members/customresources/read"
+      ],
+      "notDataActions": []
+    }
+  ],
+  "roleName": "Azure Kubernetes Fleet Manager ABAC Custom Resources Reader for Member Clusters",
+  "roleType": "BuiltInRole",
+  "type": "Microsoft.Authorization/roleDefinitions"
+}
+</code></pre>
+<h2 id="azure-kubernetes-fleet-manager-abac-custom-resources-writer">Azure Kubernetes Fleet Manager ABAC Custom Resources Writer</h2>
+<p>Allows write and delete access to manage Kubernetes custom resources on Azure Kubernetes Fleet Manager fleets. This role enables creating, modifying, and deleting custom resources. Applying this role at cluster scope will give access to custom resources across all namespaces. More information on supported attributes for Attribute-Based Access Control (ABAC) conditions can be found under documentation at aka.ms/aks/abac/custom-resources/docs</p>
+<p><a href="/en-us/azure/kubernetes-fleet/concepts-rbac" data-linktype="absolute-path">Learn more</a></p>
+<div class="mx-tableFixed">
+<table>
+<thead>
+<tr>
+<th>Actions</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../permissions/management-and-governance#microsoftresources" data-linktype="relative-path">Microsoft.Resources</a>/subscriptions/operationresults/read</td>
+<td>Get the subscription operation results.</td>
+</tr>
+<tr>
+<td><a href="../permissions/management-and-governance#microsoftresources" data-linktype="relative-path">Microsoft.Resources</a>/subscriptions/read</td>
+<td>Gets the list of subscriptions.</td>
+</tr>
+<tr>
+<td><a href="../permissions/management-and-governance#microsoftresources" data-linktype="relative-path">Microsoft.Resources</a>/subscriptions/resourceGroups/read</td>
+<td>Gets or lists resource groups.</td>
+</tr>
+<tr>
+<td><a href="../permissions/containers#microsoftcontainerservice" data-linktype="relative-path">Microsoft.ContainerService</a>/fleets/read</td>
+<td>Get fleet</td>
+</tr>
+<tr>
+<td><a href="../permissions/containers#microsoftcontainerservice" data-linktype="relative-path">Microsoft.ContainerService</a>/fleets/listCredentials/action</td>
+<td>List fleet credentials</td>
+</tr>
+<tr>
+<td><strong>NotActions</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><em>none</em></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>DataActions</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="../permissions/containers#microsoftcontainerservice" data-linktype="relative-path">Microsoft.ContainerService</a>/fleets/customresources/write</td>
+<td>Writes custom resources</td>
+</tr>
+<tr>
+<td><a href="../permissions/containers#microsoftcontainerservice" data-linktype="relative-path">Microsoft.ContainerService</a>/fleets/customresources/delete</td>
+<td>Deletes custom resources</td>
+</tr>
+<tr>
+<td><strong>NotDataActions</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><em>none</em></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+</div>
+<pre><code class="lang-json">{
+  "assignableScopes": [
+    "/"
+  ],
+  "description": "Allows write and delete access to manage Kubernetes custom resources on Azure Kubernetes Fleet Manager fleets. This role enables creating, modifying, and deleting custom resources. Applying this role at cluster scope will give access to custom resources across all namespaces. More information on supported attributes for Attribute-Based Access Control (ABAC) conditions can be found under documentation at aka.ms/aks/abac/custom-resources/docs",
+  "id": "/providers/Microsoft.Authorization/roleDefinitions/ff8eb232-5069-437e-94e5-31112ef30539",
+  "name": "ff8eb232-5069-437e-94e5-31112ef30539",
+  "permissions": [
+    {
+      "actions": [
+        "Microsoft.Resources/subscriptions/operationresults/read",
+        "Microsoft.Resources/subscriptions/read",
+        "Microsoft.Resources/subscriptions/resourceGroups/read",
+        "Microsoft.ContainerService/fleets/read",
+        "Microsoft.ContainerService/fleets/listCredentials/action"
+      ],
+      "notActions": [],
+      "dataActions": [
+        "Microsoft.ContainerService/fleets/customresources/write",
+        "Microsoft.ContainerService/fleets/customresources/delete"
+      ],
+      "notDataActions": []
+    }
+  ],
+  "roleName": "Azure Kubernetes Fleet Manager ABAC Custom Resources Writer",
+  "roleType": "BuiltInRole",
+  "type": "Microsoft.Authorization/roleDefinitions"
+}
+</code></pre>
+<h2 id="azure-kubernetes-fleet-manager-abac-custom-resources-writer-for-member-clusters">Azure Kubernetes Fleet Manager ABAC Custom Resources Writer for Member Clusters</h2>
+<p>Allows write and delete access to manage Kubernetes custom resources on Azure Kubernetes Fleet Manager member clusters. This role enables creating, modifying, and deleting custom resources. Applying this role at cluster scope will give access to custom resources across all namespaces. More information on supported attributes for Attribute-Based Access Control (ABAC) conditions can be found under documentation at aka.ms/aks/abac/custom-resources/docs</p>
+<p><a href="/en-us/azure/kubernetes-fleet/concepts-rbac" data-linktype="absolute-path">Learn more</a></p>
+<div class="mx-tableFixed">
+<table>
+<thead>
+<tr>
+<th>Actions</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../permissions/management-and-governance#microsoftresources" data-linktype="relative-path">Microsoft.Resources</a>/subscriptions/operationresults/read</td>
+<td>Get the subscription operation results.</td>
+</tr>
+<tr>
+<td><a href="../permissions/management-and-governance#microsoftresources" data-linktype="relative-path">Microsoft.Resources</a>/subscriptions/read</td>
+<td>Gets the list of subscriptions.</td>
+</tr>
+<tr>
+<td><a href="../permissions/management-and-governance#microsoftresources" data-linktype="relative-path">Microsoft.Resources</a>/subscriptions/resourceGroups/read</td>
+<td>Gets or lists resource groups.</td>
+</tr>
+<tr>
+<td><strong>NotActions</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><em>none</em></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>DataActions</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="../permissions/containers#microsoftcontainerservice" data-linktype="relative-path">Microsoft.ContainerService</a>/fleets/members/customresources/write</td>
+<td>Writes custom resources</td>
+</tr>
+<tr>
+<td><a href="../permissions/containers#microsoftcontainerservice" data-linktype="relative-path">Microsoft.ContainerService</a>/fleets/members/customresources/delete</td>
+<td>Deletes custom resources</td>
+</tr>
+<tr>
+<td><strong>NotDataActions</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><em>none</em></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+</div>
+<pre><code class="lang-json">{
+  "assignableScopes": [
+    "/"
+  ],
+  "description": "Allows write and delete access to manage Kubernetes custom resources on Azure Kubernetes Fleet Manager member clusters. This role enables creating, modifying, and deleting custom resources. Applying this role at cluster scope will give access to custom resources across all namespaces. More information on supported attributes for Attribute-Based Access Control (ABAC) conditions can be found under documentation at aka.ms/aks/abac/custom-resources/docs",
+  "id": "/providers/Microsoft.Authorization/roleDefinitions/673366d4-9664-4020-b03b-b0093366bff9",
+  "name": "673366d4-9664-4020-b03b-b0093366bff9",
+  "permissions": [
+    {
+      "actions": [
+        "Microsoft.Resources/subscriptions/operationresults/read",
+        "Microsoft.Resources/subscriptions/read",
+        "Microsoft.Resources/subscriptions/resourceGroups/read"
+      ],
+      "notActions": [],
+      "dataActions": [
+        "Microsoft.ContainerService/fleets/members/customresources/write",
+        "Microsoft.ContainerService/fleets/members/customresources/delete"
+      ],
+      "notDataActions": []
+    }
+  ],
+  "roleName": "Azure Kubernetes Fleet Manager ABAC Custom Resources Writer for Member Clusters",
   "roleType": "BuiltInRole",
   "type": "Microsoft.Authorization/roleDefinitions"
 }

@@ -1,0 +1,128 @@
+{
+  "added_objects": [
+    {
+      "atoms_added": [
+        "azure:action:Microsoft.ContainerService/fleets/listCredentials/action",
+        "azure:action:Microsoft.ContainerService/fleets/read",
+        "azure:action:Microsoft.Resources/subscriptions/operationresults/read",
+        "azure:action:Microsoft.Resources/subscriptions/read",
+        "azure:action:Microsoft.Resources/subscriptions/resourceGroups/read",
+        "azure:data_action:Microsoft.ContainerService/fleets/customresources/read"
+      ],
+      "display_name": "Azure Kubernetes Fleet Manager ABAC Custom Resources Reader",
+      "source_url": "https://learn.microsoft.com/en-us/azure/role-based-access-control/built-in-roles/containers#azure-kubernetes-fleet-manager-abac-custom-resources-reader",
+      "stable_id": "20cf746c-c765-402a-885e-c389c64478ce"
+    },
+    {
+      "atoms_added": [
+        "azure:action:Microsoft.Resources/subscriptions/operationresults/read",
+        "azure:action:Microsoft.Resources/subscriptions/read",
+        "azure:action:Microsoft.Resources/subscriptions/resourceGroups/read",
+        "azure:data_action:Microsoft.ContainerService/fleets/members/customresources/delete",
+        "azure:data_action:Microsoft.ContainerService/fleets/members/customresources/write"
+      ],
+      "display_name": "Azure Kubernetes Fleet Manager ABAC Custom Resources Writer for Member Clusters",
+      "source_url": "https://learn.microsoft.com/en-us/azure/role-based-access-control/built-in-roles/containers#azure-kubernetes-fleet-manager-abac-custom-resources-writer-for-member-clusters",
+      "stable_id": "673366d4-9664-4020-b03b-b0093366bff9"
+    },
+    {
+      "atoms_added": [
+        "azure:action:Microsoft.Resources/subscriptions/operationresults/read",
+        "azure:action:Microsoft.Resources/subscriptions/read",
+        "azure:action:Microsoft.Resources/subscriptions/resourceGroups/read",
+        "azure:data_action:Microsoft.ContainerService/fleets/members/customresources/read"
+      ],
+      "display_name": "Azure Kubernetes Fleet Manager ABAC Custom Resources Reader for Member Clusters",
+      "source_url": "https://learn.microsoft.com/en-us/azure/role-based-access-control/built-in-roles/containers#azure-kubernetes-fleet-manager-abac-custom-resources-reader-for-member-clusters",
+      "stable_id": "e1663658-d5f7-4383-9afb-af9fdc9c5eae"
+    },
+    {
+      "atoms_added": [
+        "azure:action:Microsoft.ContainerService/fleets/listCredentials/action",
+        "azure:action:Microsoft.ContainerService/fleets/read",
+        "azure:action:Microsoft.Resources/subscriptions/operationresults/read",
+        "azure:action:Microsoft.Resources/subscriptions/read",
+        "azure:action:Microsoft.Resources/subscriptions/resourceGroups/read",
+        "azure:data_action:Microsoft.ContainerService/fleets/customresources/delete",
+        "azure:data_action:Microsoft.ContainerService/fleets/customresources/write"
+      ],
+      "display_name": "Azure Kubernetes Fleet Manager ABAC Custom Resources Writer",
+      "source_url": "https://learn.microsoft.com/en-us/azure/role-based-access-control/built-in-roles/containers#azure-kubernetes-fleet-manager-abac-custom-resources-writer",
+      "stable_id": "ff8eb232-5069-437e-94e5-31112ef30539"
+    }
+  ],
+  "atom_changes": {
+    "added": [
+      "azure:action:Microsoft.ContainerService/fleets/listCredentials/action",
+      "azure:action:Microsoft.ContainerService/fleets/listCredentials/action",
+      "azure:action:Microsoft.ContainerService/fleets/read",
+      "azure:action:Microsoft.ContainerService/fleets/read",
+      "azure:action:Microsoft.Resources/subscriptions/operationresults/read",
+      "azure:action:Microsoft.Resources/subscriptions/operationresults/read",
+      "azure:action:Microsoft.Resources/subscriptions/operationresults/read",
+      "azure:action:Microsoft.Resources/subscriptions/operationresults/read",
+      "azure:action:Microsoft.Resources/subscriptions/read",
+      "azure:action:Microsoft.Resources/subscriptions/read",
+      "azure:action:Microsoft.Resources/subscriptions/read",
+      "azure:action:Microsoft.Resources/subscriptions/read",
+      "azure:action:Microsoft.Resources/subscriptions/resourceGroups/read",
+      "azure:action:Microsoft.Resources/subscriptions/resourceGroups/read",
+      "azure:action:Microsoft.Resources/subscriptions/resourceGroups/read",
+      "azure:action:Microsoft.Resources/subscriptions/resourceGroups/read",
+      "azure:data_action:Microsoft.ContainerService/fleets/customresources/delete",
+      "azure:data_action:Microsoft.ContainerService/fleets/customresources/read",
+      "azure:data_action:Microsoft.ContainerService/fleets/customresources/write",
+      "azure:data_action:Microsoft.ContainerService/fleets/members/customresources/delete",
+      "azure:data_action:Microsoft.ContainerService/fleets/members/customresources/read",
+      "azure:data_action:Microsoft.ContainerService/fleets/members/customresources/write"
+    ],
+    "by_facet": {
+      "added": {
+        "grant:actions": [
+          "Microsoft.ContainerService/fleets/listCredentials/action",
+          "Microsoft.ContainerService/fleets/listCredentials/action",
+          "Microsoft.ContainerService/fleets/read",
+          "Microsoft.ContainerService/fleets/read",
+          "Microsoft.Resources/subscriptions/operationresults/read",
+          "Microsoft.Resources/subscriptions/operationresults/read",
+          "Microsoft.Resources/subscriptions/operationresults/read",
+          "Microsoft.Resources/subscriptions/operationresults/read",
+          "Microsoft.Resources/subscriptions/read",
+          "Microsoft.Resources/subscriptions/read",
+          "Microsoft.Resources/subscriptions/read",
+          "Microsoft.Resources/subscriptions/read",
+          "Microsoft.Resources/subscriptions/resourceGroups/read",
+          "Microsoft.Resources/subscriptions/resourceGroups/read",
+          "Microsoft.Resources/subscriptions/resourceGroups/read",
+          "Microsoft.Resources/subscriptions/resourceGroups/read"
+        ],
+        "grant:data_actions": [
+          "Microsoft.ContainerService/fleets/customresources/delete",
+          "Microsoft.ContainerService/fleets/customresources/read",
+          "Microsoft.ContainerService/fleets/customresources/write",
+          "Microsoft.ContainerService/fleets/members/customresources/delete",
+          "Microsoft.ContainerService/fleets/members/customresources/read",
+          "Microsoft.ContainerService/fleets/members/customresources/write"
+        ]
+      },
+      "removed": {}
+    },
+    "removed": []
+  },
+  "changed_objects": [],
+  "compared_at_utc": "2026-12-23T10:13:42Z",
+  "counts": {
+    "added_atoms": 22,
+    "added_objects": 4,
+    "changed_objects": 0,
+    "current_objects": 511,
+    "previous_objects": 507,
+    "removed_atoms": 0,
+    "removed_objects": 0
+  },
+  "current_snapshot_date": "2026-12-23",
+  "dataset": "azure-built-in-roles",
+  "platform": "azure",
+  "previous_snapshot_date": "2026-11-19",
+  "removed_objects": []
+}
