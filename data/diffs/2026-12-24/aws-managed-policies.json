@@ -1,0 +1,461 @@
+{
+  "added_objects": [
+    {
+      "atoms_added": [
+        "aws:allow_action:ec2:DescribeSecurityGroups",
+        "aws:allow_action:ec2:DescribeSubnets",
+        "aws:allow_action:ec2:DescribeVpcs",
+        "aws:allow_action:iam:CreateServiceLinkedRole",
+        "aws:allow_action:vpc-lattice:CreateResourceGateway",
+        "aws:allow_action:vpc-lattice:DeleteResourceGateway",
+        "aws:allow_action:vpc-lattice:GetResourceGateway",
+        "aws:allow_action:vpc-lattice:TagResource"
+      ],
+      "display_name": "AWSContinuumIntegrationsServiceRolePolicy",
+      "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSContinuumIntegrationsServiceRolePolicy.html",
+      "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AWSContinuumIntegrationsServiceRolePolicy"
+    }
+  ],
+  "atom_changes": {
+    "added": [
+      "aws:allow_action:ec2:DescribeSecurityGroups",
+      "aws:allow_action:ec2:DescribeSubnets",
+      "aws:allow_action:ec2:DescribeVpcs",
+      "aws:allow_action:ec2:ValidateSecurityGroupQuotasForInterface",
+      "aws:allow_action:iam:CreateServiceLinkedRole",
+      "aws:allow_action:lambda:GetWebFunctionRevision",
+      "aws:allow_action:vpc-lattice:CreateResourceGateway",
+      "aws:allow_action:vpc-lattice:DeleteResourceGateway",
+      "aws:allow_action:vpc-lattice:GetResourceGateway",
+      "aws:allow_action:vpc-lattice:TagResource",
+      "aws:deny_action:invoicing:*",
+      "aws:deny_action:invoicing:*",
+      "aws:deny_action:invoicing:*",
+      "aws:deny_action:invoicing:*",
+      "aws:deny_action:payments:*",
+      "aws:deny_action:payments:*",
+      "aws:deny_action:payments:*",
+      "aws:deny_action:payments:*",
+      "aws:deny_action:tax:BatchDeleteTaxRegistration",
+      "aws:deny_action:tax:BatchDeleteTaxRegistration",
+      "aws:deny_action:tax:BatchDeleteTaxRegistration",
+      "aws:deny_action:tax:BatchDeleteTaxRegistration",
+      "aws:deny_action:tax:BatchPutTaxRegistration",
+      "aws:deny_action:tax:BatchPutTaxRegistration",
+      "aws:deny_action:tax:BatchPutTaxRegistration",
+      "aws:deny_action:tax:BatchPutTaxRegistration",
+      "aws:deny_action:tax:DeleteSupplementalTaxRegistration",
+      "aws:deny_action:tax:DeleteSupplementalTaxRegistration",
+      "aws:deny_action:tax:DeleteSupplementalTaxRegistration",
+      "aws:deny_action:tax:DeleteSupplementalTaxRegistration",
+      "aws:deny_action:tax:DeleteTaxRegistration",
+      "aws:deny_action:tax:DeleteTaxRegistration",
+      "aws:deny_action:tax:DeleteTaxRegistration",
+      "aws:deny_action:tax:DeleteTaxRegistration",
+      "aws:deny_action:tax:GetExemptions",
+      "aws:deny_action:tax:GetExemptions",
+      "aws:deny_action:tax:GetExemptions",
+      "aws:deny_action:tax:GetExemptions",
+      "aws:deny_action:tax:GetTaxInheritance",
+      "aws:deny_action:tax:GetTaxInheritance",
+      "aws:deny_action:tax:GetTaxInheritance",
+      "aws:deny_action:tax:GetTaxInheritance",
+      "aws:deny_action:tax:GetTaxRegistration",
+      "aws:deny_action:tax:GetTaxRegistration",
+      "aws:deny_action:tax:GetTaxRegistration",
+      "aws:deny_action:tax:GetTaxRegistration",
+      "aws:deny_action:tax:GetTaxRegistrationDocument",
+      "aws:deny_action:tax:GetTaxRegistrationDocument",
+      "aws:deny_action:tax:GetTaxRegistrationDocument",
+      "aws:deny_action:tax:GetTaxRegistrationDocument",
+      "aws:deny_action:tax:ListSupplementalTaxRegistrations",
+      "aws:deny_action:tax:ListSupplementalTaxRegistrations",
+      "aws:deny_action:tax:ListSupplementalTaxRegistrations",
+      "aws:deny_action:tax:ListSupplementalTaxRegistrations",
+      "aws:deny_action:tax:ListTaxRegistrations",
+      "aws:deny_action:tax:ListTaxRegistrations",
+      "aws:deny_action:tax:ListTaxRegistrations",
+      "aws:deny_action:tax:ListTaxRegistrations",
+      "aws:deny_action:tax:PutSupplementalTaxRegistration",
+      "aws:deny_action:tax:PutSupplementalTaxRegistration",
+      "aws:deny_action:tax:PutSupplementalTaxRegistration",
+      "aws:deny_action:tax:PutSupplementalTaxRegistration",
+      "aws:deny_action:tax:PutTaxInheritance",
+      "aws:deny_action:tax:PutTaxInheritance",
+      "aws:deny_action:tax:PutTaxInheritance",
+      "aws:deny_action:tax:PutTaxInheritance",
+      "aws:deny_action:tax:PutTaxRegistration",
+      "aws:deny_action:tax:PutTaxRegistration",
+      "aws:deny_action:tax:PutTaxRegistration",
+      "aws:deny_action:tax:PutTaxRegistration",
+      "aws:deny_action:tax:UpdateExemptions",
+      "aws:deny_action:tax:UpdateExemptions",
+      "aws:deny_action:tax:UpdateExemptions",
+      "aws:deny_action:tax:UpdateExemptions"
+    ],
+    "by_facet": {
+      "added": {
+        "grant:allow_actions": [
+          "ec2:DescribeSecurityGroups",
+          "ec2:DescribeSubnets",
+          "ec2:DescribeVpcs",
+          "ec2:ValidateSecurityGroupQuotasForInterface",
+          "iam:CreateServiceLinkedRole",
+          "lambda:GetWebFunctionRevision",
+          "vpc-lattice:CreateResourceGateway",
+          "vpc-lattice:DeleteResourceGateway",
+          "vpc-lattice:GetResourceGateway",
+          "vpc-lattice:TagResource"
+        ],
+        "restriction:deny_actions": [
+          "invoicing:*",
+          "invoicing:*",
+          "invoicing:*",
+          "invoicing:*",
+          "payments:*",
+          "payments:*",
+          "payments:*",
+          "payments:*",
+          "tax:BatchDeleteTaxRegistration",
+          "tax:BatchDeleteTaxRegistration",
+          "tax:BatchDeleteTaxRegistration",
+          "tax:BatchDeleteTaxRegistration",
+          "tax:BatchPutTaxRegistration",
+          "tax:BatchPutTaxRegistration",
+          "tax:BatchPutTaxRegistration",
+          "tax:BatchPutTaxRegistration",
+          "tax:DeleteSupplementalTaxRegistration",
+          "tax:DeleteSupplementalTaxRegistration",
+          "tax:DeleteSupplementalTaxRegistration",
+          "tax:DeleteSupplementalTaxRegistration",
+          "tax:DeleteTaxRegistration",
+          "tax:DeleteTaxRegistration",
+          "tax:DeleteTaxRegistration",
+          "tax:DeleteTaxRegistration",
+          "tax:GetExemptions",
+          "tax:GetExemptions",
+          "tax:GetExemptions",
+          "tax:GetExemptions",
+          "tax:GetTaxInheritance",
+          "tax:GetTaxInheritance",
+          "tax:GetTaxInheritance",
+          "tax:GetTaxInheritance",
+          "tax:GetTaxRegistration",
+          "tax:GetTaxRegistration",
+          "tax:GetTaxRegistration",
+          "tax:GetTaxRegistration",
+          "tax:GetTaxRegistrationDocument",
+          "tax:GetTaxRegistrationDocument",
+          "tax:GetTaxRegistrationDocument",
+          "tax:GetTaxRegistrationDocument",
+          "tax:ListSupplementalTaxRegistrations",
+          "tax:ListSupplementalTaxRegistrations",
+          "tax:ListSupplementalTaxRegistrations",
+          "tax:ListSupplementalTaxRegistrations",
+          "tax:ListTaxRegistrations",
+          "tax:ListTaxRegistrations",
+          "tax:ListTaxRegistrations",
+          "tax:ListTaxRegistrations",
+          "tax:PutSupplementalTaxRegistration",
+          "tax:PutSupplementalTaxRegistration",
+          "tax:PutSupplementalTaxRegistration",
+          "tax:PutSupplementalTaxRegistration",
+          "tax:PutTaxInheritance",
+          "tax:PutTaxInheritance",
+          "tax:PutTaxInheritance",
+          "tax:PutTaxInheritance",
+          "tax:PutTaxRegistration",
+          "tax:PutTaxRegistration",
+          "tax:PutTaxRegistration",
+          "tax:PutTaxRegistration",
+          "tax:UpdateExemptions",
+          "tax:UpdateExemptions",
+          "tax:UpdateExemptions",
+          "tax:UpdateExemptions"
+        ]
+      },
+      "removed": {}
+    },
+    "removed": []
+  },
+  "changed_objects": [
+    {
+      "display_name": "AWSCompromisedKeyQuarantine",
+      "facet_changes": {
+        "grants": {},
+        "restrictions": {
+          "deny_actions": {
+            "added": [
+              "invoicing:*",
+              "payments:*",
+              "tax:BatchDeleteTaxRegistration",
+              "tax:BatchPutTaxRegistration",
+              "tax:DeleteSupplementalTaxRegistration",
+              "tax:DeleteTaxRegistration",
+              "tax:GetExemptions",
+              "tax:GetTaxInheritance",
+              "tax:GetTaxRegistration",
+              "tax:GetTaxRegistrationDocument",
+              "tax:ListSupplementalTaxRegistrations",
+              "tax:ListTaxRegistrations",
+              "tax:PutSupplementalTaxRegistration",
+              "tax:PutTaxInheritance",
+              "tax:PutTaxRegistration",
+              "tax:UpdateExemptions"
+            ],
+            "removed": []
+          }
+        }
+      },
+      "metadata_changes": [
+        {
+          "after": "v2 (default)",
+          "before": "v1 (default)",
+          "field": "source_version"
+        },
+        {
+          "after": "December 23, 2026, 03:01 UTC",
+          "before": "August 11, 2020, 18:04 UTC",
+          "field": "source_revision"
+        },
+        {
+          "after": "December 23, 2026, 03:01 UTC",
+          "before": "August 11, 2020, 18:04 UTC",
+          "field": "metadata.edited_time"
+        }
+      ],
+      "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSCompromisedKeyQuarantine.html",
+      "stable_id": "arn:aws:iam::aws:policy/AWSCompromisedKeyQuarantine"
+    },
+    {
+      "display_name": "AWSCompromisedKeyQuarantineV2",
+      "facet_changes": {
+        "grants": {},
+        "restrictions": {
+          "deny_actions": {
+            "added": [
+              "invoicing:*",
+              "payments:*",
+              "tax:BatchDeleteTaxRegistration",
+              "tax:BatchPutTaxRegistration",
+              "tax:DeleteSupplementalTaxRegistration",
+              "tax:DeleteTaxRegistration",
+              "tax:GetExemptions",
+              "tax:GetTaxInheritance",
+              "tax:GetTaxRegistration",
+              "tax:GetTaxRegistrationDocument",
+              "tax:ListSupplementalTaxRegistrations",
+              "tax:ListTaxRegistrations",
+              "tax:PutSupplementalTaxRegistration",
+              "tax:PutTaxInheritance",
+              "tax:PutTaxRegistration",
+              "tax:UpdateExemptions"
+            ],
+            "removed": []
+          }
+        }
+      },
+      "metadata_changes": [
+        {
+          "after": "v6 (default)",
+          "before": "v5 (default)",
+          "field": "source_version"
+        },
+        {
+          "after": "December 23, 2026, 03:03 UTC",
+          "before": "October 02, 2024, 16:41 UTC",
+          "field": "source_revision"
+        },
+        {
+          "after": "December 23, 2026, 03:03 UTC",
+          "before": "October 02, 2024, 16:41 UTC",
+          "field": "metadata.edited_time"
+        }
+      ],
+      "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSCompromisedKeyQuarantineV2.html",
+      "stable_id": "arn:aws:iam::aws:policy/AWSCompromisedKeyQuarantineV2"
+    },
+    {
+      "display_name": "AWSCompromisedKeyQuarantineV3",
+      "facet_changes": {
+        "grants": {},
+        "restrictions": {
+          "deny_actions": {
+            "added": [
+              "invoicing:*",
+              "payments:*",
+              "tax:BatchDeleteTaxRegistration",
+              "tax:BatchPutTaxRegistration",
+              "tax:DeleteSupplementalTaxRegistration",
+              "tax:DeleteTaxRegistration",
+              "tax:GetExemptions",
+              "tax:GetTaxInheritance",
+              "tax:GetTaxRegistration",
+              "tax:GetTaxRegistrationDocument",
+              "tax:ListSupplementalTaxRegistrations",
+              "tax:ListTaxRegistrations",
+              "tax:PutSupplementalTaxRegistration",
+              "tax:PutTaxInheritance",
+              "tax:PutTaxRegistration",
+              "tax:UpdateExemptions"
+            ],
+            "removed": []
+          }
+        }
+      },
+      "metadata_changes": [
+        {
+          "after": "v5 (default)",
+          "before": "v4 (default)",
+          "field": "source_version"
+        },
+        {
+          "after": "December 23, 2026, 03:03 UTC",
+          "before": "November 09, 2026, 21:37 UTC",
+          "field": "source_revision"
+        },
+        {
+          "after": "December 23, 2026, 03:03 UTC",
+          "before": "November 09, 2026, 21:37 UTC",
+          "field": "metadata.edited_time"
+        }
+      ],
+      "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSCompromisedKeyQuarantineV3.html",
+      "stable_id": "arn:aws:iam::aws:policy/AWSCompromisedKeyQuarantineV3"
+    },
+    {
+      "display_name": "AWSCompromisedKeyQuarantineV4",
+      "facet_changes": {
+        "grants": {},
+        "restrictions": {
+          "deny_actions": {
+            "added": [
+              "invoicing:*",
+              "payments:*",
+              "tax:BatchDeleteTaxRegistration",
+              "tax:BatchPutTaxRegistration",
+              "tax:DeleteSupplementalTaxRegistration",
+              "tax:DeleteTaxRegistration",
+              "tax:GetExemptions",
+              "tax:GetTaxInheritance",
+              "tax:GetTaxRegistration",
+              "tax:GetTaxRegistrationDocument",
+              "tax:ListSupplementalTaxRegistrations",
+              "tax:ListTaxRegistrations",
+              "tax:PutSupplementalTaxRegistration",
+              "tax:PutTaxInheritance",
+              "tax:PutTaxRegistration",
+              "tax:UpdateExemptions"
+            ],
+            "removed": []
+          }
+        }
+      },
+      "metadata_changes": [
+        {
+          "after": "v4 (default)",
+          "before": "v3 (default)",
+          "field": "source_version"
+        },
+        {
+          "after": "December 23, 2026, 03:03 UTC",
+          "before": "December 15, 2026, 18:07 UTC",
+          "field": "source_revision"
+        },
+        {
+          "after": "December 23, 2026, 03:03 UTC",
+          "before": "December 15, 2026, 18:07 UTC",
+          "field": "metadata.edited_time"
+        }
+      ],
+      "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AWSCompromisedKeyQuarantineV4.html",
+      "stable_id": "arn:aws:iam::aws:policy/AWSCompromisedKeyQuarantineV4"
+    },
+    {
+      "display_name": "AmazonEKSLoadBalancingPolicy",
+      "facet_changes": {
+        "grants": {
+          "allow_actions": {
+            "added": [
+              "ec2:ValidateSecurityGroupQuotasForInterface"
+            ],
+            "removed": []
+          }
+        },
+        "restrictions": {}
+      },
+      "metadata_changes": [
+        {
+          "after": "v11 (default)",
+          "before": "v10 (default)",
+          "field": "source_version"
+        },
+        {
+          "after": "December 22, 2026, 19:20 UTC",
+          "before": "August 20, 2026, 23:07 UTC",
+          "field": "source_revision"
+        },
+        {
+          "after": "December 22, 2026, 19:20 UTC",
+          "before": "August 20, 2026, 23:07 UTC",
+          "field": "metadata.edited_time"
+        }
+      ],
+      "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AmazonEKSLoadBalancingPolicy.html",
+      "stable_id": "arn:aws:iam::aws:policy/AmazonEKSLoadBalancingPolicy"
+    },
+    {
+      "display_name": "AmazonGuardDutyServiceRolePolicy",
+      "facet_changes": {
+        "grants": {
+          "allow_actions": {
+            "added": [
+              "lambda:GetWebFunctionRevision"
+            ],
+            "removed": []
+          }
+        },
+        "restrictions": {}
+      },
+      "metadata_changes": [
+        {
+          "after": "v14 (default)",
+          "before": "v13 (default)",
+          "field": "source_version"
+        },
+        {
+          "after": "December 22, 2026, 18:30 UTC",
+          "before": "September 09, 2026, 21:27 UTC",
+          "field": "source_revision"
+        },
+        {
+          "after": "December 22, 2026, 18:30 UTC",
+          "before": "September 09, 2026, 21:27 UTC",
+          "field": "metadata.edited_time"
+        },
+        {
+          "after": 23,
+          "before": 22,
+          "field": "metadata.statement_count"
+        }
+      ],
+      "source_url": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AmazonGuardDutyServiceRolePolicy.html",
+      "stable_id": "arn:aws:iam::aws:policy/aws-service-role/AmazonGuardDutyServiceRolePolicy"
+    }
+  ],
+  "compared_at_utc": "2026-12-24T10:30:26Z",
+  "counts": {
+    "added_atoms": 74,
+    "added_objects": 1,
+    "changed_objects": 6,
+    "current_objects": 1672,
+    "previous_objects": 1671,
+    "removed_atoms": 0,
+    "removed_objects": 0
+  },
+  "current_snapshot_date": "2026-12-24",
+  "dataset": "aws-managed-policies",
+  "platform": "aws",
+  "previous_snapshot_date": "2026-12-23",
+  "removed_objects": []
+}

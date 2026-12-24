@@ -56,14 +56,14 @@
                 <p><b>Creation time</b>: April 21, 2021, 22:30 UTC
                 </p>
             </li><li class="listitem">
-                <p><b>Edited time:</b>  October 02, 2024, 16:41 UTC</p>
+                <p><b>Edited time:</b>  December 23, 2026, 03:03 UTC</p>
             </li><li class="listitem">
                 <p><b>ARN</b>:
                     <code class="code">arn:aws:iam::aws:policy/AWSCompromisedKeyQuarantineV2</code></p>
             </li></ul></div>
      
         <h2 id="AWSCompromisedKeyQuarantineV2-version">Policy version</h2>
-        <p><b>Policy version:</b> v5 (default)</p>
+        <p><b>Policy version:</b> v6 (default)</p>
         <p>The policy's default version is the version that defines the permissions for the policy. When a user or role with the policy makes a
             request to access an AWS resource, AWS checks the default version of the policy to determine whether to allow the request. </p>
      
@@ -101,6 +101,7 @@
         "iam:UpdateAssumeRolePolicy",
         "iam:UpdateLoginProfile",
         "iam:UpdateUser",
+        "invoicing:*",
         "lambda:AddLayerVersionPermission",
         "lambda:AddPermission",
         "lambda:CreateFunction",
@@ -119,6 +120,7 @@
         "organizations:CreateAccount",
         "organizations:CreateOrganization",
         "organizations:InviteAccountToOrganization",
+        "payments:*",
         "s3:DeleteBucket",
         "s3:DeleteObject",
         "s3:DeleteObjectVersion",
@@ -162,7 +164,21 @@
         "iam:ListUsers",
         "lambda:GetEventSourceMapping",
         "sns:GetSMSAttributes",
-        "mediapackagev2:CreateChannel"
+        "mediapackagev2:CreateChannel",
+        "tax:GetTaxRegistration",
+        "tax:ListTaxRegistrations",
+        "tax:GetTaxRegistrationDocument",
+        "tax:ListSupplementalTaxRegistrations",
+        "tax:GetTaxInheritance",
+        "tax:GetExemptions",
+        "tax:PutTaxRegistration",
+        "tax:BatchPutTaxRegistration",
+        "tax:DeleteTaxRegistration",
+        "tax:BatchDeleteTaxRegistration",
+        "tax:PutSupplementalTaxRegistration",
+        "tax:DeleteSupplementalTaxRegistration",
+        "tax:PutTaxInheritance",
+        "tax:UpdateExemptions"
       ],
       "Resource" : [
         "*"
